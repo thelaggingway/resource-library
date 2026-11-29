@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "id": "z-ai",
+  "title": "Z.ai",
+  "canonical_url": "https://z.ai/",
+  "brief": "Z.ai is Zhipu AI's international platform for the GLM model family, offering an OpenAI-compatible API with pay-as-you-go keys alongside a GLM Coding Plan for agentic coding tools. Developers sign up, create an API key and point any OpenAI-compatible client at api.z.ai to call GLM models including GLM-5.3 and GLM-5.4.",
+  "caveat": "GLM-5.4 is available through the paid GLM Coding Plan only at time of sharing — the pay-as-you-go Model API for it had no announced date; verify current model availability and pricing before integrating.",
+  "details": "Z.ai is Zhipu AI's international developer platform for the GLM model family, with an OpenAI-compatible API at api.z.ai. Sign up, top up billing if needed, create a standard API key, pick a model such as GLM-5.3 or GLM-5.3-Flash, and call the chat completions endpoint with any OpenAI SDK or the official Python and Java SDKs; the docs also cover Anthropic-compatible and Responses-style endpoints for coding agents. A separate GLM Coding Plan (from $18 a month, vendor-reported) unlocks GLM-5.4 and other models inside Claude Code, Codex, Cursor, Cline and 20-plus agent tools through dedicated endpoints, while the pay-as-you-go Model API serves GLM-5.3 and older models. (Coverage note: written from the official docs at docs.z.ai — the z.ai homepage renders the chat sign-in to anonymous visitors.)",
+  "resource_type": "provider",
+  "topics": [
+    "inference"
+  ],
+  "use_cases": [
+    "run-inference"
+  ],
+  "interfaces": [
+    "api",
+    "web"
+  ],
+  "technologies": [
+    "openai-api"
+  ],
+  "license": null,
+  "open_source": null,
+  "display_period": "providers",
+  "legacy_categories": [
+    "providers"
+  ],
+  "source": {
+    "channel": "providers",
+    "sharer": "ROman"
+  },
+  "shared_on": "2026-11-28",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

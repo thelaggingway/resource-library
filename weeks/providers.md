@@ -1,6 +1,6 @@
 # Inference providers — curated from CheapInfra #providers
 
-125 curated providers, with briefs.
+126 curated providers, with briefs.
 
 ## Isoquant
 - URL: https://isoquant.ai/
@@ -295,6 +295,12 @@
 - Shared by: scarywood75 (28 Nov)
 - Categories: providers
 - Brief: Scalattice is an OpenAI-compatible inference API selling token access to open-weight models, with regional routing, response vetting and data-residency controls. It also lets GPU owners earn by hosting inference through its open-source hosting software.
+
+## Z.ai
+- URL: https://z.ai/
+- Shared by: ROman (28 Nov)
+- Categories: providers
+- Brief: Z.ai is Zhipu AI's international platform for the GLM model family, offering an OpenAI-compatible API with pay-as-you-go keys alongside a GLM Coding Plan for agentic coding tools. Developers sign up, create an API key and point any OpenAI-compatible client at api.z.ai to call GLM models including GLM-5.3 and GLM-5.4.
 
 ## Prism Inference
 - URL: https://prisminference.com/pricing

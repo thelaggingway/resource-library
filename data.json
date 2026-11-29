@@ -3014,6 +3014,35 @@
     "details": "Scalattice is a managed inference network that sells OpenAI-compatible API access to a curated catalog of 15 open models, with per-token pricing published in real time and prepaid credits; the API supports per-request regional routing, output vetting, and security tiers, and drops into existing OpenAI SDK code by changing the base URL to api.scalattice.cloud/v1. On the supply side, anyone with a modern GPU can install the open-source Scalattice agent, choose which catalog models to serve on a schedule they control, and keep a majority share of the token revenue from completed jobs, with no connection fee. The homepage lists a 10M-token maximum context and 15 curated models (vendor-reported figures); pricing lives at scalattice.com/pricing and can move with demand, and a scalattice-cli is offered for setup via coding agents."
   },
   {
+    "title": "MyOwnDataCenter",
+    "week": "26 Nov–3 Dec 2026",
+    "url": "https://github.com/MyOwnDataCenter/server",
+    "sharer": "thelaggingway",
+    "date": "28 Nov",
+    "categories": [
+      "dev-tool",
+      "github"
+    ],
+    "brief": "My Own Data Center is an open-source home-server system that turns an Omarchy machine into a server you run from any browser, with an app store of about 580 self-hosted apps, file management, virtual machines and remote desktop access. It runs apps in rootless Podman containers and manages storage pools, local Linux machines and system health from a phone or desktop layout.",
+    "id": "myowndatacenter",
+    "warning": "",
+    "details": "My Own Data Center turns an Omarchy Linux machine into a home server controlled from any browser. One install command sets it up, then a phone or desktop layout gives you an app store the project says holds about 580 self-hosted apps (Jellyfin, Immich, Nextcloud, Home Assistant, Vaultwarden and more), file browsing over your real home folder, one-tap virtual machines (Ubuntu, Debian, Fedora, Windows from your own ISO), a live terminal, and remote access to the machine's actual Omarchy desktop. Apps run in rootless Podman containers as your own user with per-app permissions shown before install, storage is managed through Btrfs or ZFS pools with SMART health, and other Linux computers can join as a local swarm for monitoring, terminal and desktop access. Tailscale is built in for reaching the server from anywhere, and the project is MIT-licensed — created in November 2026 and already carrying 1,488 commits."
+  },
+  {
+    "title": "Z.ai",
+    "week": "providers",
+    "url": "https://z.ai/",
+    "sharer": "ROman",
+    "date": "28 Nov",
+    "categories": [
+      "providers"
+    ],
+    "brief": "Z.ai is Zhipu AI's international platform for the GLM model family, offering an OpenAI-compatible API with pay-as-you-go keys alongside a GLM Coding Plan for agentic coding tools. Developers sign up, create an API key and point any OpenAI-compatible client at api.z.ai to call GLM models including GLM-5.3 and GLM-5.4.",
+    "id": "z-ai",
+    "warning": "GLM-5.4 is available through the paid GLM Coding Plan only at time of sharing — the pay-as-you-go Model API for it had no announced date; verify current model availability and pricing before integrating.",
+    "details": "Z.ai is Zhipu AI's international developer platform for the GLM model family, with an OpenAI-compatible API at api.z.ai. Sign up, top up billing if needed, create a standard API key, pick a model such as GLM-5.3 or GLM-5.3-Flash, and call the chat completions endpoint with any OpenAI SDK or the official Python and Java SDKs; the docs also cover Anthropic-compatible and Responses-style endpoints for coding agents. A separate GLM Coding Plan (from $18 a month, vendor-reported) unlocks GLM-5.4 and other models inside Claude Code, Codex, Cursor, Cline and 20-plus agent tools through dedicated endpoints, while the pay-as-you-go Model API serves GLM-5.3 and older models. (Coverage note: written from the official docs at docs.z.ai — the z.ai homepage renders the chat sign-in to anonymous visitors.)"
+  },
+  {
     "title": "Annnimate",
     "week": "1–8 Oct 2026",
     "url": "https://annnimate.com",

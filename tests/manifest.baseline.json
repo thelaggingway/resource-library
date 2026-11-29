@@ -1,14 +1,14 @@
 {
  "baseline_commit": "scripts/regen.py",
  "generated_sha256": {
-  "CHANGELOG.md": "193b239c29f218bd348696f61ba53f56554f3f3c3ad36d5caf5040aa4fa98f27",
-  "data.json": "eb119c3064ee8e209ab95b0eb5fbac8e385fb0cbb1e97919d7b70f78a3259f81",
-  "feed.xml": "bb6b3b462a9a990443abbe566c5fc3a28e88eccf26b0ff8ee7b7d2b4c6769e0c",
-  "index.html": "d91b4ebaf2ebb708d8716be7f2ae3c2710f755f6dab3b190dea12183ddc1663a",
-  "llms.txt": "af6a383396dbceeb666bd71b6af7780386049504ccf0ee2c308fad39a31ca379",
-  "og-image.png": "779a55051059d530ec16a7b720fad32fd973871eafc0305fe94cf17865e74f86",
+  "CHANGELOG.md": "0bf543d3ff3c688ced9ba4d195ff214f5288507026a9964669b1ac31a87adf85",
+  "data.json": "7778885736b1ccf1cc63e1309197a89dff171c679f72a84f481e752bc7d17ee5",
+  "feed.xml": "830ba6dd113d9209336f82d0d402f2b5a95e68bbd388fe6bf61bf3af199dfbfc",
+  "index.html": "990ab90fb6c2cda08a15e220679a5390d645cf360e0d5e9684ecf663162d766b",
+  "llms.txt": "3b5f5f57da2c32702fe4246ee74d54f38dbaa0008126b1ec30edb52136eaf2b8",
+  "og-image.png": "159e6d9590433090f6381595118a86dc3d822e7c744932a37349ac619a29ae2d",
   "robots.txt": "b2834e28a8a876d4adf4d27806f0ac783dc0f6617aaf32dd42e9f5453a0ac56e",
-  "sitemap.xml": "26be8fa7cebf4865d57b615c7110539a8cd697edeef4ad459f5abb438f86b09e",
+  "sitemap.xml": "5b4c24146040addeca042ad8e4cabf419ff4beb5735c5fb185fa90a1816f7883",
   "weeks/2026-06-04_to_2026-06-10.md": "f17652a5eb159df59ced4eeb8cc4e1704e99ee37c8202da73c2c78fa8635de15",
   "weeks/2026-06-11_to_2026-06-17.md": "898c793b7587c0d89e3aa12d6f70a0b1c864f65016c3941a1f0183cf7aebbe99",
   "weeks/2026-06-18_to_2026-06-24.md": "7e9d9cd53a38a0fb7719b0df782b0914782d2fc505dfd1084fa99ae17f1d2b92",
@@ -34,7 +34,8 @@
   "weeks/2026-11-05_to_2026-11-12.md": "bfe15b4a9a91f3f1f9b820d4ace9aa9ddd7e84c5df374fdc3276c9b6769dfc84",
   "weeks/2026-11-12_to_2026-11-19.md": "ef4c78689e69f7ed275083226401891392afa90ba86b8737dd621486823c3423",
   "weeks/2026-11-19_to_2026-11-26.md": "dca15c94506faffca95ee389ab03b41123e1b4c6732fd2453ba5bb04f7486ef7",
-  "weeks/providers.md": "75acecd181ed08475149b69844a255e689a4779fac35762d2c7a90dce4dabc43"
+  "weeks/2026-11-26_to_2026-12-03.md": "e1cfe8553a278eaae5c21b6a3e778494c9b22a8e66cb9d4407ecbdcf14f51b7d",
+  "weeks/providers.md": "bd8e2f3760e326d0edbd7dc79ca9ae695f9ad9c986fb6a32b36093eb6eb4e389"
  },
  "inventory": {
   "categories": [
@@ -45,13 +46,13 @@
    "providers",
    "web-app"
   ],
-  "https_urls": 485,
-  "nonempty_warnings": 151,
-  "providers": 125,
-  "share_tech": 360,
-  "total": 485,
-  "unique_ids": 485,
-  "unique_urls": 485
+  "https_urls": 487,
+  "nonempty_warnings": 152,
+  "providers": 126,
+  "share_tech": 361,
+  "total": 487,
+  "unique_ids": 487,
+  "unique_urls": 487
  },
  "ordered_ids": [
   "railway-changelog-0309-free-vms-without-an-account",
@@ -261,6 +262,8 @@
   "ornn-data",
   "openkodo",
   "scalattice",
+  "myowndatacenter",
+  "z-ai",
   "annnimate",
   "hyperiux",
   "vanta-ui",

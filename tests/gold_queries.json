@@ -455,14 +455,14 @@
   },
   "expect_top1": null,
   "expect_top5": [
+   "z-ai",
    "anthropic-claude-haiku-5-5",
    "baseten",
    "piramyd-cloud",
-   "refuseless",
-   "scalattice"
+   "refuseless"
   ],
   "expect_none": false,
-  "note": "re-reviewed 2026-11-28 against 485-record catalog; new scalattice (OpenAI-compatible API provider) ties at 16.08 with the leaders, shifting wally to #6"
+  "note": "re-reviewed 2026-11-29 against 487-record catalog; new z-ai (OpenAI-compatible API provider) ranks #1, shifting scalattice to #6"
  },
  {
   "query": "benchmark",
