@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "myowndatacenter",
+  "title": "MyOwnDataCenter",
+  "canonical_url": "https://github.com/MyOwnDataCenter/server",
+  "brief": "My Own Data Center is an open-source home-server system that turns an Omarchy machine into a server you run from any browser, with an app store of about 580 self-hosted apps, file management, virtual machines and remote desktop access. It runs apps in rootless Podman containers and manages storage pools, local Linux machines and system health from a phone or desktop layout.",
+  "caveat": null,
+  "details": "My Own Data Center turns an Omarchy Linux machine into a home server controlled from any browser. One install command sets it up, then a phone or desktop layout gives you an app store the project says holds about 580 self-hosted apps (Jellyfin, Immich, Nextcloud, Home Assistant, Vaultwarden and more), file browsing over your real home folder, one-tap virtual machines (Ubuntu, Debian, Fedora, Windows from your own ISO), a live terminal, and remote access to the machine's actual Omarchy desktop. Apps run in rootless Podman containers as your own user with per-app permissions shown before install, storage is managed through Btrfs or ZFS pools with SMART health, and other Linux computers can join as a local swarm for monitoring, terminal and desktop access. Tailscale is built in for reaching the server from anywhere, and the project is MIT-licensed — created in November 2026 and already carrying 1,488 commits.",
+  "resource_type": "repository",
+  "topics": [
+    "self-hosting",
+    "cloud-infrastructure"
+  ],
+  "use_cases": [
+    "provision-infrastructure",
+    "deploy-applications"
+  ],
+  "interfaces": [
+    "web",
+    "cli"
+  ],
+  "technologies": [
+    "node-js"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "26 Nov–3 Dec 2026",
+  "legacy_categories": [
+    "dev-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "thelaggingway"
+  },
+  "shared_on": "2026-11-28",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}
