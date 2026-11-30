@@ -1,7 +1,7 @@
 {
   "resource_type": {
     "repository": 137,
-    "provider": 126,
+    "provider": 127,
     "tool": 72,
     "article-guide": 49,
     "library-framework": 39,
@@ -14,7 +14,7 @@
   },
   "topic": {
     "ai-agents": 199,
-    "inference": 179,
+    "inference": 180,
     "developer-tools": 118,
     "frontend": 49,
     "design": 47,
@@ -31,7 +31,7 @@
     "web-development": 5
   },
   "use_case": {
-    "run-inference": 151,
+    "run-inference": 152,
     "manage-agents": 119,
     "learn-technique": 84,
     "build-interfaces": 40,
@@ -48,8 +48,8 @@
     "operate-databases": 4
   },
   "interface": {
-    "web": 214,
-    "api": 153,
+    "web": 215,
+    "api": 154,
     "cli": 71,
     "desktop": 37,
     "mcp": 19,
@@ -62,9 +62,9 @@
     "rust": 21,
     "mcp-protocol": 19,
     "python": 19,
-    "openai-api": 14,
+    "openai-api": 15,
     "javascript": 12,
-    "anthropic-api": 9,
+    "anthropic-api": 10,
     "go": 7,
     "docker": 4,
     "node-js": 4,
@@ -84,7 +84,7 @@
   },
   "channel": {
     "share-tech": 361,
-    "providers": 126
+    "providers": 127
   },
   "open_source": {
     "true": 63,

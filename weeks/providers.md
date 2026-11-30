@@ -1,6 +1,6 @@
 # Inference providers — curated from CheapInfra #providers
 
-126 curated providers, with briefs.
+127 curated providers, with briefs.
 
 ## Isoquant
 - URL: https://isoquant.ai/
@@ -301,6 +301,12 @@
 - Shared by: ROman (28 Nov)
 - Categories: providers
 - Brief: Z.ai is Zhipu AI's international platform for the GLM model family, offering an OpenAI-compatible API with pay-as-you-go keys alongside a GLM Coding Plan for agentic coding tools. Developers sign up, create an API key and point any OpenAI-compatible client at api.z.ai to call GLM models including GLM-5.3 and GLM-5.4.
+
+## CrowLLM
+- URL: https://crowllm.com/
+- Shared by: thelaggingway (30 Nov)
+- Categories: providers
+- Brief: CrowLLM is a one-key inference gateway that puts a single OpenAI-compatible endpoint in front of models from every major provider — Claude, Gemini, GPT and DeepSeek — with streaming, automatic failover to another upstream when one fails, and per-token billing. Free models are usable with no card after signing in with Discord, and paid use is pay-as-you-go, with a monthly pass option.
 
 ## Prism Inference
 - URL: https://prisminference.com/pricing

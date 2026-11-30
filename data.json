@@ -3043,6 +3043,20 @@
     "details": "Z.ai is Zhipu AI's international developer platform for the GLM model family, with an OpenAI-compatible API at api.z.ai. Sign up, top up billing if needed, create a standard API key, pick a model such as GLM-5.3 or GLM-5.3-Flash, and call the chat completions endpoint with any OpenAI SDK or the official Python and Java SDKs; the docs also cover Anthropic-compatible and Responses-style endpoints for coding agents. A separate GLM Coding Plan (from $18 a month, vendor-reported) unlocks GLM-5.4 and other models inside Claude Code, Codex, Cursor, Cline and 20-plus agent tools through dedicated endpoints, while the pay-as-you-go Model API serves GLM-5.3 and older models. (Coverage note: written from the official docs at docs.z.ai — the z.ai homepage renders the chat sign-in to anonymous visitors.)"
   },
   {
+    "title": "CrowLLM",
+    "week": "providers",
+    "url": "https://crowllm.com/",
+    "sharer": "thelaggingway",
+    "date": "30 Nov",
+    "categories": [
+      "providers"
+    ],
+    "brief": "CrowLLM is a one-key inference gateway that puts a single OpenAI-compatible endpoint in front of models from every major provider — Claude, Gemini, GPT and DeepSeek — with streaming, automatic failover to another upstream when one fails, and per-token billing. Free models are usable with no card after signing in with Discord, and paid use is pay-as-you-go, with a monthly pass option.",
+    "id": "crowllm",
+    "warning": "Solo-run service with no registered company yet, per the operator's own post (Nov 2026); the free-model shelf rotates, so verify a model's price before relying on it.",
+    "details": "CrowLLM is a single-key inference gateway: point any OpenAI-compatible client at crowllm.com and switch models by changing the model string, with the same key serving Claude-, Gemini-, GPT- and DeepSeek-family models, plus Anthropic- and Gemini-shaped endpoints. It adds failover to another upstream serving the same model when one fails, passes provider cache-read discounts through to the bill, and never bills a 429'd attempt, according to the operator. Pricing is pay-as-you-go per token, with free models available after signing in with Discord (no card) and a monthly pass the operator says buys about five times the credit of the same money as a top-up (vendor-reported, unverified). The service is run solo by its builder, with no registered company yet (both operator-stated), and its free-model shelf rotates, so check the live pricing page before relying on a :free model."
+  },
+  {
     "title": "Annnimate",
     "week": "1–8 Oct 2026",
     "url": "https://annnimate.com",
