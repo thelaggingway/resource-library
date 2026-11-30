@@ -8039,6 +8039,46 @@
   },
   {
     "schema_version": "1.0",
+    "id": "crowllm",
+    "title": "CrowLLM",
+    "canonical_url": "https://crowllm.com/",
+    "brief": "CrowLLM is a one-key inference gateway that puts a single OpenAI-compatible endpoint in front of models from every major provider — Claude, Gemini, GPT and DeepSeek — with streaming, automatic failover to another upstream when one fails, and per-token billing. Free models are usable with no card after signing in with Discord, and paid use is pay-as-you-go, with a monthly pass option.",
+    "caveat": "Solo-run service with no registered company yet, per the operator's own post (Nov 2026); the free-model shelf rotates, so verify a model's price before relying on it.",
+    "details": "CrowLLM is a single-key inference gateway: point any OpenAI-compatible client at crowllm.com and switch models by changing the model string, with the same key serving Claude-, Gemini-, GPT- and DeepSeek-family models, plus Anthropic- and Gemini-shaped endpoints. It adds failover to another upstream serving the same model when one fails, passes provider cache-read discounts through to the bill, and never bills a 429'd attempt, according to the operator. Pricing is pay-as-you-go per token, with free models available after signing in with Discord (no card) and a monthly pass the operator says buys about five times the credit of the same money as a top-up (vendor-reported, unverified). The service is run solo by its builder, with no registered company yet (both operator-stated), and its free-model shelf rotates, so check the live pricing page before relying on a :free model.",
+    "resource_type": "provider",
+    "topics": [
+      "inference"
+    ],
+    "use_cases": [
+      "run-inference"
+    ],
+    "interfaces": [
+      "api",
+      "web"
+    ],
+    "technologies": [
+      "openai-api",
+      "anthropic-api"
+    ],
+    "license": null,
+    "open_source": null,
+    "display_period": "providers",
+    "legacy_categories": [
+      "providers"
+    ],
+    "source": {
+      "channel": "providers",
+      "sharer": "thelaggingway"
+    },
+    "shared_on": "2026-11-30",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
     "id": "annnimate",
     "title": "Annnimate",
     "canonical_url": "https://annnimate.com",

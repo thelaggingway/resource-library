@@ -1,12 +1,12 @@
 {
  "baseline_commit": "scripts/regen.py",
  "generated_sha256": {
-  "CHANGELOG.md": "0bf543d3ff3c688ced9ba4d195ff214f5288507026a9964669b1ac31a87adf85",
-  "data.json": "7778885736b1ccf1cc63e1309197a89dff171c679f72a84f481e752bc7d17ee5",
-  "feed.xml": "830ba6dd113d9209336f82d0d402f2b5a95e68bbd388fe6bf61bf3af199dfbfc",
-  "index.html": "990ab90fb6c2cda08a15e220679a5390d645cf360e0d5e9684ecf663162d766b",
-  "llms.txt": "3b5f5f57da2c32702fe4246ee74d54f38dbaa0008126b1ec30edb52136eaf2b8",
-  "og-image.png": "159e6d9590433090f6381595118a86dc3d822e7c744932a37349ac619a29ae2d",
+  "CHANGELOG.md": "f95bde3989f1a0c8bdcf71e87cb11003fbacd11c1c80e46181bb74410b0d2380",
+  "data.json": "90773efdb5d5b6fffb8f3b296b9e42c5771fc2960b76de07c92707bc585279ae",
+  "feed.xml": "c93489a44929887c2d8b8c4b82aed63400be45dea64c7b9cb025908cf6f0ced2",
+  "index.html": "620d9ebf9ab8ae95987df281f0cb59f381cbfb2e1f4a040841b0a621f0ae889a",
+  "llms.txt": "da9b4b3496017d67daa4eaa0ab5635b825dd1a3b1a8c5bf12593e81efd2bbeaa",
+  "og-image.png": "501efbeae9095efe3de631f5a5ef915b12d73cdae23af483fe9320e590f68a21",
   "robots.txt": "b2834e28a8a876d4adf4d27806f0ac783dc0f6617aaf32dd42e9f5453a0ac56e",
   "sitemap.xml": "5b4c24146040addeca042ad8e4cabf419ff4beb5735c5fb185fa90a1816f7883",
   "weeks/2026-06-04_to_2026-06-10.md": "f17652a5eb159df59ced4eeb8cc4e1704e99ee37c8202da73c2c78fa8635de15",
@@ -35,7 +35,7 @@
   "weeks/2026-11-12_to_2026-11-19.md": "ef4c78689e69f7ed275083226401891392afa90ba86b8737dd621486823c3423",
   "weeks/2026-11-19_to_2026-11-26.md": "dca15c94506faffca95ee389ab03b41123e1b4c6732fd2453ba5bb04f7486ef7",
   "weeks/2026-11-26_to_2026-12-03.md": "e1cfe8553a278eaae5c21b6a3e778494c9b22a8e66cb9d4407ecbdcf14f51b7d",
-  "weeks/providers.md": "bd8e2f3760e326d0edbd7dc79ca9ae695f9ad9c986fb6a32b36093eb6eb4e389"
+  "weeks/providers.md": "f2fecbbbc9b4729b822fcd1008957a14fef0ac7cf54a3b1d83dc04ec91a5bafb"
  },
  "inventory": {
   "categories": [
@@ -46,13 +46,13 @@
    "providers",
    "web-app"
   ],
-  "https_urls": 487,
-  "nonempty_warnings": 152,
-  "providers": 126,
+  "https_urls": 488,
+  "nonempty_warnings": 153,
+  "providers": 127,
   "share_tech": 361,
-  "total": 487,
-  "unique_ids": 487,
-  "unique_urls": 487
+  "total": 488,
+  "unique_ids": 488,
+  "unique_urls": 488
  },
  "ordered_ids": [
   "railway-changelog-0309-free-vms-without-an-account",
@@ -264,6 +264,7 @@
   "scalattice",
   "myowndatacenter",
   "z-ai",
+  "crowllm",
   "annnimate",
   "hyperiux",
   "vanta-ui",

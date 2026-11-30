@@ -1,0 +1,4 @@
+## Details
+
+### crowllm
+- Details: CrowLLM is a single-key inference gateway: point any OpenAI-compatible client at crowllm.com and switch models by changing the model string, with the same key serving Claude-, Gemini-, GPT- and DeepSeek-family models, plus Anthropic- and Gemini-shaped endpoints. It adds failover to another upstream serving the same model when one fails, passes provider cache-read discounts through to the bill, and never bills a 429'd attempt, according to the operator. Pricing is pay-as-you-go per token, with free models available after signing in with Discord (no card) and a monthly pass the operator says buys about five times the credit of the same money as a top-up (vendor-reported, unverified). The service is run solo by its builder, with no registered company yet (both operator-stated), and its free-model shelf rotates, so check the live pricing page before relying on a :free model.
