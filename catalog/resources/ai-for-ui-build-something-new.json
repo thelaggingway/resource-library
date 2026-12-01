@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "id": "ai-for-ui-build-something-new",
+  "title": "AI for UI — Build Something New",
+  "canonical_url": "https://aiforui.dev/build-something-new",
+  "brief": "A five-skill workflow from Emil Kowalski for taking one piece of UI from idea to shippable: prototype several versions, animate the chosen one, stress it with bad data, review the motion before the PR, and save your corrections as rules in DESIGN.md. The skills run in order in your coding agent, and the page spells out each step with a share-menu example you adapt to your own component.",
+  "caveat": "The workflow page is free to read; the skills come from Kowalski's AI for UI course, with enrollment reopening 8 Dec 2026 — check the skill pages for install access.",
+  "details": "Build Something New is a five-skill workflow from Emil Kowalski for taking one piece of UI from an idea to something shippable, published 29 Nov 2026 on aiforui.dev. Run in order, the skills prototype several versions of a component (/prototype), animate the chosen one (/animate), stress it with bad data and add a dev-only demo/worst-case toggle (/break-ui), review the motion before the PR with Approve or Block findings (/review-animations), and save your corrections as rules in DESIGN.md (/learn-taste). The page walks through each step with a share-menu example you adapt to your own component, and notes the skills come from Kowalski's AI for UI course, with enrollment reopening 8 Dec 2026. The workflow page itself is free to read; check the individual skill pages for install access.",
+  "resource_type": "tool",
+  "topics": [
+    "ai-agents",
+    "frontend",
+    "design"
+  ],
+  "use_cases": [
+    "build-interfaces",
+    "generate-code"
+  ],
+  "interfaces": [
+    "web"
+  ],
+  "technologies": [],
+  "license": null,
+  "open_source": null,
+  "display_period": "26 Nov–3 Dec 2026",
+  "legacy_categories": [
+    "ai-tool"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "asx"
+  },
+  "shared_on": "2026-11-30",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

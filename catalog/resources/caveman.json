@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "caveman",
+  "title": "Caveman",
+  "canonical_url": "https://caveman.so/",
+  "brief": "Caveman is an agent platform with a free desktop app, Caveman Code, that runs Claude Agent, Codex, Cursor and its own agent in tabs on your existing subscriptions and keys, plus Caveman Cloud for building, deploying and evaluating agents with sandboxes. Its Caveman 5 skill ships a 3.6 MB local model that compresses what your coding agent is about to read, keeping only the lines that answer your question — one test log went from 10,061 tokens to 296.",
+  "caveat": "The 21%-cheaper-than-Codex Terminal-Bench 4 claim and the token-saving figures are vendor-reported (Nov 2026 runs, per the site) and unverified; Caveman Cloud is priced separately from the free Code app.",
+  "details": "Caveman is an agent platform from a Y Combinator-backed team, built around two products: Caveman Code, a free desktop app that runs Claude Agent, Codex, Cursor and Caveman's own agent in tabs on your existing subscriptions and keys, and Caveman Cloud, which builds, deploys, connects and evaluates agents with Firecracker sandboxes. The Caveman 5 skill ships a 3.6 MB model that runs on your laptop with no API call and compresses what your coding agent is about to read, keeping only the lines that answer your question; the announcement cites one test log shrinking from 10,061 tokens to 296 (vendor-reported). The site also reports its own agent cost 21% less than Codex per solved task on Terminal-Bench 4 on GPT-6.1 Sol, and was level with Claude Code within noise on Claude Opus 5.5 (vendor-reported Nov 2026 runs, unverified). Sandbox pricing is usage-based in USD at $0.01 per core-hour and $0.0025 per GiB-hour while running, with local NVMe disk and network included; the site's comparison claims 83% less than E2B at the same size and hours (vendor-reported, plan fees and credits left out for both).",
+  "resource_type": "service-platform",
+  "topics": [
+    "ai-agents",
+    "cloud-infrastructure"
+  ],
+  "use_cases": [
+    "manage-agents",
+    "generate-code"
+  ],
+  "interfaces": [
+    "desktop",
+    "web",
+    "cli"
+  ],
+  "technologies": [
+    "mcp-protocol"
+  ],
+  "license": null,
+  "open_source": null,
+  "display_period": "26 Nov–3 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "web-app"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "ROman"
+  },
+  "shared_on": "2026-11-30",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

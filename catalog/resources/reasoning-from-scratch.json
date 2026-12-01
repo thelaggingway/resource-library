@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "id": "reasoning-from-scratch",
+  "title": "reasoning-from-scratch",
+  "canonical_url": "https://github.com/rasbt/reasoning-from-scratch",
+  "brief": "The open-source code companion to Sebastian Raschka's book Build a Reasoning Model (From Scratch): a step-by-step PyTorch implementation that starts from a pre-trained Qwen3 base model and adds reasoning with inference-time scaling, self-refinement, GRPO reinforcement learning and distillation. Chapters run mostly on consumer hardware, with exercises, a companion video course and checkpoints for the RL and distillation chapters.",
+  "caveat": null,
+  "details": "reasoning-from-scratch is the official code companion to Sebastian Raschka's book Build a Reasoning Model (From Scratch) (Manning, ISBN 9781633434677), a hands-on PyTorch course that starts from a pre-trained Qwen3 base model and adds reasoning step by step. It covers evaluating reasoning models, inference-time scaling with sampling, self-consistency and self-refinement, GRPO reinforcement learning with verifiable rewards, and distilling a reasoning model for efficient inference, with exercises and solutions per chapter plus a companion video course. The main chapters are designed to run mostly on consumer hardware without specialized servers, using a GPU automatically when available, and the repo includes checkpoints for the GRPO and distillation chapters. It is the follow-up to Raschka's Build a Large Language Model (From Scratch) and is Apache-2.0 licensed.",
+  "resource_type": "repository",
+  "topics": [
+    "ai-agents",
+    "inference"
+  ],
+  "use_cases": [
+    "learn-technique",
+    "run-inference"
+  ],
+  "interfaces": [],
+  "technologies": [
+    "python"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "26 Nov–3 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "ROman"
+  },
+  "shared_on": "2026-11-30",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

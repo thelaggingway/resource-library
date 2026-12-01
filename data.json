@@ -3057,6 +3057,95 @@
     "details": "CrowLLM is a single-key inference gateway: point any OpenAI-compatible client at crowllm.com and switch models by changing the model string, with the same key serving Claude-, Gemini-, GPT- and DeepSeek-family models, plus Anthropic- and Gemini-shaped endpoints. It adds failover to another upstream serving the same model when one fails, passes provider cache-read discounts through to the bill, and never bills a 429'd attempt, according to the operator. Pricing is pay-as-you-go per token, with free models available after signing in with Discord (no card) and a monthly pass the operator says buys about five times the credit of the same money as a top-up (vendor-reported, unverified). The service is run solo by its builder, with no registered company yet (both operator-stated), and its free-model shelf rotates, so check the live pricing page before relying on a :free model."
   },
   {
+    "title": "fast-decomp",
+    "week": "26 Nov–3 Dec 2026",
+    "url": "https://github.com/DimitriFourny/fast-decomp",
+    "sharer": "Alp",
+    "date": "30 Nov",
+    "categories": [
+      "dev-tool",
+      "github"
+    ],
+    "brief": "fast-decomp is an open-source static x86-64 decompiler written in Rust that turns every function of a PE or ELF binary into C-like pseudocode, fast enough to decompile the whole Godot editor (137,813 functions) in 23 seconds on 6 cores, so a person or an AI agent can read, search and annotate the program. Guesses are marked \"likely\" rather than stated as fact, annotations live in a plain-text project next to the binary, and results are served over JSON or MCP for agent workflows.",
+    "id": "fast-decomp",
+    "warning": "Experimental — the author reports 201–543× faster than Ghidra 12.2 headless on the same stripped binaries (vendor-reported, measured 24 Nov 2026) and that reviewers found wrong statements in about one C++ text in ten, so verify output before trusting it.",
+    "details": "fast-decomp is a static x86-64 decompiler written in Rust that turns every function of a PE or ELF binary into C-like pseudocode. It is built for whole-program work: the author reports decompiling the Godot editor's 137,813 functions in 23 seconds on 6 cores, and 201 to 543 times faster than Ghidra 12.2 headless on the same stripped binaries (vendor-reported, measured 24 Nov 2026). Output marks guesses as 'likely' and prints what it cannot understand as explicit unknowns instead of dropping them, and annotations (names, types, comments) live in a plain-text project directory next to the binary with an AGENTS.md written for that binary. A serve mode answers JSON queries from memory and an MCP mode exposes the same tools to coding agents, so the decompilation doubles as a searchable reference an agent can query while working. It is experimental and x86-64 only, MIT licensed, and the pseudocode does not recompile."
+  },
+  {
+    "title": "Caveman",
+    "week": "26 Nov–3 Dec 2026",
+    "url": "https://caveman.so/",
+    "sharer": "ROman",
+    "date": "30 Nov",
+    "categories": [
+      "ai-tool",
+      "web-app"
+    ],
+    "brief": "Caveman is an agent platform with a free desktop app, Caveman Code, that runs Claude Agent, Codex, Cursor and its own agent in tabs on your existing subscriptions and keys, plus Caveman Cloud for building, deploying and evaluating agents with sandboxes. Its Caveman 5 skill ships a 3.6 MB local model that compresses what your coding agent is about to read, keeping only the lines that answer your question — one test log went from 10,061 tokens to 296.",
+    "id": "caveman",
+    "warning": "The 21%-cheaper-than-Codex Terminal-Bench 4 claim and the token-saving figures are vendor-reported (Nov 2026 runs, per the site) and unverified; Caveman Cloud is priced separately from the free Code app.",
+    "details": "Caveman is an agent platform from a Y Combinator-backed team, built around two products: Caveman Code, a free desktop app that runs Claude Agent, Codex, Cursor and Caveman's own agent in tabs on your existing subscriptions and keys, and Caveman Cloud, which builds, deploys, connects and evaluates agents with Firecracker sandboxes. The Caveman 5 skill ships a 3.6 MB model that runs on your laptop with no API call and compresses what your coding agent is about to read, keeping only the lines that answer your question; the announcement cites one test log shrinking from 10,061 tokens to 296 (vendor-reported). The site also reports its own agent cost 21% less than Codex per solved task on Terminal-Bench 4 on GPT-6.1 Sol, and was level with Claude Code within noise on Claude Opus 5.5 (vendor-reported Nov 2026 runs, unverified). Sandbox pricing is usage-based in USD at $0.01 per core-hour and $0.0025 per GiB-hour while running, with local NVMe disk and network included; the site's comparison claims 83% less than E2B at the same size and hours (vendor-reported, plan fees and credits left out for both)."
+  },
+  {
+    "title": "reasoning-from-scratch",
+    "week": "26 Nov–3 Dec 2026",
+    "url": "https://github.com/rasbt/reasoning-from-scratch",
+    "sharer": "ROman",
+    "date": "30 Nov",
+    "categories": [
+      "ai-tool",
+      "github"
+    ],
+    "brief": "The open-source code companion to Sebastian Raschka's book Build a Reasoning Model (From Scratch): a step-by-step PyTorch implementation that starts from a pre-trained Qwen3 base model and adds reasoning with inference-time scaling, self-refinement, GRPO reinforcement learning and distillation. Chapters run mostly on consumer hardware, with exercises, a companion video course and checkpoints for the RL and distillation chapters.",
+    "id": "reasoning-from-scratch",
+    "warning": "",
+    "details": "reasoning-from-scratch is the official code companion to Sebastian Raschka's book Build a Reasoning Model (From Scratch) (Manning, ISBN 9781633434677), a hands-on PyTorch course that starts from a pre-trained Qwen3 base model and adds reasoning step by step. It covers evaluating reasoning models, inference-time scaling with sampling, self-consistency and self-refinement, GRPO reinforcement learning with verifiable rewards, and distilling a reasoning model for efficient inference, with exercises and solutions per chapter plus a companion video course. The main chapters are designed to run mostly on consumer hardware without specialized servers, using a GPU automatically when available, and the repo includes checkpoints for the GRPO and distillation chapters. It is the follow-up to Raschka's Build a Large Language Model (From Scratch) and is Apache-2.0 licensed."
+  },
+  {
+    "title": "Rate My GitHub",
+    "week": "26 Nov–3 Dec 2026",
+    "url": "https://www.ratemygithub.com/",
+    "sharer": "thelaggingway",
+    "date": "30 Nov",
+    "categories": [
+      "web-app",
+      "ai-tool"
+    ],
+    "brief": "Rate My GitHub runs a three-pass AI pipeline over a GitHub username's actual code and scores it across six rubric dimensions, placing the profile on a permanent arcade leaderboard with a tier, a numeric score and a roast. 3,942 profiles are ranked at the time of sharing, from torvalds at 96.1 down.",
+    "id": "rate-my-github",
+    "warning": "Scores and roasts are AI-generated entertainment, not an objective assessment of a developer — treat the leaderboard as fun, not a hiring signal.",
+    "details": "Rate My GitHub is a web app that scores any GitHub profile with a three-pass AI pipeline that reads the profile's actual code and rates it across six rubric dimensions, then places it on a permanent arcade leaderboard with a tier, a numeric score and a roast. At the time of sharing it ranked 3,942 profiles, led by torvalds at 96.1, and published a daily set of roasts drawn from real repos. It is a novelty ranking rather than a serious assessment: the scores and roasts are AI-generated and the six dimensions are not named on the site, so treat a placement as entertainment. The site is free to browse and check any public username."
+  },
+  {
+    "title": "AI for UI — Build Something New",
+    "week": "26 Nov–3 Dec 2026",
+    "url": "https://aiforui.dev/build-something-new",
+    "sharer": "asx",
+    "date": "30 Nov",
+    "categories": [
+      "ai-tool"
+    ],
+    "brief": "A five-skill workflow from Emil Kowalski for taking one piece of UI from idea to shippable: prototype several versions, animate the chosen one, stress it with bad data, review the motion before the PR, and save your corrections as rules in DESIGN.md. The skills run in order in your coding agent, and the page spells out each step with a share-menu example you adapt to your own component.",
+    "id": "ai-for-ui-build-something-new",
+    "warning": "The workflow page is free to read; the skills come from Kowalski's AI for UI course, with enrollment reopening 8 Dec 2026 — check the skill pages for install access.",
+    "details": "Build Something New is a five-skill workflow from Emil Kowalski for taking one piece of UI from an idea to something shippable, published 29 Nov 2026 on aiforui.dev. Run in order, the skills prototype several versions of a component (/prototype), animate the chosen one (/animate), stress it with bad data and add a dev-only demo/worst-case toggle (/break-ui), review the motion before the PR with Approve or Block findings (/review-animations), and save your corrections as rules in DESIGN.md (/learn-taste). The page walks through each step with a share-menu example you adapt to your own component, and notes the skills come from Kowalski's AI for UI course, with enrollment reopening 8 Dec 2026. The workflow page itself is free to read; check the individual skill pages for install access."
+  },
+  {
+    "title": "pi-singularity-lanes-provider",
+    "week": "26 Nov–3 Dec 2026",
+    "url": "https://github.com/thelaggingway/thelaggingway-pi-singularity-lanes-provider",
+    "sharer": "thelaggingway",
+    "date": "30 Nov",
+    "categories": [
+      "dev-tool",
+      "github"
+    ],
+    "brief": "An open-source pi provider extension that runs DeepSeek V4.1 Flash on Singularity Reserved Lanes you book by the hour ($0.20 per lane-hour, two concurrent requests per lane), with 1M context, images, tools and reasoning at off/high/max. Its /lanes command checks open hours, books and cancels lane-hours from inside pi (asking first), and pi's footer counts down the time left on your current lane.",
+    "id": "pi-singularity-lanes-provider",
+    "warning": "Requires a paid Singularity account and booked lane-hours — requests outside a booked hour fail; the repo is brand-new (created 30 Nov 2026) and is the sharer's own project.",
+    "details": "pi-singularity-lanes-provider is an open-source pi extension (MIT) that runs DeepSeek V4.1 Flash on Singularity Reserved Lanes, booked by the hour at $0.20 per lane-hour in USD with two concurrent requests per lane. It registers the model with 1M context, image input, tools and reasoning at off/high/max, and its /lanes command checks open hours, books clock hours or starts immediately, cancels with a refund up to an hour before start, and always asks first; pi's footer counts down the time left on a running lane. The author verified the behaviour live during a booked hour on 30 Nov 2026 and documents where the gateway disagrees with the lanes website, including a 1M context window against the site's 262,144 figure and reasoning arriving as reasoning_content. It is a different product from the pay-per-token SingularityAPI, which uses different hosts, keys and credit balances, and it needs a Singularity account plus a lane-agent token for booking and the countdown. The repo is brand-new, created 30 Nov 2026 by the channel member who shared it."
+  },
+  {
     "title": "Annnimate",
     "week": "1–8 Oct 2026",
     "url": "https://annnimate.com",

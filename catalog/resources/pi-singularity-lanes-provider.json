@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "pi-singularity-lanes-provider",
+  "title": "pi-singularity-lanes-provider",
+  "canonical_url": "https://github.com/thelaggingway/thelaggingway-pi-singularity-lanes-provider",
+  "brief": "An open-source pi provider extension that runs DeepSeek V4.1 Flash on Singularity Reserved Lanes you book by the hour ($0.20 per lane-hour, two concurrent requests per lane), with 1M context, images, tools and reasoning at off/high/max. Its /lanes command checks open hours, books and cancels lane-hours from inside pi (asking first), and pi's footer counts down the time left on your current lane.",
+  "caveat": "Requires a paid Singularity account and booked lane-hours — requests outside a booked hour fail; the repo is brand-new (created 30 Nov 2026) and is the sharer's own project.",
+  "details": "pi-singularity-lanes-provider is an open-source pi extension (MIT) that runs DeepSeek V4.1 Flash on Singularity Reserved Lanes, booked by the hour at $0.20 per lane-hour in USD with two concurrent requests per lane. It registers the model with 1M context, image input, tools and reasoning at off/high/max, and its /lanes command checks open hours, books clock hours or starts immediately, cancels with a refund up to an hour before start, and always asks first; pi's footer counts down the time left on a running lane. The author verified the behaviour live during a booked hour on 30 Nov 2026 and documents where the gateway disagrees with the lanes website, including a 1M context window against the site's 262,144 figure and reasoning arriving as reasoning_content. It is a different product from the pay-per-token SingularityAPI, which uses different hosts, keys and credit balances, and it needs a Singularity account plus a lane-agent token for booking and the countdown. The repo is brand-new, created 30 Nov 2026 by the channel member who shared it.",
+  "resource_type": "repository",
+  "topics": [
+    "ai-agents",
+    "inference"
+  ],
+  "use_cases": [
+    "run-inference",
+    "manage-agents"
+  ],
+  "interfaces": [
+    "cli"
+  ],
+  "technologies": [
+    "typescript"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "26 Nov–3 Dec 2026",
+  "legacy_categories": [
+    "dev-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "thelaggingway"
+  },
+  "shared_on": "2026-11-30",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}
