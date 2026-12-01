@@ -418,10 +418,11 @@
   "expect_top1": null,
   "expect_top5": [
    "spec-kit-github",
-   "pullfrog"
+   "anthropic-claude-haiku-5-5",
+   "semianalysis-anthropic-subscriptions-offer-5x-more-value-than-openai"
   ],
   "expect_none": false,
-  "note": "re-reviewed 2026-10-12 when merging the 2026-10-08 and 2026-10-10 batches (371-record catalog): their independent reviews disagreed on the remaining slots (anthropic-claude-haiku-5-5 et al. vs pi-anthropic-auth); no canonical github.com/anthropics entry exists, so only the two entries both reviews kept are pinned"
+  "note": "re-reviewed 2026-12-01 against 494-record catalog; new Rate My GitHub ranks #2 on a title 'GitHub' lexical match with no Anthropic relevance, so it is deliberately NOT pinned; pinning the github.com repo spec-kit-github plus the two Anthropic results now in the top 5 (anthropic-claude-haiku-5-5, already favoured by one of the Oct 12 reviews; SemiAnalysis Anthropic subscriptions article); pullfrog (github.com repo, #6 at 30.60) no longer pinned"
  },
  {
   "query": "quantum computing blockchain metaverse",

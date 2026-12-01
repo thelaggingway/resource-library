@@ -1,6 +1,6 @@
 {
-  "migrated": 488,
-  "source_rows": 488,
+  "migrated": 494,
+  "source_rows": 494,
   "order_preserved": true,
   "all_fields_equal": true,
   "rows": [
@@ -3363,6 +3363,102 @@
       "all_equal": true,
       "shared_on": "2026-11-30",
       "date_evidence": "posted '30 Nov' within documented #providers lifetime 2026-07-20..2026-09-25 (raw/providers_2026-07-20_to_2026-09-25.md)"
+    },
+    {
+      "id": "fast-decomp",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-11-30",
+      "date_evidence": "posted '30 Nov' inside week label '26 Nov–3 Dec 2026'"
+    },
+    {
+      "id": "caveman",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-11-30",
+      "date_evidence": "posted '30 Nov' inside week label '26 Nov–3 Dec 2026'"
+    },
+    {
+      "id": "reasoning-from-scratch",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-11-30",
+      "date_evidence": "posted '30 Nov' inside week label '26 Nov–3 Dec 2026'"
+    },
+    {
+      "id": "rate-my-github",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-11-30",
+      "date_evidence": "posted '30 Nov' inside week label '26 Nov–3 Dec 2026'"
+    },
+    {
+      "id": "ai-for-ui-build-something-new",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-11-30",
+      "date_evidence": "posted '30 Nov' inside week label '26 Nov–3 Dec 2026'"
+    },
+    {
+      "id": "pi-singularity-lanes-provider",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-11-30",
+      "date_evidence": "posted '30 Nov' inside week label '26 Nov–3 Dec 2026'"
     },
     {
       "id": "annnimate",
