@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "id": "fenrir-unlimited",
+  "title": "Fenrir Unlimited",
+  "canonical_url": "https://fenrir.lio.id/unlimited",
+  "brief": "Fenrir Unlimited is a flat-rate plan serving DeepSeek-V4.1-Flash for US$15 per 30 days, with no token counting and up to 350 tokens per second. Only 100 founding spots are offered, and the vendor claims zero data retention.",
+  "caveat": "Speed and \"zero data retention\" are vendor claims, unverified; the 100-spot founding cap means the plan may sell out, and channel discussion notes a 1-concurrent limit (unverified). Single-model offering — DeepSeek-V4.1-Flash only.",
+  "details": "Fenrir Unlimited is a flat-rate plan from Fenrir (fenrir.lio.id) serving DeepSeek-V4.1-Flash for US$15 per 30 days, with no token counting and up to 350 tokens per second. The vendor claims zero data retention and offers only 100 founding spots. (Coverage note: written from the Discord embed — the live page is JavaScript-rendered and returned title-only text on fetch, so plan details beyond the embed could not be verified directly.)",
+  "resource_type": "provider",
+  "topics": [
+    "inference"
+  ],
+  "use_cases": [
+    "run-inference"
+  ],
+  "interfaces": [
+    "api"
+  ],
+  "technologies": [],
+  "license": null,
+  "open_source": null,
+  "display_period": "providers",
+  "legacy_categories": [
+    "providers"
+  ],
+  "source": {
+    "channel": "providers",
+    "sharer": "nixerman"
+  },
+  "shared_on": "2026-12-01",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

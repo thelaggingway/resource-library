@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "id": "fframes",
+  "title": "fframes",
+  "canonical_url": "https://fframes.studio/",
+  "brief": "fframes is an open-source Rust and SVG framework for vibe-coding video on the GPU instead of waiting on a browser to render it. You describe motion in code, preview with live reload, and render the finished video to a file — the project rebuilt a Jordan Watkins film end to end as its demo (repo: github.com/dmtrKovalenko/fframes).",
+  "caveat": "Very new and demo-stage — the showcase is a single 20-second promo rebuild; check the repo for current features before adopting.",
+  "details": "fframes is an open-source Rust and SVG framework for building video in code on the GPU, aimed at vibe-coding video instead of waiting for a browser page to render. You write motion in Rust, preview it in an editor with live reload, and render the finished video to a file with a just command. The showcase example is made-of-motion, a 20-second promo with pixel objects, a perspective carousel, thermal shaders and per-exposure vector ink, adapted from a Jordan Watkins reference film with the original cut boundaries and audio retained. The repository is github.com/dmtrKovalenko/fframes, and the project is very new, with the single showcase demo as its public proof so far.",
+  "resource_type": "library-framework",
+  "topics": [
+    "design",
+    "developer-tools"
+  ],
+  "use_cases": [
+    "create-media"
+  ],
+  "interfaces": [
+    "cli"
+  ],
+  "technologies": [
+    "rust"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "26 Nov–3 Dec 2026",
+  "legacy_categories": [
+    "dev-tool"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "asx"
+  },
+  "shared_on": "2026-12-01",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

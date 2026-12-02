@@ -166,13 +166,13 @@
   "expect_top1": null,
   "expect_top5": [
    "rust-foundation-trusted-training-rftt",
+   "laravel-rust",
    "tsrs-typescript-ported-to-rust",
    "blessed-rs",
-   "beads-rust",
-   "bevy"
+   "beads-rust"
   ],
   "expect_none": false,
-  "note": "re-reviewed 2026-10-24 against 412-record catalog; tsrs (Rust port of the TypeScript compiler, Cloudflare collab) legitimately re-ranked #2, shifting fff to #6"
+  "note": "re-reviewed 2026-12-02 against 503-record catalog; new laravel-rust (full-stack Rust framework, added 2 Dec) legitimately ranks #2, shifting bevy to #6"
  },
  {
   "query": "model weights huggingface",
@@ -379,12 +379,13 @@
   "filters": {},
   "expect_top1": null,
   "expect_top5": [
-   "experiential-labs",
-   "zyloo",
-   "xplabs-experiential"
+   "fenrir-unlimited",
+   "morph-ultra",
+   "tokenportal",
+   "zyloo"
   ],
   "expect_none": false,
-  "note": "re-reviewed 2026-10-20 against 401-record catalog; new xplabs-experiential (announced free DeepSeek tier) ranks #1, shifting aster to #7"
+  "note": "re-reviewed 2026-12-02 against 503-record catalog; new fenrir-unlimited ($15/30d unlimited DeepSeek) ranks #1 and tokenportal (unlimited plans) #4 alongside morph-ultra (flat-rate unlimited) \u2014 the catalog's unlimited-inference providers; react-native-deploy still ranks #2 on 'unlimited free' wording but is a mobile-build tool, not inference, so it is not in the expectation"
  },
  {
   "query": "zero data retention",
@@ -457,13 +458,13 @@
   "expect_top1": null,
   "expect_top5": [
    "z-ai",
+   "60db-token-factory",
    "anthropic-claude-haiku-5-5",
    "baseten",
-   "piramyd-cloud",
-   "refuseless"
+   "infron"
   ],
   "expect_none": false,
-  "note": "re-reviewed 2026-11-29 against 487-record catalog; new z-ai (OpenAI-compatible API provider) ranks #1, shifting scalattice to #6"
+  "note": "re-reviewed 2026-12-02 against 503-record catalog; new 60db-token-factory and infron (both OpenAI-compatible API providers, added 2 Dec) legitimately rank #2 and #5, shifting piramyd-cloud and refuseless to #6-7"
  },
  {
   "query": "benchmark",

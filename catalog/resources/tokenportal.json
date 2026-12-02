@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "tokenportal",
+  "title": "TokenPortal",
+  "canonical_url": "https://tokenportal.id/pricing",
+  "brief": "TokenPortal is an Indonesian AI gateway selling one OpenAI-compatible API key for Claude, GPT, DeepSeek, GLM, Kimi, Qwen, Grok and more, with pay-as-you-go balance that never expires or flat unlimited plans from Rp10,000 per day to Rp75,000 per 30 days. The unlimited plans cover 18 models including DeepSeek V4.1 Flash, GLM 5.3 Flash and Grok 4.7, paid by QRIS, card or crypto.",
+  "caveat": "Savings of 60–97% versus official prices are vendor-measured and unverified; premium models (Claude, GPT) are pay-per-token only, not part of Unlimited. Prices are in Indonesian Rupiah (Rp75,000 per 30 days is about US$4.50); a channel member warned that cheap reseller routers can be a data risk, and the model list includes uncensored variants.",
+  "details": "TokenPortal is an Indonesian AI gateway that sells one OpenAI-compatible API key (base URL tokenportal.id/v1) for Claude, GPT, DeepSeek, GLM, Kimi, Qwen, Grok and more, working with Cursor, Cline, Claude Code, Aider and the OpenAI SDK. Unlimited plans run from Rp10,000 per day to Rp75,000 per 30 days (Indonesian Rupiah; about US$4.50 a month at the monthly rate) and cover 18 models including DeepSeek V4.1 Flash, GLM 5.3 Flash and Grok 4.7, with a fair-use policy of an hourly rate limit and a per-request prompt-size limit rather than a token quota. Premium models such as Claude and GPT are pay-per-token only, billed from a balance that never expires, with vendor-measured savings of 60 to 97 percent versus official prices (unverified) and up to 92 percent off Claude and 94 percent off GPT (vendor-reported). The model list also includes uncensored and jailbreak variants, and a channel member warned that cheap reseller routers can be a data risk, so treat API-key trust accordingly.",
+  "resource_type": "provider",
+  "topics": [
+    "inference"
+  ],
+  "use_cases": [
+    "run-inference"
+  ],
+  "interfaces": [
+    "api"
+  ],
+  "technologies": [
+    "openai-api"
+  ],
+  "license": null,
+  "open_source": null,
+  "display_period": "providers",
+  "legacy_categories": [
+    "providers"
+  ],
+  "source": {
+    "channel": "providers",
+    "sharer": "one_phantomic"
+  },
+  "shared_on": "2026-12-01",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}
