@@ -1,6 +1,6 @@
 # Inference providers — curated from CheapInfra #providers
 
-131 curated providers, with briefs.
+133 curated providers, with briefs.
 
 ## Isoquant
 - URL: https://isoquant.ai/
@@ -331,6 +331,18 @@
 - Shared by: one_phantomic (1 Dec)
 - Categories: providers
 - Brief: TokenPortal is an Indonesian AI gateway selling one OpenAI-compatible API key for Claude, GPT, DeepSeek, GLM, Kimi, Qwen, Grok and more, with pay-as-you-go balance that never expires or flat unlimited plans from Rp10,000 per day to Rp75,000 per 30 days. The unlimited plans cover 18 models including DeepSeek V4.1 Flash, GLM 5.3 Flash and Grok 4.7, paid by QRIS, card or crypto.
+
+## Perch AI
+- URL: https://perchai.app/pricing
+- Shared by: baanish (3 Dec)
+- Categories: providers
+- Brief: Perch AI is a subscription service for hosted frontier-model access — Gemini, Claude, GPT and more — through its web, desktop and CLI apps, with a free Starter tier and $10/mo Pro and $30/mo Ultra plans carrying included usage allowances. It can pick the model for you or let you choose, reads screenshots and scanned documents on every plan, and lets you bring your own key from any OpenAI-compatible provider.
+
+## Numes
+- URL: https://numes.ai/
+- Shared by: scarywood75 (2 Dec)
+- Categories: providers
+- Brief: Numes is an OpenAI-compatible inference marketplace that routes each request across independent verified providers — about 150 models — picking the fastest, lowest-cost endpoint ready to serve it, with one API key and pay-per-request billing from a USD or Bitcoin balance. It works with OpenCode, Pi, OMP and any OpenAI-compatible client, lists some open-weight models at $0, and lets anyone with spare GPU capacity sell inference through it.
 
 ## Prism Inference
 - URL: https://prisminference.com/pricing

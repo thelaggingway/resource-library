@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "id": "counterstrike-dataset",
+  "title": "CounterStrike-Dataset",
+  "canonical_url": "https://github.com/AnirudhhRamesh/CounterStrike-Dataset",
+  "brief": "CounterStrike-1K is a large-scale Counter-Strike 2 gameplay dataset from ETH Zürich research: 65,080 clips (1,209 POV-hours) of professional HLTV matches across 8 maps, capturing all ten players at 1280×720 and 32 FPS with aligned 64 Hz actions, game states, events, 2D boxes, masks, 3D poses and camera matrices. It ships with a Python reader, quickstart notebooks and a WebDataset pipeline for multi-agent world modeling, action modeling and 3D scene understanding, and is published as a NeurIPS 2026 dataset paper.",
+  "caveat": "Released under CC BY-NC 4.0 for non-commercial research only.",
+  "details": "CounterStrike-1K is a Counter-Strike 2 gameplay dataset built for multi-agent world modeling, action modeling and 3D scene understanding: 65,080 clips totalling 1,209 POV-hours from 318 professional HLTV matches across eight maps (Ancient, Anubis, Cache, Dust II, Inferno, Mirage, Nuke, Overpass). Every retained round captures all ten players at 1280x720 and 32 FPS with lossless audio, aligned 64 Hz replay actions, player and game states, sparse game events, 2D visibility and bounding boxes, pixel-accurate masks, 3D skeletal poses and camera matrices. The repository ships a Python dataset reader that streams releases from Hugging Face, quickstart and filtering notebooks, a local round viewer with MP4 export, and the full capture and annotation pipeline so the dataset can be regenerated from raw .dem files. Smaller and larger releases follow the same pipeline (Tiny, 0.1K and 1K uploaded; 10K and 25K in progress pending a Hugging Face storage grant), and the work is published as a NeurIPS 2026 dataset paper. It is released under CC BY-NC 4.0 for non-commercial research only.",
+  "resource_type": "dataset",
+  "topics": [
+    "ai-agents"
+  ],
+  "use_cases": [
+    "learn-technique"
+  ],
+  "interfaces": [],
+  "technologies": [
+    "python"
+  ],
+  "license": null,
+  "open_source": null,
+  "display_period": "26 Nov–3 Dec 2026",
+  "legacy_categories": [
+    "github",
+    "ai-tool"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "thelaggingway"
+  },
+  "shared_on": "2026-12-02",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

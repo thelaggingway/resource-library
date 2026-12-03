@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "id": "numes",
+  "title": "Numes",
+  "canonical_url": "https://numes.ai/",
+  "brief": "Numes is an OpenAI-compatible inference marketplace that routes each request across independent verified providers — about 150 models — picking the fastest, lowest-cost endpoint ready to serve it, with one API key and pay-per-request billing from a USD or Bitcoin balance. It works with OpenCode, Pi, OMP and any OpenAI-compatible client, lists some open-weight models at $0, and lets anyone with spare GPU capacity sell inference through it.",
+  "caveat": "Free :free offers appear and vanish with provider prices and never fall back to paid endpoints; the catalogue includes uncensored community builds of some models; the free Ergo access that prompted the share is for a limited time.",
+  "details": "Numes is an OpenAI-compatible inference marketplace launched in November 2026: one API key reaches the models in its public catalogue — Numes says about 150 — served by independent, verified providers, and each request is routed to the fastest, lowest-cost endpoint ready to serve it, with failover if an endpoint fails before producing output. Billing is pay-per-request from a USD balance funded by card or a Bitcoin balance funded on-chain or over Lightning, and some open-weight models are listed at $0 under a :free suffix that never falls back to a paid endpoint. It works with OpenCode, Pi, OMP and any OpenAI-compatible client, and the public catalogue lists models, endpoints, prices and measured performance without signing in. Anyone with spare GPU capacity can also sell inference on Numes by running its CLI agent against a local engine such as Ollama or vLLM, or by connecting an upstream API. The share that prompted this entry announced Amazon's open-weights Ergo model live on Numes, free for a limited time.",
+  "resource_type": "provider",
+  "topics": [
+    "inference"
+  ],
+  "use_cases": [
+    "run-inference"
+  ],
+  "interfaces": [
+    "api",
+    "cli"
+  ],
+  "technologies": [
+    "openai-api"
+  ],
+  "license": null,
+  "open_source": null,
+  "display_period": "providers",
+  "legacy_categories": [
+    "providers"
+  ],
+  "source": {
+    "channel": "providers",
+    "sharer": "scarywood75"
+  },
+  "shared_on": "2026-12-02",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

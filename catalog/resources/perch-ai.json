@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "perch-ai",
+  "title": "Perch AI",
+  "canonical_url": "https://perchai.app/pricing",
+  "brief": "Perch AI is a subscription service for hosted frontier-model access — Gemini, Claude, GPT and more — through its web, desktop and CLI apps, with a free Starter tier and $10/mo Pro and $30/mo Ultra plans carrying included usage allowances. It can pick the model for you or let you choose, reads screenshots and scanned documents on every plan, and lets you bring your own key from any OpenAI-compatible provider.",
+  "caveat": "No public API — Perch's internal endpoints are not for direct calls and may be blocked or rate-limited; Starter-plan usage may contribute to training data after de-identification (opt-out in Settings → Privacy); the $10 Pro price is an Early Access rate (list $20/mo after Early Access ends).",
+  "details": "Perch AI sells hosted access to frontier and open models through its own web, desktop and CLI apps rather than a public API: you subscribe and use the models inside Perch, with its Roost mode picking the model or manual selection letting you choose. Perch's pricing page lists a free Starter tier with $20 of monthly usage, Pro at $10 a month during Early Access (list price $20 after Early Access) with up to $150 of included usage, and Ultra at $30 a month with up to $450; the lineup spans Gemini, Claude and GPT models plus open models such as DeepSeek V4.1 Flash and GLM 5.3 Flash, and GLM 5.4 arrived on Perch on day one. You can also bring your own key from any OpenAI-compatible provider, in which case Perch's usage limits do not apply, and Perch reads screenshots and scanned documents for text-only models at no usage cost. Perch's internal endpoints are not a public API, so direct calls may be blocked or rate-limited, and Starter-plan usage may contribute to training data after de-identification unless opted out.",
+  "resource_type": "provider",
+  "topics": [
+    "inference"
+  ],
+  "use_cases": [
+    "run-inference"
+  ],
+  "interfaces": [
+    "web",
+    "desktop",
+    "cli"
+  ],
+  "technologies": [
+    "openai-api"
+  ],
+  "license": null,
+  "open_source": null,
+  "display_period": "providers",
+  "legacy_categories": [
+    "providers"
+  ],
+  "source": {
+    "channel": "providers",
+    "sharer": "baanish"
+  },
+  "shared_on": "2026-12-03",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}
