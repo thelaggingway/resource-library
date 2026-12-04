@@ -8319,6 +8319,553 @@
   },
   {
     "schema_version": "1.0",
+    "id": "60db-token-factory",
+    "title": "60dB Token Factory",
+    "canonical_url": "https://60db.ai/token-factory",
+    "brief": "60dB Token Factory serves the open-weight GLM-5.3-Flash coding model from 60db's own GPUs for a flat $200 per seat per month, with no token metering and a 1M-token context window. It plugs into Claude Code, OpenCode, Pi, Crush, Zed and any OpenAI-compatible agent through one API key, with OpenAI and Anthropic message formats, streaming, tool calls and automatic prompt caching.",
+    "caveat": "Requests and replies sent to Token Factory models are stored to train and improve 60db's models (API keys and detected secrets removed, stored under a pseudonymous workspace ID) — do not send code or data you are not allowed to share. Fair use caps each seat at 1 parallel request and 60 requests per minute, and one seat covers one machine at a time.",
+    "details": "60dB Token Factory is a flat-rate add-on to any 60dB workspace that serves the open-weight coding model 60db-glm-5.3-flash (based on GLM-5.3-Flash, MIT-licensed) from 60db's own GPUs for $200 per seat per month in USD, with no token metering and no 5-hour or weekly quota. One seat covers one machine at a time and includes unlimited tokens, a 1M-token context window, automatic prompt caching, streaming and tool calls, through both OpenAI-compatible chat completions and Anthropic messages endpoints, so it plugs into Claude Code, OpenCode, Pi, Crush, Zed and other agents by changing the base URL. Fair use caps each seat at 1 parallel request and 60 requests per minute, with HTTP 429 and a Retry-After header over the limit. Requests and replies sent to Token Factory models are stored to train and improve 60db models, with API keys and detected secrets removed and data held under a pseudonymous workspace ID, so do not send code or data you are not allowed to share. The vendor says more open models will arrive on the same plan and API key.",
+    "resource_type": "provider",
+    "topics": [
+      "inference",
+      "developer-tools"
+    ],
+    "use_cases": [
+      "run-inference",
+      "generate-code"
+    ],
+    "interfaces": [
+      "api"
+    ],
+    "technologies": [
+      "anthropic-api",
+      "openai-api"
+    ],
+    "license": null,
+    "open_source": null,
+    "display_period": "providers",
+    "legacy_categories": [
+      "providers"
+    ],
+    "source": {
+      "channel": "providers",
+      "sharer": "thelaggingway"
+    },
+    "shared_on": "2026-12-01",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "infron",
+    "title": "Infron",
+    "canonical_url": "https://infron.ai/",
+    "brief": "Infron is an inference broker that routes requests to DeepSeek, Qwen, GLM, Kimi, Claude, Gemini, GPT and more through one OpenAI-compatible API key, passing on partner pricing negotiated with Alibaba Cloud, AWS Bedrock and Google Cloud Vertex AI. Four service tiers trade latency for price — Priority, Standard, Flex and Batch — with separate capacity pools per tier, plus dedicated and custom deployments for sustained demand.",
+    "caveat": "Discount figures (50–65% off selected open-source models, 10–30% off closed-source) are vendor-stated, vary by model, provider and offer period, and platform fees are separate. The Kimi K3.1 Pro and GLM 5.3 free offer that prompted the share runs Dec 1–14 only.",
+    "details": "Infron is an inference broker that buys capacity through partnerships with Alibaba Cloud, AWS Bedrock and Google Cloud Vertex AI and passes the rates through a single OpenAI-compatible API, with one API key, provider preferences and fallbacks, and unified usage and billing. Public discounts are stated as 50 to 65 percent off selected open-source models and 10 to 30 percent off closed-source models (vendor-reported, varying by model, provider and offer period), and four service tiers — Priority, Standard, Flex and Batch — trade latency for price, with Flex up to 80 percent off list (vendor-reported) and separate capacity pools per tier so a slow Flex request queues rather than degrading the model. The platform also offers burst, dedicated and custom deployments sized around a model, region and throughput need. Infron states zero data retention by default, no training on customer content, and SOC 2 Type II audit in progress. The share was prompted by a free offer on Kimi K3.1 Pro and GLM 5.3 running Dec 1 to 14, 2026.",
+    "resource_type": "provider",
+    "topics": [
+      "inference"
+    ],
+    "use_cases": [
+      "run-inference"
+    ],
+    "interfaces": [
+      "api"
+    ],
+    "technologies": [
+      "openai-api"
+    ],
+    "license": null,
+    "open_source": null,
+    "display_period": "providers",
+    "legacy_categories": [
+      "providers"
+    ],
+    "source": {
+      "channel": "providers",
+      "sharer": "scarywood75"
+    },
+    "shared_on": "2026-12-01",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "fenrir-unlimited",
+    "title": "Fenrir Unlimited",
+    "canonical_url": "https://fenrir.lio.id/unlimited",
+    "brief": "Fenrir Unlimited is a flat-rate plan serving DeepSeek-V4.1-Flash for US$15 per 30 days, with no token counting and up to 350 tokens per second. Only 100 founding spots are offered, and the vendor claims zero data retention.",
+    "caveat": "Speed and \"zero data retention\" are vendor claims, unverified; the 100-spot founding cap means the plan may sell out, and channel discussion notes a 1-concurrent limit (unverified). Single-model offering — DeepSeek-V4.1-Flash only.",
+    "details": "Fenrir Unlimited is a flat-rate plan from Fenrir (fenrir.lio.id) serving DeepSeek-V4.1-Flash for US$15 per 30 days, with no token counting and up to 350 tokens per second. The vendor claims zero data retention and offers only 100 founding spots. (Coverage note: written from the Discord embed — the live page is JavaScript-rendered and returned title-only text on fetch, so plan details beyond the embed could not be verified directly.)",
+    "resource_type": "provider",
+    "topics": [
+      "inference"
+    ],
+    "use_cases": [
+      "run-inference"
+    ],
+    "interfaces": [
+      "api"
+    ],
+    "technologies": [],
+    "license": null,
+    "open_source": null,
+    "display_period": "providers",
+    "legacy_categories": [
+      "providers"
+    ],
+    "source": {
+      "channel": "providers",
+      "sharer": "nixerman"
+    },
+    "shared_on": "2026-12-01",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "tokenportal",
+    "title": "TokenPortal",
+    "canonical_url": "https://tokenportal.id/pricing",
+    "brief": "TokenPortal is an Indonesian AI gateway selling one OpenAI-compatible API key for Claude, GPT, DeepSeek, GLM, Kimi, Qwen, Grok and more, with pay-as-you-go balance that never expires or flat unlimited plans from Rp10,000 per day to Rp75,000 per 30 days. The unlimited plans cover 18 models including DeepSeek V4.1 Flash, GLM 5.3 Flash and Grok 4.7, paid by QRIS, card or crypto.",
+    "caveat": "Savings of 60–97% versus official prices are vendor-measured and unverified; premium models (Claude, GPT) are pay-per-token only, not part of Unlimited. Prices are in Indonesian Rupiah (Rp75,000 per 30 days is about US$4.50); a channel member warned that cheap reseller routers can be a data risk, and the model list includes uncensored variants.",
+    "details": "TokenPortal is an Indonesian AI gateway that sells one OpenAI-compatible API key (base URL tokenportal.id/v1) for Claude, GPT, DeepSeek, GLM, Kimi, Qwen, Grok and more, working with Cursor, Cline, Claude Code, Aider and the OpenAI SDK. Unlimited plans run from Rp10,000 per day to Rp75,000 per 30 days (Indonesian Rupiah; about US$4.50 a month at the monthly rate) and cover 18 models including DeepSeek V4.1 Flash, GLM 5.3 Flash and Grok 4.7, with a fair-use policy of an hourly rate limit and a per-request prompt-size limit rather than a token quota. Premium models such as Claude and GPT are pay-per-token only, billed from a balance that never expires, with vendor-measured savings of 60 to 97 percent versus official prices (unverified) and up to 92 percent off Claude and 94 percent off GPT (vendor-reported). The model list also includes uncensored and jailbreak variants, and a channel member warned that cheap reseller routers can be a data risk, so treat API-key trust accordingly.",
+    "resource_type": "provider",
+    "topics": [
+      "inference"
+    ],
+    "use_cases": [
+      "run-inference"
+    ],
+    "interfaces": [
+      "api"
+    ],
+    "technologies": [
+      "openai-api"
+    ],
+    "license": null,
+    "open_source": null,
+    "display_period": "providers",
+    "legacy_categories": [
+      "providers"
+    ],
+    "source": {
+      "channel": "providers",
+      "sharer": "one_phantomic"
+    },
+    "shared_on": "2026-12-01",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "grok-build",
+    "title": "Grok Build",
+    "canonical_url": "https://grok.com/product/build",
+    "brief": "Grok Build is the new name for Cursor (renamed 30 Nov 2026 after SpaceX's acquisition): the desktop coding app, rewritten from scratch, plus a terminal TUI running Cursor's agent harness with third-party models, and cloud agents that plan work and return pull requests. It routes each request across Grok, Anthropic, OpenAI and open-weight models, with shared Projects, an Agents SDK, review agents and a Git platform (Grok Origin) where agents open PRs at scale.",
+    "caveat": "The \"3–10× faster, uses less memory\" claim is vendor-reported from the 30 Nov announcement and unverified; the rename is days old, so docs and the @Build tagging switch (from 7 Dec) are still settling.",
+    "details": "Grok Build is the new name for Cursor, renamed 30 Nov 2026 after SpaceX acquired Cursor in August and folded SpaceXSI's and Cursor's coding products into one brand. The desktop app is the former Cursor editor rewritten from scratch, with the vendor reporting 3 to 10 times faster performance and lower memory use (vendor-reported, unverified), and the terminal TUI keeps its original interface while running Cursor's agent harness underneath, with third-party models built in; the TUI source is open under Apache 2.0 at github.com/xai-org/grok-build. The platform routes each request across Grok, Anthropic, OpenAI and open-weight models, and adds shared Projects, an Agents SDK, cloud agents that plan work and return pull requests, review agents for bugs and vulnerabilities, and Grok Origin, a Git platform where agents open PRs at scale. Teams tagging agents in Slack, GitHub, Linear or Jira switch from @Cursor to @Build starting 7 Dec 2026.",
+    "resource_type": "tool",
+    "topics": [
+      "ai-agents",
+      "developer-tools"
+    ],
+    "use_cases": [
+      "generate-code",
+      "manage-agents"
+    ],
+    "interfaces": [
+      "desktop",
+      "cli",
+      "web"
+    ],
+    "technologies": [],
+    "license": null,
+    "open_source": null,
+    "display_period": "26 Nov–3 Dec 2026",
+    "legacy_categories": [
+      "ai-tool",
+      "dev-tool"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "thelaggingway"
+    },
+    "shared_on": "2026-12-01",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "laravel-rust",
+    "title": "Laravel Rust",
+    "canonical_url": "https://laravel.com/rust",
+    "brief": "Laravel Rust is Laravel's new open-source, full-stack Rust framework — the familiar Laravel concepts (routing, typed models, queues, durable workflows, auth, Inertia) rebuilt on Tokio and Axum with compile-time checked queries. Laravel's own benchmark on Laravel Cloud reports 18× the peak throughput of Laravel PHP (1,774 vs 97 req/s) at an eighth of the memory, and every new app ships with AGENTS.md, CLAUDE.md and framework skills so coding agents work from the version-matched docs.",
+    "caveat": "The 18× throughput and memory figures are Laravel's own benchmark (vendor-reported, measured on Laravel Cloud under a 20-minute ramp); the framework launched 1 Dec 2026, so the ecosystem is brand-new.",
+    "details": "Laravel Rust is Laravel's full-stack Rust framework, bringing the familiar Laravel concepts to Rust: routing with async handlers, compile-time typed models and queries, migrations for PostgreSQL, MySQL and SQLite, auth and authorization, queues, durable multi-day workflows, scheduling, broadcasting over WebSockets, and Inertia for React, Vue or Svelte pages with server-side rendering. It is built on Tokio and Axum, compiles to native code with no interpreter or garbage collector, and Laravel's own benchmark on Laravel Cloud reports 18 times the peak throughput of Laravel PHP (1,774 versus 97 requests per second), an eighth of the memory and four times faster wake from scale-to-zero (vendor-reported, measured under a 20-minute ramp). Every new app ships with AGENTS.md, CLAUDE.md and focused framework skills, and the laravel-rust crate bundles the exact Markdown documentation for its Cargo.lock version so coding agents read the real guides on disk.",
+    "resource_type": "library-framework",
+    "topics": [
+      "web-development",
+      "backend"
+    ],
+    "use_cases": [
+      "build-interfaces"
+    ],
+    "interfaces": [
+      "web"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "license": null,
+    "open_source": true,
+    "display_period": "26 Nov–3 Dec 2026",
+    "legacy_categories": [
+      "dev-tool"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "asx"
+    },
+    "shared_on": "2026-12-01",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "openclaw",
+    "title": "OpenClaw",
+    "canonical_url": "https://openclaw.ai/",
+    "brief": "OpenClaw is an open-source personal AI assistant that lives on your own computer and does things from the chat apps you already use — clearing inboxes, managing calendars, checking in for flights — over WhatsApp, Telegram or Discord. It keeps persistent memory and context across sessions, runs cron jobs, reminders and background tasks, and builds its own skills for new tools, working with your existing model subscriptions.",
+    "caveat": "Bring your own model subscription or API key — OpenClaw routes your Claude, Copilot or other subscriptions rather than including inference. The shared link was a docs page for the Google AI Ultra setup; the entry is the project homepage.",
+    "details": "OpenClaw is an open-source personal AI assistant that runs on your own computer and works through the chat apps you already use — WhatsApp, Telegram or Discord — clearing inboxes, sending emails, managing calendars and checking in for flights. It keeps persistent memory and context across sessions, runs on a schedule with heartbeats, cron jobs and reminders, and builds its own skills for new tools, so it keeps extending itself by conversation. It routes your own model subscriptions and API keys rather than including inference: the documentation covers providers including Claude, Google Gemini (via API key, Vertex AI or the Google AI Ultra plan) and other models. Because context and skills live on your machine, not in a walled garden, it is self-hostable and hackable, and the project is community-built around the open-source codebase.",
+    "resource_type": "tool",
+    "topics": [
+      "ai-agents",
+      "productivity"
+    ],
+    "use_cases": [
+      "automate-workflows",
+      "manage-agents"
+    ],
+    "interfaces": [
+      "cli"
+    ],
+    "technologies": [],
+    "license": null,
+    "open_source": true,
+    "display_period": "26 Nov–3 Dec 2026",
+    "legacy_categories": [
+      "ai-tool",
+      "dev-tool"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "Thoor"
+    },
+    "shared_on": "2026-12-01",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "fframes",
+    "title": "fframes",
+    "canonical_url": "https://fframes.studio/",
+    "brief": "fframes is an open-source Rust and SVG framework for vibe-coding video on the GPU instead of waiting on a browser to render it. You describe motion in code, preview with live reload, and render the finished video to a file — the project rebuilt a Jordan Watkins film end to end as its demo (repo: github.com/dmtrKovalenko/fframes).",
+    "caveat": "Very new and demo-stage — the showcase is a single 20-second promo rebuild; check the repo for current features before adopting.",
+    "details": "fframes is an open-source Rust and SVG framework for building video in code on the GPU, aimed at vibe-coding video instead of waiting for a browser page to render. You write motion in Rust, preview it in an editor with live reload, and render the finished video to a file with a just command. The showcase example is made-of-motion, a 20-second promo with pixel objects, a perspective carousel, thermal shaders and per-exposure vector ink, adapted from a Jordan Watkins reference film with the original cut boundaries and audio retained. The repository is github.com/dmtrKovalenko/fframes, and the project is very new, with the single showcase demo as its public proof so far.",
+    "resource_type": "library-framework",
+    "topics": [
+      "design",
+      "developer-tools"
+    ],
+    "use_cases": [
+      "create-media"
+    ],
+    "interfaces": [
+      "cli"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "license": null,
+    "open_source": true,
+    "display_period": "26 Nov–3 Dec 2026",
+    "legacy_categories": [
+      "dev-tool"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "asx"
+    },
+    "shared_on": "2026-12-01",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "kiro",
+    "title": "Kiro",
+    "canonical_url": "https://kiro.dev/",
+    "brief": "Kiro is AWS's agentic AI engineering system — an IDE, CLI, web and mobile app plus Kiro Crew, persistent agents that pick up signals from Slack, GitHub, meetings and CI, build and verify in sandboxes, and hand back pull requests. Agents turn prompts into executable specs, validate code with tests and steering, and route each task to Claude, GPT or open-weight models like DeepSeek and Qwen.",
+    "caveat": "The free Kiro Pro month in the shared post is a December promo (credits granted 2 Dec, expiring 31 Jan) — not part of the product itself. Productivity testimonials (e.g. 35% uplift) are vendor-published and unverified.",
+    "details": "Kiro is AWS's agentic AI engineering system, available as an IDE, CLI, web interface and mobile app, plus Kiro Crew for persistent agents that keep working while you are away. Agents pick up signals from Slack, Teams, GitHub and GitLab issues, meetings and CI, triage them by size, build the fix in a fresh sandbox clone with tests and lint, and hand back a pull request with evidence the fix works, while workflows split long tasks into checked steps so agents cannot skip a failed test. It routes each task to Claude, GPT or open-weight models like DeepSeek and Qwen, or lets Auto choose, and turns prompts into executable specs that it validates for correctness. Kiro is free to get started, with the full system aimed at teams that want the whole software lifecycle — from signal to reviewed, verified code — run as a loop.",
+    "resource_type": "tool",
+    "topics": [
+      "ai-agents",
+      "developer-tools"
+    ],
+    "use_cases": [
+      "generate-code",
+      "manage-agents"
+    ],
+    "interfaces": [
+      "desktop",
+      "cli",
+      "web"
+    ],
+    "technologies": [],
+    "license": null,
+    "open_source": null,
+    "display_period": "26 Nov–3 Dec 2026",
+    "legacy_categories": [
+      "ai-tool",
+      "dev-tool"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "Thoor"
+    },
+    "shared_on": "2026-12-01",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "perch-ai",
+    "title": "Perch AI",
+    "canonical_url": "https://perchai.app/pricing",
+    "brief": "Perch AI is a subscription service for hosted frontier-model access — Gemini, Claude, GPT and more — through its web, desktop and CLI apps, with a free Starter tier and $10/mo Pro and $30/mo Ultra plans carrying included usage allowances. It can pick the model for you or let you choose, reads screenshots and scanned documents on every plan, and lets you bring your own key from any OpenAI-compatible provider.",
+    "caveat": "No public API — Perch's internal endpoints are not for direct calls and may be blocked or rate-limited; Starter-plan usage may contribute to training data after de-identification (opt-out in Settings → Privacy); the $10 Pro price is an Early Access rate (list $20/mo after Early Access ends).",
+    "details": "Perch AI sells hosted access to frontier and open models through its own web, desktop and CLI apps rather than a public API: you subscribe and use the models inside Perch, with its Roost mode picking the model or manual selection letting you choose. Perch's pricing page lists a free Starter tier with $20 of monthly usage, Pro at $10 a month during Early Access (list price $20 after Early Access) with up to $150 of included usage, and Ultra at $30 a month with up to $450; the lineup spans Gemini, Claude and GPT models plus open models such as DeepSeek V4.1 Flash and GLM 5.3 Flash, and GLM 5.4 arrived on Perch on day one. You can also bring your own key from any OpenAI-compatible provider, in which case Perch's usage limits do not apply, and Perch reads screenshots and scanned documents for text-only models at no usage cost. Perch's internal endpoints are not a public API, so direct calls may be blocked or rate-limited, and Starter-plan usage may contribute to training data after de-identification unless opted out.",
+    "resource_type": "provider",
+    "topics": [
+      "inference"
+    ],
+    "use_cases": [
+      "run-inference"
+    ],
+    "interfaces": [
+      "web",
+      "desktop",
+      "cli"
+    ],
+    "technologies": [
+      "openai-api"
+    ],
+    "license": null,
+    "open_source": null,
+    "display_period": "providers",
+    "legacy_categories": [
+      "providers"
+    ],
+    "source": {
+      "channel": "providers",
+      "sharer": "baanish"
+    },
+    "shared_on": "2026-12-03",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "numes",
+    "title": "Numes",
+    "canonical_url": "https://numes.ai/",
+    "brief": "Numes is an OpenAI-compatible inference marketplace that routes each request across independent verified providers — about 150 models — picking the fastest, lowest-cost endpoint ready to serve it, with one API key and pay-per-request billing from a USD or Bitcoin balance. It works with OpenCode, Pi, OMP and any OpenAI-compatible client, lists some open-weight models at $0, and lets anyone with spare GPU capacity sell inference through it.",
+    "caveat": "Free :free offers appear and vanish with provider prices and never fall back to paid endpoints; the catalogue includes uncensored community builds of some models; the free Ergo access that prompted the share is for a limited time.",
+    "details": "Numes is an OpenAI-compatible inference marketplace launched in November 2026: one API key reaches the models in its public catalogue — Numes says about 150 — served by independent, verified providers, and each request is routed to the fastest, lowest-cost endpoint ready to serve it, with failover if an endpoint fails before producing output. Billing is pay-per-request from a USD balance funded by card or a Bitcoin balance funded on-chain or over Lightning, and some open-weight models are listed at $0 under a :free suffix that never falls back to a paid endpoint. It works with OpenCode, Pi, OMP and any OpenAI-compatible client, and the public catalogue lists models, endpoints, prices and measured performance without signing in. Anyone with spare GPU capacity can also sell inference on Numes by running its CLI agent against a local engine such as Ollama or vLLM, or by connecting an upstream API. The share that prompted this entry announced Amazon's open-weights Ergo model live on Numes, free for a limited time.",
+    "resource_type": "provider",
+    "topics": [
+      "inference"
+    ],
+    "use_cases": [
+      "run-inference"
+    ],
+    "interfaces": [
+      "api",
+      "cli"
+    ],
+    "technologies": [
+      "openai-api"
+    ],
+    "license": null,
+    "open_source": null,
+    "display_period": "providers",
+    "legacy_categories": [
+      "providers"
+    ],
+    "source": {
+      "channel": "providers",
+      "sharer": "scarywood75"
+    },
+    "shared_on": "2026-12-02",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "counterstrike-dataset",
+    "title": "CounterStrike-Dataset",
+    "canonical_url": "https://github.com/AnirudhhRamesh/CounterStrike-Dataset",
+    "brief": "CounterStrike-1K is a large-scale Counter-Strike 2 gameplay dataset from ETH Zürich research: 65,080 clips (1,209 POV-hours) of professional HLTV matches across 8 maps, capturing all ten players at 1280×720 and 32 FPS with aligned 64 Hz actions, game states, events, 2D boxes, masks, 3D poses and camera matrices. It ships with a Python reader, quickstart notebooks and a WebDataset pipeline for multi-agent world modeling, action modeling and 3D scene understanding, and is published as a NeurIPS 2026 dataset paper.",
+    "caveat": "Released under CC BY-NC 4.0 for non-commercial research only.",
+    "details": "CounterStrike-1K is a Counter-Strike 2 gameplay dataset built for multi-agent world modeling, action modeling and 3D scene understanding: 65,080 clips totalling 1,209 POV-hours from 318 professional HLTV matches across eight maps (Ancient, Anubis, Cache, Dust II, Inferno, Mirage, Nuke, Overpass). Every retained round captures all ten players at 1280x720 and 32 FPS with lossless audio, aligned 64 Hz replay actions, player and game states, sparse game events, 2D visibility and bounding boxes, pixel-accurate masks, 3D skeletal poses and camera matrices. The repository ships a Python dataset reader that streams releases from Hugging Face, quickstart and filtering notebooks, a local round viewer with MP4 export, and the full capture and annotation pipeline so the dataset can be regenerated from raw .dem files. Smaller and larger releases follow the same pipeline (Tiny, 0.1K and 1K uploaded; 10K and 25K in progress pending a Hugging Face storage grant), and the work is published as a NeurIPS 2026 dataset paper. It is released under CC BY-NC 4.0 for non-commercial research only.",
+    "resource_type": "dataset",
+    "topics": [
+      "ai-agents"
+    ],
+    "use_cases": [
+      "learn-technique"
+    ],
+    "interfaces": [],
+    "technologies": [
+      "python"
+    ],
+    "license": null,
+    "open_source": null,
+    "display_period": "26 Nov–3 Dec 2026",
+    "legacy_categories": [
+      "github",
+      "ai-tool"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "thelaggingway"
+    },
+    "shared_on": "2026-12-02",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "modelwatcher",
+    "title": "ModelWatcher",
+    "canonical_url": "https://stats.ai4fun.dev/",
+    "brief": "ModelWatcher is a real-time dashboard that tracks tokens per second, time to first token and uptime across LLM API providers, so you can compare live speed and reliability before choosing an endpoint. It is built by @davidfano; Rykuuun shared it while noting it has no TPS tracker for OpenDesign yet.",
+    "caveat": null,
+    "details": "ModelWatcher is a real-time monitoring dashboard for LLM APIs that tracks tokens per second, time to first token and uptime across providers, so developers can compare live speed and reliability before choosing an endpoint. It is built by @davidfano and was shared in #providers by Rykuuun, who noted it has no TPS tracker for OpenDesign yet. (Coverage note: written from the Discord share — the live dashboard renders client-side, so its per-provider numbers were not directly fetchable.)",
+    "resource_type": "tool",
+    "topics": [
+      "inference",
+      "observability"
+    ],
+    "use_cases": [
+      "monitor-systems"
+    ],
+    "interfaces": [
+      "web"
+    ],
+    "technologies": [],
+    "license": null,
+    "open_source": null,
+    "display_period": "26 Nov–3 Dec 2026",
+    "legacy_categories": [
+      "ai-tool",
+      "web-app"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "Rykuuun"
+    },
+    "shared_on": "2026-12-03",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "rex",
+    "title": "Rex",
+    "canonical_url": "https://www.superlogical.com/rex",
+    "brief": "Rex is a modern terminal from Superlogical, the team behind Ghostty, that makes any machine feel like localhost: sessions run on a Rex server on each machine, keep going when you disconnect, and resume on any device you open. It is built to orchestrate coding-agent sessions across machines, with a scriptable CLI (rex run, wait, capture, send) and open protocols so agents and scripts can drive sessions directly.",
+    "caveat": "Windows/Linux clients are still in testing and Linux/Android apps are on the way — check the download page for current platform availability.",
+    "details": "Rex is a new terminal from Superlogical — the company founded by Mitchell Hashimoto, co-founder of HashiCorp, and the team behind the Ghostty terminal, which Rex is built on via libghostty. Its core idea is that work now spans more than one machine: a Rex Server runs on each machine, local or remote, and keeps sessions alive across disconnects, while native clients on Mac, iPhone, iPad and Windows pick them up where they left off; the vendor describes the multiplexing protocol as low-latency and high-throughput, with native Tailscale and SSH support (unverified vendor claim). Rex is designed for the agent era: sessions can be scripted from the shell with rex run, rex wait, rex capture and rex send, or from Lua, programs report working, waiting or done status, and published open protocols let agents and scripts drive the terminal directly instead of screen-scraping. Sessions restore after a restart, panes split and zoom from the keyboard, and the app offers 41 built-in themes, custom keybindings and a universal clipboard across machines. No pricing was shown on the page at the time of writing — it ends with a download section — so check the site for current availability.",
+    "resource_type": "tool",
+    "topics": [
+      "developer-tools",
+      "ai-agents"
+    ],
+    "use_cases": [
+      "manage-agents",
+      "automate-workflows"
+    ],
+    "interfaces": [
+      "cli",
+      "desktop"
+    ],
+    "technologies": [
+      "claude-code"
+    ],
+    "license": null,
+    "open_source": null,
+    "display_period": "3–10 Dec 2026",
+    "legacy_categories": [
+      "dev-tool"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "asx"
+    },
+    "shared_on": "2026-12-04",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
     "id": "annnimate",
     "title": "Annnimate",
     "canonical_url": "https://annnimate.com",

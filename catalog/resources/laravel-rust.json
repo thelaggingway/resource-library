@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "id": "laravel-rust",
+  "title": "Laravel Rust",
+  "canonical_url": "https://laravel.com/rust",
+  "brief": "Laravel Rust is Laravel's new open-source, full-stack Rust framework — the familiar Laravel concepts (routing, typed models, queues, durable workflows, auth, Inertia) rebuilt on Tokio and Axum with compile-time checked queries. Laravel's own benchmark on Laravel Cloud reports 18× the peak throughput of Laravel PHP (1,774 vs 97 req/s) at an eighth of the memory, and every new app ships with AGENTS.md, CLAUDE.md and framework skills so coding agents work from the version-matched docs.",
+  "caveat": "The 18× throughput and memory figures are Laravel's own benchmark (vendor-reported, measured on Laravel Cloud under a 20-minute ramp); the framework launched 1 Dec 2026, so the ecosystem is brand-new.",
+  "details": "Laravel Rust is Laravel's full-stack Rust framework, bringing the familiar Laravel concepts to Rust: routing with async handlers, compile-time typed models and queries, migrations for PostgreSQL, MySQL and SQLite, auth and authorization, queues, durable multi-day workflows, scheduling, broadcasting over WebSockets, and Inertia for React, Vue or Svelte pages with server-side rendering. It is built on Tokio and Axum, compiles to native code with no interpreter or garbage collector, and Laravel's own benchmark on Laravel Cloud reports 18 times the peak throughput of Laravel PHP (1,774 versus 97 requests per second), an eighth of the memory and four times faster wake from scale-to-zero (vendor-reported, measured under a 20-minute ramp). Every new app ships with AGENTS.md, CLAUDE.md and focused framework skills, and the laravel-rust crate bundles the exact Markdown documentation for its Cargo.lock version so coding agents read the real guides on disk.",
+  "resource_type": "library-framework",
+  "topics": [
+    "web-development",
+    "backend"
+  ],
+  "use_cases": [
+    "build-interfaces"
+  ],
+  "interfaces": [
+    "web"
+  ],
+  "technologies": [
+    "rust"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "26 Nov–3 Dec 2026",
+  "legacy_categories": [
+    "dev-tool"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "asx"
+  },
+  "shared_on": "2026-12-01",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

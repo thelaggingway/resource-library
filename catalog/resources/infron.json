@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "infron",
+  "title": "Infron",
+  "canonical_url": "https://infron.ai/",
+  "brief": "Infron is an inference broker that routes requests to DeepSeek, Qwen, GLM, Kimi, Claude, Gemini, GPT and more through one OpenAI-compatible API key, passing on partner pricing negotiated with Alibaba Cloud, AWS Bedrock and Google Cloud Vertex AI. Four service tiers trade latency for price — Priority, Standard, Flex and Batch — with separate capacity pools per tier, plus dedicated and custom deployments for sustained demand.",
+  "caveat": "Discount figures (50–65% off selected open-source models, 10–30% off closed-source) are vendor-stated, vary by model, provider and offer period, and platform fees are separate. The Kimi K3.1 Pro and GLM 5.3 free offer that prompted the share runs Dec 1–14 only.",
+  "details": "Infron is an inference broker that buys capacity through partnerships with Alibaba Cloud, AWS Bedrock and Google Cloud Vertex AI and passes the rates through a single OpenAI-compatible API, with one API key, provider preferences and fallbacks, and unified usage and billing. Public discounts are stated as 50 to 65 percent off selected open-source models and 10 to 30 percent off closed-source models (vendor-reported, varying by model, provider and offer period), and four service tiers — Priority, Standard, Flex and Batch — trade latency for price, with Flex up to 80 percent off list (vendor-reported) and separate capacity pools per tier so a slow Flex request queues rather than degrading the model. The platform also offers burst, dedicated and custom deployments sized around a model, region and throughput need. Infron states zero data retention by default, no training on customer content, and SOC 2 Type II audit in progress. The share was prompted by a free offer on Kimi K3.1 Pro and GLM 5.3 running Dec 1 to 14, 2026.",
+  "resource_type": "provider",
+  "topics": [
+    "inference"
+  ],
+  "use_cases": [
+    "run-inference"
+  ],
+  "interfaces": [
+    "api"
+  ],
+  "technologies": [
+    "openai-api"
+  ],
+  "license": null,
+  "open_source": null,
+  "display_period": "providers",
+  "legacy_categories": [
+    "providers"
+  ],
+  "source": {
+    "channel": "providers",
+    "sharer": "scarywood75"
+  },
+  "shared_on": "2026-12-01",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "kiro",
+  "title": "Kiro",
+  "canonical_url": "https://kiro.dev/",
+  "brief": "Kiro is AWS's agentic AI engineering system — an IDE, CLI, web and mobile app plus Kiro Crew, persistent agents that pick up signals from Slack, GitHub, meetings and CI, build and verify in sandboxes, and hand back pull requests. Agents turn prompts into executable specs, validate code with tests and steering, and route each task to Claude, GPT or open-weight models like DeepSeek and Qwen.",
+  "caveat": "The free Kiro Pro month in the shared post is a December promo (credits granted 2 Dec, expiring 31 Jan) — not part of the product itself. Productivity testimonials (e.g. 35% uplift) are vendor-published and unverified.",
+  "details": "Kiro is AWS's agentic AI engineering system, available as an IDE, CLI, web interface and mobile app, plus Kiro Crew for persistent agents that keep working while you are away. Agents pick up signals from Slack, Teams, GitHub and GitLab issues, meetings and CI, triage them by size, build the fix in a fresh sandbox clone with tests and lint, and hand back a pull request with evidence the fix works, while workflows split long tasks into checked steps so agents cannot skip a failed test. It routes each task to Claude, GPT or open-weight models like DeepSeek and Qwen, or lets Auto choose, and turns prompts into executable specs that it validates for correctness. Kiro is free to get started, with the full system aimed at teams that want the whole software lifecycle — from signal to reviewed, verified code — run as a loop.",
+  "resource_type": "tool",
+  "topics": [
+    "ai-agents",
+    "developer-tools"
+  ],
+  "use_cases": [
+    "generate-code",
+    "manage-agents"
+  ],
+  "interfaces": [
+    "desktop",
+    "cli",
+    "web"
+  ],
+  "technologies": [],
+  "license": null,
+  "open_source": null,
+  "display_period": "26 Nov–3 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "dev-tool"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "Thoor"
+  },
+  "shared_on": "2026-12-01",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "id": "openclaw",
+  "title": "OpenClaw",
+  "canonical_url": "https://openclaw.ai/",
+  "brief": "OpenClaw is an open-source personal AI assistant that lives on your own computer and does things from the chat apps you already use — clearing inboxes, managing calendars, checking in for flights — over WhatsApp, Telegram or Discord. It keeps persistent memory and context across sessions, runs cron jobs, reminders and background tasks, and builds its own skills for new tools, working with your existing model subscriptions.",
+  "caveat": "Bring your own model subscription or API key — OpenClaw routes your Claude, Copilot or other subscriptions rather than including inference. The shared link was a docs page for the Google AI Ultra setup; the entry is the project homepage.",
+  "details": "OpenClaw is an open-source personal AI assistant that runs on your own computer and works through the chat apps you already use — WhatsApp, Telegram or Discord — clearing inboxes, sending emails, managing calendars and checking in for flights. It keeps persistent memory and context across sessions, runs on a schedule with heartbeats, cron jobs and reminders, and builds its own skills for new tools, so it keeps extending itself by conversation. It routes your own model subscriptions and API keys rather than including inference: the documentation covers providers including Claude, Google Gemini (via API key, Vertex AI or the Google AI Ultra plan) and other models. Because context and skills live on your machine, not in a walled garden, it is self-hostable and hackable, and the project is community-built around the open-source codebase.",
+  "resource_type": "tool",
+  "topics": [
+    "ai-agents",
+    "productivity"
+  ],
+  "use_cases": [
+    "automate-workflows",
+    "manage-agents"
+  ],
+  "interfaces": [
+    "cli"
+  ],
+  "technologies": [],
+  "license": null,
+  "open_source": true,
+  "display_period": "26 Nov–3 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "dev-tool"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "Thoor"
+  },
+  "shared_on": "2026-12-01",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

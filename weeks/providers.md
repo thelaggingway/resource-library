@@ -1,6 +1,6 @@
 # Inference providers — curated from CheapInfra #providers
 
-127 curated providers, with briefs.
+133 curated providers, with briefs.
 
 ## Isoquant
 - URL: https://isoquant.ai/
@@ -307,6 +307,42 @@
 - Shared by: thelaggingway (30 Nov)
 - Categories: providers
 - Brief: CrowLLM is a one-key inference gateway that puts a single OpenAI-compatible endpoint in front of models from every major provider — Claude, Gemini, GPT and DeepSeek — with streaming, automatic failover to another upstream when one fails, and per-token billing. Free models are usable with no card after signing in with Discord, and paid use is pay-as-you-go, with a monthly pass option.
+
+## 60dB Token Factory
+- URL: https://60db.ai/token-factory
+- Shared by: thelaggingway (1 Dec)
+- Categories: providers
+- Brief: 60dB Token Factory serves the open-weight GLM-5.3-Flash coding model from 60db's own GPUs for a flat $200 per seat per month, with no token metering and a 1M-token context window. It plugs into Claude Code, OpenCode, Pi, Crush, Zed and any OpenAI-compatible agent through one API key, with OpenAI and Anthropic message formats, streaming, tool calls and automatic prompt caching.
+
+## Infron
+- URL: https://infron.ai/
+- Shared by: scarywood75 (1 Dec)
+- Categories: providers
+- Brief: Infron is an inference broker that routes requests to DeepSeek, Qwen, GLM, Kimi, Claude, Gemini, GPT and more through one OpenAI-compatible API key, passing on partner pricing negotiated with Alibaba Cloud, AWS Bedrock and Google Cloud Vertex AI. Four service tiers trade latency for price — Priority, Standard, Flex and Batch — with separate capacity pools per tier, plus dedicated and custom deployments for sustained demand.
+
+## Fenrir Unlimited
+- URL: https://fenrir.lio.id/unlimited
+- Shared by: nixerman (1 Dec)
+- Categories: providers
+- Brief: Fenrir Unlimited is a flat-rate plan serving DeepSeek-V4.1-Flash for US$15 per 30 days, with no token counting and up to 350 tokens per second. Only 100 founding spots are offered, and the vendor claims zero data retention.
+
+## TokenPortal
+- URL: https://tokenportal.id/pricing
+- Shared by: one_phantomic (1 Dec)
+- Categories: providers
+- Brief: TokenPortal is an Indonesian AI gateway selling one OpenAI-compatible API key for Claude, GPT, DeepSeek, GLM, Kimi, Qwen, Grok and more, with pay-as-you-go balance that never expires or flat unlimited plans from Rp10,000 per day to Rp75,000 per 30 days. The unlimited plans cover 18 models including DeepSeek V4.1 Flash, GLM 5.3 Flash and Grok 4.7, paid by QRIS, card or crypto.
+
+## Perch AI
+- URL: https://perchai.app/pricing
+- Shared by: baanish (3 Dec)
+- Categories: providers
+- Brief: Perch AI is a subscription service for hosted frontier-model access — Gemini, Claude, GPT and more — through its web, desktop and CLI apps, with a free Starter tier and $10/mo Pro and $30/mo Ultra plans carrying included usage allowances. It can pick the model for you or let you choose, reads screenshots and scanned documents on every plan, and lets you bring your own key from any OpenAI-compatible provider.
+
+## Numes
+- URL: https://numes.ai/
+- Shared by: scarywood75 (2 Dec)
+- Categories: providers
+- Brief: Numes is an OpenAI-compatible inference marketplace that routes each request across independent verified providers — about 150 models — picking the fastest, lowest-cost endpoint ready to serve it, with one API key and pay-per-request billing from a USD or Bitcoin balance. It works with OpenCode, Pi, OMP and any OpenAI-compatible client, lists some open-weight models at $0, and lets anyone with spare GPU capacity sell inference through it.
 
 ## Prism Inference
 - URL: https://prisminference.com/pricing

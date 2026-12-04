@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "rex",
+  "title": "Rex",
+  "canonical_url": "https://www.superlogical.com/rex",
+  "brief": "Rex is a modern terminal from Superlogical, the team behind Ghostty, that makes any machine feel like localhost: sessions run on a Rex server on each machine, keep going when you disconnect, and resume on any device you open. It is built to orchestrate coding-agent sessions across machines, with a scriptable CLI (rex run, wait, capture, send) and open protocols so agents and scripts can drive sessions directly.",
+  "caveat": "Windows/Linux clients are still in testing and Linux/Android apps are on the way — check the download page for current platform availability.",
+  "details": "Rex is a new terminal from Superlogical — the company founded by Mitchell Hashimoto, co-founder of HashiCorp, and the team behind the Ghostty terminal, which Rex is built on via libghostty. Its core idea is that work now spans more than one machine: a Rex Server runs on each machine, local or remote, and keeps sessions alive across disconnects, while native clients on Mac, iPhone, iPad and Windows pick them up where they left off; the vendor describes the multiplexing protocol as low-latency and high-throughput, with native Tailscale and SSH support (unverified vendor claim). Rex is designed for the agent era: sessions can be scripted from the shell with rex run, rex wait, rex capture and rex send, or from Lua, programs report working, waiting or done status, and published open protocols let agents and scripts drive the terminal directly instead of screen-scraping. Sessions restore after a restart, panes split and zoom from the keyboard, and the app offers 41 built-in themes, custom keybindings and a universal clipboard across machines. No pricing was shown on the page at the time of writing — it ends with a download section — so check the site for current availability.",
+  "resource_type": "tool",
+  "topics": [
+    "developer-tools",
+    "ai-agents"
+  ],
+  "use_cases": [
+    "manage-agents",
+    "automate-workflows"
+  ],
+  "interfaces": [
+    "cli",
+    "desktop"
+  ],
+  "technologies": [
+    "claude-code"
+  ],
+  "license": null,
+  "open_source": null,
+  "display_period": "3–10 Dec 2026",
+  "legacy_categories": [
+    "dev-tool"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "asx"
+  },
+  "shared_on": "2026-12-04",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

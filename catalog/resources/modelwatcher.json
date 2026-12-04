@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "modelwatcher",
+  "title": "ModelWatcher",
+  "canonical_url": "https://stats.ai4fun.dev/",
+  "brief": "ModelWatcher is a real-time dashboard that tracks tokens per second, time to first token and uptime across LLM API providers, so you can compare live speed and reliability before choosing an endpoint. It is built by @davidfano; Rykuuun shared it while noting it has no TPS tracker for OpenDesign yet.",
+  "caveat": null,
+  "details": "ModelWatcher is a real-time monitoring dashboard for LLM APIs that tracks tokens per second, time to first token and uptime across providers, so developers can compare live speed and reliability before choosing an endpoint. It is built by @davidfano and was shared in #providers by Rykuuun, who noted it has no TPS tracker for OpenDesign yet. (Coverage note: written from the Discord share — the live dashboard renders client-side, so its per-provider numbers were not directly fetchable.)",
+  "resource_type": "tool",
+  "topics": [
+    "inference",
+    "observability"
+  ],
+  "use_cases": [
+    "monitor-systems"
+  ],
+  "interfaces": [
+    "web"
+  ],
+  "technologies": [],
+  "license": null,
+  "open_source": null,
+  "display_period": "26 Nov–3 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "web-app"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "Rykuuun"
+  },
+  "shared_on": "2026-12-03",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

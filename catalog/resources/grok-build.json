@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "grok-build",
+  "title": "Grok Build",
+  "canonical_url": "https://grok.com/product/build",
+  "brief": "Grok Build is the new name for Cursor (renamed 30 Nov 2026 after SpaceX's acquisition): the desktop coding app, rewritten from scratch, plus a terminal TUI running Cursor's agent harness with third-party models, and cloud agents that plan work and return pull requests. It routes each request across Grok, Anthropic, OpenAI and open-weight models, with shared Projects, an Agents SDK, review agents and a Git platform (Grok Origin) where agents open PRs at scale.",
+  "caveat": "The \"3–10× faster, uses less memory\" claim is vendor-reported from the 30 Nov announcement and unverified; the rename is days old, so docs and the @Build tagging switch (from 7 Dec) are still settling.",
+  "details": "Grok Build is the new name for Cursor, renamed 30 Nov 2026 after SpaceX acquired Cursor in August and folded SpaceXSI's and Cursor's coding products into one brand. The desktop app is the former Cursor editor rewritten from scratch, with the vendor reporting 3 to 10 times faster performance and lower memory use (vendor-reported, unverified), and the terminal TUI keeps its original interface while running Cursor's agent harness underneath, with third-party models built in; the TUI source is open under Apache 2.0 at github.com/xai-org/grok-build. The platform routes each request across Grok, Anthropic, OpenAI and open-weight models, and adds shared Projects, an Agents SDK, cloud agents that plan work and return pull requests, review agents for bugs and vulnerabilities, and Grok Origin, a Git platform where agents open PRs at scale. Teams tagging agents in Slack, GitHub, Linear or Jira switch from @Cursor to @Build starting 7 Dec 2026.",
+  "resource_type": "tool",
+  "topics": [
+    "ai-agents",
+    "developer-tools"
+  ],
+  "use_cases": [
+    "generate-code",
+    "manage-agents"
+  ],
+  "interfaces": [
+    "desktop",
+    "cli",
+    "web"
+  ],
+  "technologies": [],
+  "license": null,
+  "open_source": null,
+  "display_period": "26 Nov–3 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "dev-tool"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "thelaggingway"
+  },
+  "shared_on": "2026-12-01",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

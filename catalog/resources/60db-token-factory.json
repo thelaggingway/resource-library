@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "60db-token-factory",
+  "title": "60dB Token Factory",
+  "canonical_url": "https://60db.ai/token-factory",
+  "brief": "60dB Token Factory serves the open-weight GLM-5.3-Flash coding model from 60db's own GPUs for a flat $200 per seat per month, with no token metering and a 1M-token context window. It plugs into Claude Code, OpenCode, Pi, Crush, Zed and any OpenAI-compatible agent through one API key, with OpenAI and Anthropic message formats, streaming, tool calls and automatic prompt caching.",
+  "caveat": "Requests and replies sent to Token Factory models are stored to train and improve 60db's models (API keys and detected secrets removed, stored under a pseudonymous workspace ID) — do not send code or data you are not allowed to share. Fair use caps each seat at 1 parallel request and 60 requests per minute, and one seat covers one machine at a time.",
+  "details": "60dB Token Factory is a flat-rate add-on to any 60dB workspace that serves the open-weight coding model 60db-glm-5.3-flash (based on GLM-5.3-Flash, MIT-licensed) from 60db's own GPUs for $200 per seat per month in USD, with no token metering and no 5-hour or weekly quota. One seat covers one machine at a time and includes unlimited tokens, a 1M-token context window, automatic prompt caching, streaming and tool calls, through both OpenAI-compatible chat completions and Anthropic messages endpoints, so it plugs into Claude Code, OpenCode, Pi, Crush, Zed and other agents by changing the base URL. Fair use caps each seat at 1 parallel request and 60 requests per minute, with HTTP 429 and a Retry-After header over the limit. Requests and replies sent to Token Factory models are stored to train and improve 60db models, with API keys and detected secrets removed and data held under a pseudonymous workspace ID, so do not send code or data you are not allowed to share. The vendor says more open models will arrive on the same plan and API key.",
+  "resource_type": "provider",
+  "topics": [
+    "inference",
+    "developer-tools"
+  ],
+  "use_cases": [
+    "run-inference",
+    "generate-code"
+  ],
+  "interfaces": [
+    "api"
+  ],
+  "technologies": [
+    "anthropic-api",
+    "openai-api"
+  ],
+  "license": null,
+  "open_source": null,
+  "display_period": "providers",
+  "legacy_categories": [
+    "providers"
+  ],
+  "source": {
+    "channel": "providers",
+    "sharer": "thelaggingway"
+  },
+  "shared_on": "2026-12-01",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}
