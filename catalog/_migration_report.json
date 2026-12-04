@@ -1,6 +1,6 @@
 {
-  "migrated": 507,
-  "source_rows": 507,
+  "migrated": 508,
+  "source_rows": 508,
   "order_preserved": true,
   "all_fields_equal": true,
   "rows": [
@@ -3667,6 +3667,22 @@
       "all_equal": true,
       "shared_on": "2026-12-03",
       "date_evidence": "posted '3 Dec' inside week label '26 Nov–3 Dec 2026'"
+    },
+    {
+      "id": "rex",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-04",
+      "date_evidence": "posted '4 Dec' inside week label '3–10 Dec 2026'"
     },
     {
       "id": "annnimate",

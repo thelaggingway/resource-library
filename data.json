@@ -3333,6 +3333,20 @@
     "details": "ModelWatcher is a real-time monitoring dashboard for LLM APIs that tracks tokens per second, time to first token and uptime across providers, so developers can compare live speed and reliability before choosing an endpoint. It is built by @davidfano and was shared in #providers by Rykuuun, who noted it has no TPS tracker for OpenDesign yet. (Coverage note: written from the Discord share — the live dashboard renders client-side, so its per-provider numbers were not directly fetchable.)"
   },
   {
+    "title": "Rex",
+    "week": "3–10 Dec 2026",
+    "url": "https://www.superlogical.com/rex",
+    "sharer": "asx",
+    "date": "4 Dec",
+    "categories": [
+      "dev-tool"
+    ],
+    "brief": "Rex is a modern terminal from Superlogical, the team behind Ghostty, that makes any machine feel like localhost: sessions run on a Rex server on each machine, keep going when you disconnect, and resume on any device you open. It is built to orchestrate coding-agent sessions across machines, with a scriptable CLI (rex run, wait, capture, send) and open protocols so agents and scripts can drive sessions directly.",
+    "id": "rex",
+    "warning": "Windows/Linux clients are still in testing and Linux/Android apps are on the way — check the download page for current platform availability.",
+    "details": "Rex is a new terminal from Superlogical — the company founded by Mitchell Hashimoto, co-founder of HashiCorp, and the team behind the Ghostty terminal, which Rex is built on via libghostty. Its core idea is that work now spans more than one machine: a Rex Server runs on each machine, local or remote, and keeps sessions alive across disconnects, while native clients on Mac, iPhone, iPad and Windows pick them up where they left off; the vendor describes the multiplexing protocol as low-latency and high-throughput, with native Tailscale and SSH support (unverified vendor claim). Rex is designed for the agent era: sessions can be scripted from the shell with rex run, rex wait, rex capture and rex send, or from Lua, programs report working, waiting or done status, and published open protocols let agents and scripts drive the terminal directly instead of screen-scraping. Sessions restore after a restart, panes split and zoom from the keyboard, and the app offers 41 built-in themes, custom keybindings and a universal clipboard across machines. No pricing was shown on the page at the time of writing — it ends with a download section — so check the site for current availability."
+  },
+  {
     "title": "Annnimate",
     "week": "1–8 Oct 2026",
     "url": "https://annnimate.com",
