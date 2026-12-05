@@ -1,6 +1,6 @@
 # Inference providers — curated from CheapInfra #providers
 
-133 curated providers, with briefs.
+135 curated providers, with briefs.
 
 ## Isoquant
 - URL: https://isoquant.ai/
@@ -343,6 +343,18 @@
 - Shared by: scarywood75 (2 Dec)
 - Categories: providers
 - Brief: Numes is an OpenAI-compatible inference marketplace that routes each request across independent verified providers — about 150 models — picking the fastest, lowest-cost endpoint ready to serve it, with one API key and pay-per-request billing from a USD or Bitcoin balance. It works with OpenCode, Pi, OMP and any OpenAI-compatible client, lists some open-weight models at $0, and lets anyone with spare GPU capacity sell inference through it.
+
+## Shadeform
+- URL: https://shadeform.com/
+- Shared by: thelaggingway (4 Dec)
+- Categories: providers
+- Brief: Shadeform is a GPU cloud marketplace that aggregates on-demand GPU capacity from 30+ underlying clouds behind one platform and API, so you compare live per-GPU-hour prices across 150+ regions and launch where capacity is cheapest instead of holding accounts with every cloud. It also brokers reserved clusters — submit the hardware you need and it returns quotes from its provider network.
+
+## Spheron
+- URL: https://www.spheron.network/features/inference/
+- Shared by: thelaggingway (4 Dec)
+- Categories: providers
+- Brief: Spheron sells managed LLM inference on open models (GLM-5.3, GLM-5.3-Flash, DeepSeek V4.1 Flash) as prepaid monthly token plans: an OpenAI-compatible API with a fixed price for the term, reserved concurrency held for you, an uptime SLA and zero data retention. Dedicated plans run a custom or fine-tuned model on single-tenant nodes behind the same API.
 
 ## Prism Inference
 - URL: https://prisminference.com/pricing

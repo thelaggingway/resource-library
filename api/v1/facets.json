@@ -1,24 +1,24 @@
 {
   "resource_type": {
-    "repository": 140,
-    "provider": 133,
+    "repository": 142,
+    "provider": 135,
     "tool": 79,
     "article-guide": 49,
     "library-framework": 41,
     "directory-gallery": 33,
-    "service-platform": 27,
+    "service-platform": 28,
     "documentation": 3,
     "dataset": 2,
     "template-starter": 1,
     "other": 0
   },
   "topic": {
-    "ai-agents": 208,
-    "inference": 189,
-    "developer-tools": 125,
+    "ai-agents": 209,
+    "inference": 192,
+    "developer-tools": 126,
     "frontend": 50,
     "design": 49,
-    "cloud-infrastructure": 30,
+    "cloud-infrastructure": 34,
     "productivity": 22,
     "security": 16,
     "self-hosting": 15,
@@ -31,41 +31,41 @@
     "databases": 5
   },
   "use_case": {
-    "run-inference": 160,
-    "manage-agents": 125,
+    "run-inference": 163,
+    "manage-agents": 126,
     "learn-technique": 86,
     "build-interfaces": 42,
     "generate-code": 42,
-    "automate-workflows": 31,
+    "automate-workflows": 32,
     "create-media": 27,
     "discover-design-references": 21,
+    "provision-infrastructure": 20,
     "test-software": 20,
-    "provision-infrastructure": 17,
     "deploy-applications": 11,
-    "host-models": 10,
+    "host-models": 11,
     "monitor-systems": 10,
     "search-code": 9,
     "operate-databases": 4
   },
   "interface": {
-    "web": 223,
-    "api": 159,
-    "cli": 81,
+    "web": 227,
+    "api": 163,
+    "cli": 84,
     "desktop": 42,
     "mcp": 20,
     "extension": 13
   },
   "technology": {
-    "typescript": 26,
+    "typescript": 27,
     "react": 24,
     "rust": 24,
-    "claude-code": 22,
-    "python": 21,
+    "claude-code": 23,
+    "python": 22,
     "mcp-protocol": 20,
     "openai-api": 20,
     "javascript": 12,
     "anthropic-api": 11,
-    "go": 7,
+    "go": 8,
     "docker": 4,
     "node-js": 4,
     "sqlite": 4,
@@ -83,11 +83,11 @@
     "zed": 0
   },
   "channel": {
-    "share-tech": 375,
-    "providers": 133
+    "share-tech": 378,
+    "providers": 135
   },
   "open_source": {
-    "true": 69,
+    "true": 71,
     "false": 24
   }
 }

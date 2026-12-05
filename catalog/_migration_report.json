@@ -1,6 +1,6 @@
 {
-  "migrated": 508,
-  "source_rows": 508,
+  "migrated": 513,
+  "source_rows": 513,
   "order_preserved": true,
   "all_fields_equal": true,
   "rows": [
@@ -3683,6 +3683,86 @@
       "all_equal": true,
       "shared_on": "2026-12-04",
       "date_evidence": "posted '4 Dec' inside week label '3–10 Dec 2026'"
+    },
+    {
+      "id": "shadeform",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-04",
+      "date_evidence": "posted '4 Dec' within documented #providers lifetime 2026-07-20..2026-09-25 (raw/providers_2026-07-20_to_2026-09-25.md)"
+    },
+    {
+      "id": "spheron",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-04",
+      "date_evidence": "posted '4 Dec' within documented #providers lifetime 2026-07-20..2026-09-25 (raw/providers_2026-07-20_to_2026-09-25.md)"
+    },
+    {
+      "id": "computer-made-of-pages",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-05",
+      "date_evidence": "posted '5 Dec' inside week label '3–10 Dec 2026'"
+    },
+    {
+      "id": "hubble-network",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-05",
+      "date_evidence": "posted '5 Dec' inside week label '3–10 Dec 2026'"
+    },
+    {
+      "id": "cliproxyapi",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-05",
+      "date_evidence": "posted '5 Dec' inside week label '3–10 Dec 2026'"
     },
     {
       "id": "annnimate",

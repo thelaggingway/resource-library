@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "id": "shadeform",
+  "title": "Shadeform",
+  "canonical_url": "https://shadeform.com/",
+  "brief": "Shadeform is a GPU cloud marketplace that aggregates on-demand GPU capacity from 30+ underlying clouds behind one platform and API, so you compare live per-GPU-hour prices across 150+ regions and launch where capacity is cheapest instead of holding accounts with every cloud. It also brokers reserved clusters — submit the hardware you need and it returns quotes from its provider network.",
+  "caveat": "Marketplace pricing varies by underlying provider, region and availability, and listed rates can have no capacity behind them — check live availability before planning around a price. No spot/preemptible tier; workloads run at on-demand rates.",
+  "details": "Shadeform is a GPU cloud marketplace and aggregator: instead of opening accounts with individual GPU clouds, you search live inventory across 30+ underlying providers and 150+ regions, compare per-GPU-hour prices, and launch on-demand instances or multi-GPU clusters through one platform and API. The catalog spans training and inference cards (H100, H200, B200/B300, A100, L40S, RTX 4090/5090 and others, per third-party trackers), and a reserve flow takes your hardware, interconnect and quantity requirements and returns quotes from the provider network with no strings attached. Prices are marketplace rates in US dollars per GPU-hour and move with provider, region and availability — third-party snapshots in late November and early December 2026 showed entry cards under $1/hr and H100s in the $2–3/hr range where capacity existed, but the cheapest listed rate often has no capacity behind it (vendor and tracker-reported, unverified). There is no spot or preemptible tier, so batch work pays full on-demand rates; the trade is one contract, one API and price arbitrage across clouds.",
+  "resource_type": "provider",
+  "topics": [
+    "cloud-infrastructure",
+    "inference"
+  ],
+  "use_cases": [
+    "provision-infrastructure",
+    "run-inference"
+  ],
+  "interfaces": [
+    "api",
+    "web"
+  ],
+  "technologies": [],
+  "license": null,
+  "open_source": null,
+  "display_period": "providers",
+  "legacy_categories": [
+    "providers"
+  ],
+  "source": {
+    "channel": "providers",
+    "sharer": "thelaggingway"
+  },
+  "shared_on": "2026-12-04",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}
