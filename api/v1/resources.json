@@ -8866,6 +8866,210 @@
   },
   {
     "schema_version": "1.0",
+    "id": "shadeform",
+    "title": "Shadeform",
+    "canonical_url": "https://shadeform.com/",
+    "brief": "Shadeform is a GPU cloud marketplace that aggregates on-demand GPU capacity from 30+ underlying clouds behind one platform and API, so you compare live per-GPU-hour prices across 150+ regions and launch where capacity is cheapest instead of holding accounts with every cloud. It also brokers reserved clusters — submit the hardware you need and it returns quotes from its provider network.",
+    "caveat": "Marketplace pricing varies by underlying provider, region and availability, and listed rates can have no capacity behind them — check live availability before planning around a price. No spot/preemptible tier; workloads run at on-demand rates.",
+    "details": "Shadeform is a GPU cloud marketplace and aggregator: instead of opening accounts with individual GPU clouds, you search live inventory across 30+ underlying providers and 150+ regions, compare per-GPU-hour prices, and launch on-demand instances or multi-GPU clusters through one platform and API. The catalog spans training and inference cards (H100, H200, B200/B300, A100, L40S, RTX 4090/5090 and others, per third-party trackers), and a reserve flow takes your hardware, interconnect and quantity requirements and returns quotes from the provider network with no strings attached. Prices are marketplace rates in US dollars per GPU-hour and move with provider, region and availability — third-party snapshots in late November and early December 2026 showed entry cards under $1/hr and H100s in the $2–3/hr range where capacity existed, but the cheapest listed rate often has no capacity behind it (vendor and tracker-reported, unverified). There is no spot or preemptible tier, so batch work pays full on-demand rates; the trade is one contract, one API and price arbitrage across clouds.",
+    "resource_type": "provider",
+    "topics": [
+      "cloud-infrastructure",
+      "inference"
+    ],
+    "use_cases": [
+      "provision-infrastructure",
+      "run-inference"
+    ],
+    "interfaces": [
+      "api",
+      "web"
+    ],
+    "technologies": [],
+    "license": null,
+    "open_source": null,
+    "display_period": "providers",
+    "legacy_categories": [
+      "providers"
+    ],
+    "source": {
+      "channel": "providers",
+      "sharer": "thelaggingway"
+    },
+    "shared_on": "2026-12-04",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "spheron",
+    "title": "Spheron",
+    "canonical_url": "https://www.spheron.network/features/inference/",
+    "brief": "Spheron sells managed LLM inference on open models (GLM-5.3, GLM-5.3-Flash, DeepSeek V4.1 Flash) as prepaid monthly token plans: an OpenAI-compatible API with a fixed price for the term, reserved concurrency held for you, an uptime SLA and zero data retention. Dedicated plans run a custom or fine-tuned model on single-tenant nodes behind the same API.",
+    "caveat": "No public per-token price — plans are quote-based (form, then an engineer replies within one business day), paid up front, and unused monthly allowance expires. Token counting is weighted (output counts 4×, cached input 0.25×), so compare counted tokens, not raw tokens.",
+    "details": "Spheron is a GPU cloud marketplace whose managed inference offering sells open-model serving as prepaid monthly token plans rather than metered per-token billing. Each plan covers one model — GLM-5.3, GLM-5.3-Flash or DeepSeek V4.1 Flash, with custom or fine-tuned weights on dedicated single-tenant nodes — behind an OpenAI-compatible endpoint with chat, tool calling, structured output and streaming. The price is fixed for the term (month-to-month, three-month, or sized dedicated plans; quarterly prepay takes 5% off, vendor-stated), concurrency is reserved rather than spot, and the contract carries an uptime SLA with service credits, zero data retention and full published-precision weights, all vendor-reported. Tokens are counted with weights — fresh input 1×, cached input 0.25×, output 4× — overage bills at the plan rate, and unused allowance expires monthly. There is no public price list: you submit models, volume and peak concurrency, an engineer quotes within one business day, and a capped trial key lets you test before signing.",
+    "resource_type": "provider",
+    "topics": [
+      "inference",
+      "cloud-infrastructure"
+    ],
+    "use_cases": [
+      "run-inference",
+      "host-models"
+    ],
+    "interfaces": [
+      "api",
+      "web"
+    ],
+    "technologies": [],
+    "license": null,
+    "open_source": null,
+    "display_period": "providers",
+    "legacy_categories": [
+      "providers"
+    ],
+    "source": {
+      "channel": "providers",
+      "sharer": "thelaggingway"
+    },
+    "shared_on": "2026-12-04",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "computer-made-of-pages",
+    "title": "computer-made-of-pages",
+    "canonical_url": "https://github.com/nyacg/computer-made-of-pages",
+    "brief": "computer-made-of-pages is an open-source Linux computer running inside a single Cloudflare Durable Object, with its ext4 disk stored as 64 KiB pages in R2 so a wiped object boots back byte for byte. A running machine can be forked while it runs — the copy shares the original's pages and boots its own kernel — and each machine gets a terminal, cron, networking and an in-guest agent command.",
+    "caveat": "Experimental and demo-stage (created 2 Dec 2026); the public demo is rate-limited because a public link costs the operator money, and the guest can occasionally spin until the CPU limit resets it.",
+    "details": "computer-made-of-pages is an open-source (MIT) experiment that runs a real Linux computer inside one Cloudflare Durable Object: Linux compiled to WebAssembly with an Alpine user space, while the ext4 disk lives outside the object as 64 KiB pages in R2, tiered through an overlay, RAM and SQLite caches and the edge Cache API. Because the durable home is R2, wiping the object boots the machine back byte for byte, and forking copies a running machine's disk point-in-time — shared pages, a new map — so both machines run and diverge. Each named machine gets a browser terminal, outbound TCP to ports 80/443, a cron that wakes the machine for due jobs, and an agent command whose model runs in the Durable Object with shell and file tools inside the VM. The README reports production measurements (cold 16 MiB reads in about 2.1–2.3 s from R2, forks booting in about 5 s, roughly half a cent an hour; author-reported) and honest limits: the public demo is rate-limited, and the guest can occasionally spin until the CPU limit resets it.",
+    "resource_type": "repository",
+    "topics": [
+      "developer-tools",
+      "cloud-infrastructure"
+    ],
+    "use_cases": [
+      "provision-infrastructure",
+      "automate-workflows"
+    ],
+    "interfaces": [
+      "web",
+      "cli"
+    ],
+    "technologies": [
+      "typescript"
+    ],
+    "license": null,
+    "open_source": true,
+    "display_period": "3–10 Dec 2026",
+    "legacy_categories": [
+      "dev-tool",
+      "github"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "thelaggingway"
+    },
+    "shared_on": "2026-12-05",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "hubble-network",
+    "title": "Hubble Network",
+    "canonical_url": "https://hubble.com/",
+    "brief": "Hubble Network connects ordinary Bluetooth Low Energy devices directly to satellites and a terrestrial scanning network, so an IoT device can report location and sensor data from anywhere with a firmware update instead of a satellite modem or cellular plan. Developers integrate a device SDK into their firmware, test in a free sandbox using a phone as relay, and manage fleets through a dashboard, API and CLI.",
+    "caveat": "Satellite transmission needs a supported SoC and at least +20 dBm transmit power (often an external amplifier), and satellite access is contact-sales; coverage and power figures are vendor-reported and the constellation is still small (6 satellites at the time of writing).",
+    "details": "Hubble Network is an IoT connectivity platform that lets ordinary Bluetooth Low Energy devices transmit directly to satellites and to a terrestrial network of 100M+ scanning stations (vendor-reported), with no satellite modem, cellular plan or custom hardware — a firmware update turns the existing Bluetooth radio into a global beacon for location and sensor data. Developers add the Hubble Device SDK to their firmware, test in a free sandbox that uses a phone app as the relay, then scale to Hubble Live; a dashboard, API, Python SDK and CLI cover registering devices, reading packets and managing fleets. The catch is physics: satellite transmission programs the radio directly and needs a supported SoC (Nordic nRF52/nRF54, Silicon Labs EFR32, Espressif ESP32-C6, TI CC23/CC27 families) plus at least +20 dBm transmit power, often via an external amplifier, while the terrestrial network runs on any BLE advertiser. The vendor reports 6 satellites in orbit today with next-generation satellites launching in 2027; satellite access is contact-sales, so pricing is not public.",
+    "resource_type": "service-platform",
+    "topics": [
+      "cloud-infrastructure"
+    ],
+    "use_cases": [
+      "provision-infrastructure"
+    ],
+    "interfaces": [
+      "api",
+      "web",
+      "cli"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "license": null,
+    "open_source": null,
+    "display_period": "3–10 Dec 2026",
+    "legacy_categories": [
+      "dev-tool",
+      "web-app"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "simply_roo"
+    },
+    "shared_on": "2026-12-05",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "cliproxyapi",
+    "title": "CLIProxyAPI",
+    "canonical_url": "https://github.com/router-for-me/CLIProxyAPI",
+    "brief": "CLIProxyAPI is an open-source proxy server that wraps CLI coding subscriptions — Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin — behind OpenAI-, Gemini-, Claude- and Codex-compatible API interfaces. It supports multiple CLI accounts locally, so any compatible client or SDK can route through the subscriptions you already pay for.",
+    "caveat": "It routes subscription accounts through an API surface the vendors did not design for that use — check each provider's terms and ban risk before relying on it, a risk the channel thread itself raised.",
+    "details": "CLIProxyAPI is an open-source (MIT) Go proxy server, with a large community around it (about 60,000 GitHub stars at the time of writing), that exposes CLI coding subscriptions as standard model APIs. It wraps Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code and Devin accounts and serves them through OpenAI (including Responses), Gemini and Claude-compatible interfaces, so existing clients and SDKs can call subscription models without per-token API billing. Multiple CLI accounts can be pooled locally, which is how the CheapInfra thread that surfaced it was using it — switching and spreading load across Claude subscriptions — and a management API plus a family of community dashboards cover usage statistics and account health. The risk is terms-of-service exposure: routing subscription accounts through an API surface is not what the vendors sold, account bans are a real possibility the channel itself flagged, and model availability depends on what each wrapped account can access.",
+    "resource_type": "repository",
+    "topics": [
+      "ai-agents",
+      "inference"
+    ],
+    "use_cases": [
+      "manage-agents",
+      "run-inference"
+    ],
+    "interfaces": [
+      "api",
+      "cli"
+    ],
+    "technologies": [
+      "go",
+      "claude-code"
+    ],
+    "license": null,
+    "open_source": true,
+    "display_period": "3–10 Dec 2026",
+    "legacy_categories": [
+      "ai-tool",
+      "github"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "SkyLinx"
+    },
+    "shared_on": "2026-12-05",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
     "id": "annnimate",
     "title": "Annnimate",
     "canonical_url": "https://annnimate.com",

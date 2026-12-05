@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "cliproxyapi",
+  "title": "CLIProxyAPI",
+  "canonical_url": "https://github.com/router-for-me/CLIProxyAPI",
+  "brief": "CLIProxyAPI is an open-source proxy server that wraps CLI coding subscriptions — Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin — behind OpenAI-, Gemini-, Claude- and Codex-compatible API interfaces. It supports multiple CLI accounts locally, so any compatible client or SDK can route through the subscriptions you already pay for.",
+  "caveat": "It routes subscription accounts through an API surface the vendors did not design for that use — check each provider's terms and ban risk before relying on it, a risk the channel thread itself raised.",
+  "details": "CLIProxyAPI is an open-source (MIT) Go proxy server, with a large community around it (about 60,000 GitHub stars at the time of writing), that exposes CLI coding subscriptions as standard model APIs. It wraps Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code and Devin accounts and serves them through OpenAI (including Responses), Gemini and Claude-compatible interfaces, so existing clients and SDKs can call subscription models without per-token API billing. Multiple CLI accounts can be pooled locally, which is how the CheapInfra thread that surfaced it was using it — switching and spreading load across Claude subscriptions — and a management API plus a family of community dashboards cover usage statistics and account health. The risk is terms-of-service exposure: routing subscription accounts through an API surface is not what the vendors sold, account bans are a real possibility the channel itself flagged, and model availability depends on what each wrapped account can access.",
+  "resource_type": "repository",
+  "topics": [
+    "ai-agents",
+    "inference"
+  ],
+  "use_cases": [
+    "manage-agents",
+    "run-inference"
+  ],
+  "interfaces": [
+    "api",
+    "cli"
+  ],
+  "technologies": [
+    "go",
+    "claude-code"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "3–10 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "SkyLinx"
+  },
+  "shared_on": "2026-12-05",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

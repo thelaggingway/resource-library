@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "id": "spheron",
+  "title": "Spheron",
+  "canonical_url": "https://www.spheron.network/features/inference/",
+  "brief": "Spheron sells managed LLM inference on open models (GLM-5.3, GLM-5.3-Flash, DeepSeek V4.1 Flash) as prepaid monthly token plans: an OpenAI-compatible API with a fixed price for the term, reserved concurrency held for you, an uptime SLA and zero data retention. Dedicated plans run a custom or fine-tuned model on single-tenant nodes behind the same API.",
+  "caveat": "No public per-token price — plans are quote-based (form, then an engineer replies within one business day), paid up front, and unused monthly allowance expires. Token counting is weighted (output counts 4×, cached input 0.25×), so compare counted tokens, not raw tokens.",
+  "details": "Spheron is a GPU cloud marketplace whose managed inference offering sells open-model serving as prepaid monthly token plans rather than metered per-token billing. Each plan covers one model — GLM-5.3, GLM-5.3-Flash or DeepSeek V4.1 Flash, with custom or fine-tuned weights on dedicated single-tenant nodes — behind an OpenAI-compatible endpoint with chat, tool calling, structured output and streaming. The price is fixed for the term (month-to-month, three-month, or sized dedicated plans; quarterly prepay takes 5% off, vendor-stated), concurrency is reserved rather than spot, and the contract carries an uptime SLA with service credits, zero data retention and full published-precision weights, all vendor-reported. Tokens are counted with weights — fresh input 1×, cached input 0.25×, output 4× — overage bills at the plan rate, and unused allowance expires monthly. There is no public price list: you submit models, volume and peak concurrency, an engineer quotes within one business day, and a capped trial key lets you test before signing.",
+  "resource_type": "provider",
+  "topics": [
+    "inference",
+    "cloud-infrastructure"
+  ],
+  "use_cases": [
+    "run-inference",
+    "host-models"
+  ],
+  "interfaces": [
+    "api",
+    "web"
+  ],
+  "technologies": [],
+  "license": null,
+  "open_source": null,
+  "display_period": "providers",
+  "legacy_categories": [
+    "providers"
+  ],
+  "source": {
+    "channel": "providers",
+    "sharer": "thelaggingway"
+  },
+  "shared_on": "2026-12-04",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

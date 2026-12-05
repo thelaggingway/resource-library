@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "hubble-network",
+  "title": "Hubble Network",
+  "canonical_url": "https://hubble.com/",
+  "brief": "Hubble Network connects ordinary Bluetooth Low Energy devices directly to satellites and a terrestrial scanning network, so an IoT device can report location and sensor data from anywhere with a firmware update instead of a satellite modem or cellular plan. Developers integrate a device SDK into their firmware, test in a free sandbox using a phone as relay, and manage fleets through a dashboard, API and CLI.",
+  "caveat": "Satellite transmission needs a supported SoC and at least +20 dBm transmit power (often an external amplifier), and satellite access is contact-sales; coverage and power figures are vendor-reported and the constellation is still small (6 satellites at the time of writing).",
+  "details": "Hubble Network is an IoT connectivity platform that lets ordinary Bluetooth Low Energy devices transmit directly to satellites and to a terrestrial network of 100M+ scanning stations (vendor-reported), with no satellite modem, cellular plan or custom hardware — a firmware update turns the existing Bluetooth radio into a global beacon for location and sensor data. Developers add the Hubble Device SDK to their firmware, test in a free sandbox that uses a phone app as the relay, then scale to Hubble Live; a dashboard, API, Python SDK and CLI cover registering devices, reading packets and managing fleets. The catch is physics: satellite transmission programs the radio directly and needs a supported SoC (Nordic nRF52/nRF54, Silicon Labs EFR32, Espressif ESP32-C6, TI CC23/CC27 families) plus at least +20 dBm transmit power, often via an external amplifier, while the terrestrial network runs on any BLE advertiser. The vendor reports 6 satellites in orbit today with next-generation satellites launching in 2027; satellite access is contact-sales, so pricing is not public.",
+  "resource_type": "service-platform",
+  "topics": [
+    "cloud-infrastructure"
+  ],
+  "use_cases": [
+    "provision-infrastructure"
+  ],
+  "interfaces": [
+    "api",
+    "web",
+    "cli"
+  ],
+  "technologies": [
+    "python"
+  ],
+  "license": null,
+  "open_source": null,
+  "display_period": "3–10 Dec 2026",
+  "legacy_categories": [
+    "dev-tool",
+    "web-app"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo"
+  },
+  "shared_on": "2026-12-05",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

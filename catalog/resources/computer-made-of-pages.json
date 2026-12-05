@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "computer-made-of-pages",
+  "title": "computer-made-of-pages",
+  "canonical_url": "https://github.com/nyacg/computer-made-of-pages",
+  "brief": "computer-made-of-pages is an open-source Linux computer running inside a single Cloudflare Durable Object, with its ext4 disk stored as 64 KiB pages in R2 so a wiped object boots back byte for byte. A running machine can be forked while it runs — the copy shares the original's pages and boots its own kernel — and each machine gets a terminal, cron, networking and an in-guest agent command.",
+  "caveat": "Experimental and demo-stage (created 2 Dec 2026); the public demo is rate-limited because a public link costs the operator money, and the guest can occasionally spin until the CPU limit resets it.",
+  "details": "computer-made-of-pages is an open-source (MIT) experiment that runs a real Linux computer inside one Cloudflare Durable Object: Linux compiled to WebAssembly with an Alpine user space, while the ext4 disk lives outside the object as 64 KiB pages in R2, tiered through an overlay, RAM and SQLite caches and the edge Cache API. Because the durable home is R2, wiping the object boots the machine back byte for byte, and forking copies a running machine's disk point-in-time — shared pages, a new map — so both machines run and diverge. Each named machine gets a browser terminal, outbound TCP to ports 80/443, a cron that wakes the machine for due jobs, and an agent command whose model runs in the Durable Object with shell and file tools inside the VM. The README reports production measurements (cold 16 MiB reads in about 2.1–2.3 s from R2, forks booting in about 5 s, roughly half a cent an hour; author-reported) and honest limits: the public demo is rate-limited, and the guest can occasionally spin until the CPU limit resets it.",
+  "resource_type": "repository",
+  "topics": [
+    "developer-tools",
+    "cloud-infrastructure"
+  ],
+  "use_cases": [
+    "provision-infrastructure",
+    "automate-workflows"
+  ],
+  "interfaces": [
+    "web",
+    "cli"
+  ],
+  "technologies": [
+    "typescript"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "3–10 Dec 2026",
+  "legacy_categories": [
+    "dev-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "thelaggingway"
+  },
+  "shared_on": "2026-12-05",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}
