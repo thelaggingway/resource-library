@@ -9070,6 +9070,42 @@
   },
   {
     "schema_version": "1.0",
+    "id": "mflashkv",
+    "title": "MFlashKV",
+    "canonical_url": "https://github.com/MiniMax-AI/MFlashKV",
+    "brief": "MFlashKV is MiniMax's open-source (MIT) NVMe I/O engine that lets accelerator kernels read and write 4 KiB blocks directly on an NVMe SSD, so KV-cache history can live on cheap SSD instead of scarce HBM. It ships CUDA (Hopper-or-newer, via DOCA GPUNetIO over RoCEv2) and Ascend 950 AIV backends behind shared batch descriptors, plus a Linux kernel-module target that owns the SSD controller and exports its queues to the accelerator.",
+    "caveat": "The target kernel module takes exclusive control of the NVMe controller (Linux loses block-device access while it is active) and writes bypass the filesystem, so a stray write can make a filesystem unmountable — use a dedicated offline SSD. The hardware bar is high, the repo is only days old, and the announcement tweet's SSD-vs-HBM replay figures are vendor-reported and unverified.",
+    "details": "MFlashKV is MiniMax's open-source (MIT, C++17) NVMe I/O engine for KV caching on SSDs, released alongside MiniMax-M4's SSD-backed KV design: instead of keeping a session's full KV history in scarce HBM, accelerator kernels read and write 4 KiB blocks — one NVMe page, matching a 16-token KV block — directly on an NVMe SSD. Each IoLink owns one NVMe I/O queue pair; applications group requests by link and enqueue two stages on a native stream, the accelerator issuing the first wave during submit and draining the batch during finish, while the application keeps ownership of payload memory and chooses the link per request. Two initiator backends share the same batch descriptors: NVIDIA CUDA (Hopper-or-newer, a GPU warp driving a RoCEv2 queue pair through DOCA GPUNetIO) and Ascend 950 AIV (a dedicated UDMA queue to a local CPU URMA endpoint). On the SSD host, a Linux kernel module takes exclusive control of the controller and exports its queues, data slots and doorbells — Linux loses block-device access while it runs, and writes bypass the filesystem entirely, so the README insists on a dedicated offline SSD for the write example. The repo ships read/write examples for both backends, API/design docs and a paper PDF. MiniMax's announcement figures — SSD at an estimated $1.25/GB against $220/GB for HBM, and a 768-session MiniMax-M4 replay where SSD-backed KV matched all-HBM at 14.2 ms median per output token — are vendor-reported and unverified; the repository itself was created on 5 Dec 2026 and is early-stage, with a high hardware bar (RoCEv2 NIC and GPUDirect RDMA on the CUDA side, Ascend 950 on the other).",
+    "resource_type": "repository",
+    "topics": [
+      "inference",
+      "backend"
+    ],
+    "use_cases": [
+      "run-inference"
+    ],
+    "interfaces": [],
+    "technologies": [],
+    "license": null,
+    "open_source": true,
+    "display_period": "3–10 Dec 2026",
+    "legacy_categories": [
+      "ai-tool",
+      "github"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "ROman"
+    },
+    "shared_on": "2026-12-06",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
     "id": "annnimate",
     "title": "Annnimate",
     "canonical_url": "https://annnimate.com",
