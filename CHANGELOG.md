@@ -36,6 +36,9 @@ Counts are curated resources kept after filtering.
 ## manual-2026-10-04-annnimate.md
 - 1 resources → 1–8 Oct 2026
 
+## daily-2026-12-07.md
+- 1 resources → 3–10 Dec 2026
+
 ## daily-2026-12-05.md
 - 5 resources → 3–10 Dec 2026, providers
 
