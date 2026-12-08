@@ -9106,6 +9106,46 @@
   },
   {
     "schema_version": "1.0",
+    "id": "rate-cloud",
+    "title": "Rate Cloud",
+    "canonical_url": "https://rate-cloud.com/en/pricing.html",
+    "brief": "Rate Cloud sells flat-rate API subscriptions to five self-hosted open models — GLM 5.3 and 5.3 Flash, DeepSeek V4.1 Flash and V4 Pro, Qwen 3.8 Max — with no token quota: you pay for a 3-, 7- or 30-day term and get 4 parallel request slots per model subscription (30 days from $32.49; a Full model pack with 1 slot on each of the five is $62.55 per 30 days). One account key in OpenAI or Anthropic format plugs into OpenCode, Codex, Claude Code, VS Code or Cursor, and a 3-hour free trial (email and Telegram linked) lets you test before paying.",
+    "caveat": "\"Unlimited\" covers tokens, not throughput — account RPM is capped at 20 (25 after the first payment) unless you buy RPM packs, all slots busy returns 429 `slot_limit` with no queue, and the system picks a quantization profile per request. GPT/Claude access on the same key is resold through discounted subscription accounts the vendor buys, with no availability guarantee. Prices, speeds and the no-storage claim are vendor-reported and unverified; the sharer flagged the RPM limiting and asked whether it is a sham.",
+    "details": "Rate Cloud is a flat-rate inference provider built around \"Unlimited\" subscriptions: instead of per-token billing you buy a 3-, 7- or 30-day term for one of five self-hosted models — GLM 5.3, GLM 5.3 Flash, DeepSeek V4.1 Flash, DeepSeek V4 Pro and Qwen 3.8 Max — and each subscription carries 4 parallel request slots with no daily, weekly or monthly token quota, so the price is the same whether agents burn 10 million or several billion tokens. Vendor-listed 30-day prices run from $32.49 (DeepSeek V4 Pro) to $45.59 (GLM 5.3), with a Full model pack giving 1 slot on each of the five models for $62.55 per 30 days; slots stack across subscriptions to the same model, a slot frees as soon as its request finishes, and when all slots are busy the gateway returns 429 slot_limit immediately rather than queueing, unless a prepaid Requests pack (per-response billing, also covering Kimi K3.1 Pro and MiMo V2.6 Flash) picks the request up. One account key speaks OpenAI or Anthropic format for tools such as OpenCode, Codex, Claude Code, VS Code and Cursor, and the same key can spend a token balance on GPT and Claude models, which the vendor says it serves through discounted subscription accounts it buys — availability is explicitly not guaranteed. The finite limits are concurrency and account RPM (20, rising to 25 after the first payment, with paid RPM packs on top), the system selects a quantization profile per request, and the vendor-reported speed medians (roughly 11–31 tokens/s across the five unlimited models) and no-request-storage claim are unverified; a 3-hour free trial with 1 shared slot requires email confirmation and a linked Telegram account, and card auto-renewal charges full price without the introductory discount.",
+    "resource_type": "provider",
+    "topics": [
+      "inference"
+    ],
+    "use_cases": [
+      "run-inference"
+    ],
+    "interfaces": [
+      "api",
+      "web"
+    ],
+    "technologies": [
+      "anthropic-api",
+      "openai-api"
+    ],
+    "license": null,
+    "open_source": null,
+    "display_period": "providers",
+    "legacy_categories": [
+      "providers"
+    ],
+    "source": {
+      "channel": "providers",
+      "sharer": "one_phantomic"
+    },
+    "shared_on": "2026-12-08",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
     "id": "annnimate",
     "title": "Annnimate",
     "canonical_url": "https://annnimate.com",

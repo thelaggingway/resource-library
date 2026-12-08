@@ -1,6 +1,6 @@
 # Inference providers — curated from CheapInfra #providers
 
-135 curated providers, with briefs.
+136 curated providers, with briefs.
 
 ## Isoquant
 - URL: https://isoquant.ai/
@@ -355,6 +355,12 @@
 - Shared by: thelaggingway (4 Dec)
 - Categories: providers
 - Brief: Spheron sells managed LLM inference on open models (GLM-5.3, GLM-5.3-Flash, DeepSeek V4.1 Flash) as prepaid monthly token plans: an OpenAI-compatible API with a fixed price for the term, reserved concurrency held for you, an uptime SLA and zero data retention. Dedicated plans run a custom or fine-tuned model on single-tenant nodes behind the same API.
+
+## Rate Cloud
+- URL: https://rate-cloud.com/en/pricing.html
+- Shared by: one_phantomic (8 Dec)
+- Categories: providers
+- Brief: Rate Cloud sells flat-rate API subscriptions to five self-hosted open models — GLM 5.3 and 5.3 Flash, DeepSeek V4.1 Flash and V4 Pro, Qwen 3.8 Max — with no token quota: you pay for a 3-, 7- or 30-day term and get 4 parallel request slots per model subscription (30 days from $32.49; a Full model pack with 1 slot on each of the five is $62.55 per 30 days). One account key in OpenAI or Anthropic format plugs into OpenCode, Codex, Claude Code, VS Code or Cursor, and a 3-hour free trial (email and Telegram linked) lets you test before paying.
 
 ## Prism Inference
 - URL: https://prisminference.com/pricing
