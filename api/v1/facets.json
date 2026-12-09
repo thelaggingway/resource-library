@@ -1,9 +1,9 @@
 {
   "resource_type": {
-    "repository": 143,
+    "repository": 145,
     "provider": 136,
-    "tool": 79,
-    "article-guide": 49,
+    "tool": 80,
+    "article-guide": 50,
     "library-framework": 41,
     "directory-gallery": 33,
     "service-platform": 28,
@@ -13,15 +13,15 @@
     "other": 0
   },
   "topic": {
-    "ai-agents": 209,
-    "inference": 194,
-    "developer-tools": 126,
+    "ai-agents": 212,
+    "inference": 195,
+    "developer-tools": 128,
     "frontend": 50,
     "design": 49,
     "cloud-infrastructure": 34,
-    "productivity": 22,
+    "productivity": 23,
     "security": 16,
-    "self-hosting": 15,
+    "self-hosting": 16,
     "app-development": 13,
     "testing": 9,
     "backend": 8,
@@ -32,11 +32,11 @@
   },
   "use_case": {
     "run-inference": 165,
-    "manage-agents": 126,
-    "learn-technique": 86,
+    "manage-agents": 129,
+    "learn-technique": 88,
     "build-interfaces": 42,
     "generate-code": 42,
-    "automate-workflows": 32,
+    "automate-workflows": 34,
     "create-media": 27,
     "discover-design-references": 21,
     "provision-infrastructure": 20,
@@ -48,25 +48,25 @@
     "operate-databases": 4
   },
   "interface": {
-    "web": 228,
+    "web": 229,
     "api": 164,
-    "cli": 84,
-    "desktop": 42,
-    "mcp": 20,
+    "cli": 86,
+    "desktop": 43,
+    "mcp": 22,
     "extension": 13
   },
   "technology": {
     "typescript": 27,
+    "rust": 25,
     "react": 24,
-    "rust": 24,
     "claude-code": 23,
-    "python": 22,
+    "python": 23,
+    "mcp-protocol": 22,
     "openai-api": 21,
-    "mcp-protocol": 20,
     "anthropic-api": 12,
     "javascript": 12,
     "go": 8,
-    "docker": 4,
+    "docker": 5,
     "node-js": 4,
     "sqlite": 4,
     "next-js": 3,
@@ -83,11 +83,11 @@
     "zed": 0
   },
   "channel": {
-    "share-tech": 379,
+    "share-tech": 383,
     "providers": 136
   },
   "open_source": {
-    "true": 72,
+    "true": 75,
     "false": 24
   }
 }

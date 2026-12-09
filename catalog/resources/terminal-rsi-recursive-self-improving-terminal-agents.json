@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "id": "terminal-rsi-recursive-self-improving-terminal-agents",
+  "title": "Terminal-RSI: Recursive Self-Improving Terminal Agents",
+  "canonical_url": "https://arxiv.org/abs/2610.22192",
+  "brief": "Terminal-RSI is a Tencent Hy Frontier paper on recursive self-improvement for terminal agents, alternating Recursive Self-Rewrite of verified trajectories with critic-inheriting Recursive Policy-Refine (plus TB-GAE, Family Dense Reward, and Success-Prioritized Reward) across five training stages starting from Qwen3.8-27B. The resulting Terminal-RSI-27B is reported at 86.52% on Terminal-Bench 2.1 (up from the base model's 51.70%), 19.84% on Terminal-Bench 4.0, and 79.00% on Terminal-Bench Hard; the official codebase is indexed separately as Terminal-RSI (code).",
+  "caveat": "All benchmark figures are author-reported on the authors' own evaluation setup and unverified independently; a channel member already flagged the result as possibly \"benchmaxxing with better branding\".",
+  "details": "This arXiv paper (submitted 15 October 2026, Tencent Hy Frontier and collaborators) tackles a specific failure of terminal agents: fluent plans and locally passing checks do not count unless the environment ends in a state a protected verifier accepts. Terminal-RSI alternates Recursive Self-Rewrite (RSR), which turns verified trajectories from complementary harnesses into runbook-planned, leakage-screened, freshly re-executed supervision, with Recursive Policy-Refine (RPR), an actor-critic phase where a Warm-up Critic is inherited across cycles while values, rewards, and actor learning rates are recalibrated per phase. Supporting pieces include Turn-Boundary Skip-Observation GAE for token-level credit across interaction turns, Family Dense Reward to normalize progress within task families, and Success-Prioritized Reward to keep strict success above bounded partial credit. Starting from Qwen3.8-27B, the five-stage Base, RSR-1, RPR-1, RSR-2, RPR-2 sequence yields Terminal-RSI-27B, which the authors report at 86.52% on Terminal-Bench 2.1 (base 51.70%), 19.84% on Terminal-Bench 4.0, 16.95% on 3.0, 79.00% on Hard, and a 50.58% four-suite mean, with smaller gains on long-horizon suites (LHTB strict completion 0/46 to 5/46). All numbers are author-reported on the authors' evaluation setup and unverified independently; the official codebase is indexed separately in this library.",
+  "resource_type": "article-guide",
+  "topics": [
+    "ai-agents"
+  ],
+  "use_cases": [
+    "learn-technique",
+    "manage-agents"
+  ],
+  "interfaces": [],
+  "technologies": [],
+  "license": null,
+  "open_source": null,
+  "display_period": "3–10 Dec 2026",
+  "legacy_categories": [
+    "article"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo"
+  },
+  "shared_on": "2026-12-09",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

@@ -1,6 +1,6 @@
 {
-  "migrated": 515,
-  "source_rows": 515,
+  "migrated": 519,
+  "source_rows": 519,
   "order_preserved": true,
   "all_fields_equal": true,
   "rows": [
@@ -3795,6 +3795,70 @@
       "all_equal": true,
       "shared_on": "2026-12-08",
       "date_evidence": "posted '8 Dec' within documented #providers lifetime 2026-07-20..2026-09-25 (raw/providers_2026-07-20_to_2026-09-25.md)"
+    },
+    {
+      "id": "weavon",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-08",
+      "date_evidence": "posted '8 Dec' inside week label '3–10 Dec 2026'"
+    },
+    {
+      "id": "doriterm",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-09",
+      "date_evidence": "posted '9 Dec' inside week label '3–10 Dec 2026'"
+    },
+    {
+      "id": "terminal-rsi-recursive-self-improving-terminal-agents",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-09",
+      "date_evidence": "posted '9 Dec' inside week label '3–10 Dec 2026'"
+    },
+    {
+      "id": "terminal-rsi-code",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-09",
+      "date_evidence": "posted '9 Dec' inside week label '3–10 Dec 2026'"
     },
     {
       "id": "annnimate",
