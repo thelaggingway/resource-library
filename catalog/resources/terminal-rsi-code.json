@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "terminal-rsi-code",
+  "title": "Terminal-RSI (code)",
+  "canonical_url": "https://github.com/jyyang26/Terminal-RSI",
+  "brief": "The official open-source (Apache-2.0) codebase for the Terminal-RSI paper above: training recipes and framework for Recursive Self-Rewrite and critic-inheriting Recursive Policy-Refine, built as a plugin layer on the slime Megatron/SGLang RL stack with Harbor terminal environments. It includes the RPR-1/RPR-2 launchers, FDR/SPR reward code, checkpoint conversion tools, and CPU sanity tests, for researchers who want to reproduce or adapt the recursive terminal-agent training loop.",
+  "caveat": "Reproduction is heavyweight — it needs a CUDA SGLang/Megatron setup (the slime Docker image is the recommended path), Daytona sandboxes for rollouts, and your own checkpoints and task data; the headline scores are author-reported and unverified.",
+  "details": "This is the official Apache-2.0 codebase for the Terminal-RSI paper, containing the training recipes and framework for Recursive Self-Rewrite and critic-inheriting Recursive Policy-Refine. It is structured as a plugin layer (`slime_plugins`) on top of the slime Megatron-LM/SGLang RL stack running over Ray, with Harbor as the terminal-environment runtime: `examples/terminal_rsi/` holds the RPR-1 and RPR-2 launchers and FDR/SPR divisor configs, `tools/` converts checkpoints between Hugging Face and Megatron formats, and reward unit tests can run CPU-only as a sanity check. Reproducing the full pipeline is a serious undertaking — the README recommends the slime Docker image with a CUDA build of SGLang and Megatron-LM, Daytona sandboxes for rollouts (with your own API keys), prepared actor/critic checkpoints and task data, and phase-specific learning rates (5e-7 for RPR-1, 1e-7 for RPR-2); there are no default resource configurations, so cluster sizing is on you. The repo also carries the T1 terminal-training recipes the method builds on and model specs for Qwen3.5/3.8. Reported results in the README (Terminal-Bench 2.1 rising from 51.70% to 86.52% across the five stages) are author-reported and unverified.",
+  "resource_type": "repository",
+  "topics": [
+    "ai-agents",
+    "inference"
+  ],
+  "use_cases": [
+    "manage-agents",
+    "learn-technique"
+  ],
+  "interfaces": [
+    "cli"
+  ],
+  "technologies": [
+    "python",
+    "docker"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "3–10 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo"
+  },
+  "shared_on": "2026-12-09",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

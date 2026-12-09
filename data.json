@@ -3449,6 +3449,65 @@
     "details": "Rate Cloud is a flat-rate inference provider built around \"Unlimited\" subscriptions: instead of per-token billing you buy a 3-, 7- or 30-day term for one of five self-hosted models — GLM 5.3, GLM 5.3 Flash, DeepSeek V4.1 Flash, DeepSeek V4 Pro and Qwen 3.8 Max — and each subscription carries 4 parallel request slots with no daily, weekly or monthly token quota, so the price is the same whether agents burn 10 million or several billion tokens. Vendor-listed 30-day prices run from $32.49 (DeepSeek V4 Pro) to $45.59 (GLM 5.3), with a Full model pack giving 1 slot on each of the five models for $62.55 per 30 days; slots stack across subscriptions to the same model, a slot frees as soon as its request finishes, and when all slots are busy the gateway returns 429 slot_limit immediately rather than queueing, unless a prepaid Requests pack (per-response billing, also covering Kimi K3.1 Pro and MiMo V2.6 Flash) picks the request up. One account key speaks OpenAI or Anthropic format for tools such as OpenCode, Codex, Claude Code, VS Code and Cursor, and the same key can spend a token balance on GPT and Claude models, which the vendor says it serves through discounted subscription accounts it buys — availability is explicitly not guaranteed. The finite limits are concurrency and account RPM (20, rising to 25 after the first payment, with paid RPM packs on top), the system selects a quantization profile per request, and the vendor-reported speed medians (roughly 11–31 tokens/s across the five unlimited models) and no-request-storage claim are unverified; a 3-hour free trial with 1 shared slot requires email confirmation and a linked Telegram account, and card auto-renewal charges full price without the introductory discount."
   },
   {
+    "title": "Weavon",
+    "week": "3–10 Dec 2026",
+    "url": "https://github.com/weavon/weavon",
+    "sharer": "simply_roo",
+    "date": "8 Dec",
+    "categories": [
+      "dev-tool",
+      "github"
+    ],
+    "brief": "Weavon is an open-source (MIT/Apache-2.0) drop-in replacement for Pandoc written in safe Rust: one ~9 MB binary converts between dozens of document formats (56 input / 83 output in native mode, 52/77 in Pandoc 3.14 compatibility mode) with a built-in PDF engine that needs no TeX installation. Beyond Pandoc parity it adds RAG chunking, semantic diff and Word redlines, redaction, an MCP/HTTP server for AI agents, and sandboxed WebAssembly filters, and installs via shell script, Homebrew, Scoop, crates.io, or a container image.",
+    "id": "weavon",
+    "warning": "A very young project (repo created Nov 2026, v0.3.0 released 7 Dec 2026); the 99.93% Pandoc-parity figure and 15–120× speed claims are the project's own conformance/benchmark numbers, vendor-reported and unverified.",
+    "details": "Weavon is a single-binary document converter written in safe Rust that aims to be a drop-in replacement for Pandoc 3.14: run it as `pandoc` (or with a compat flag) and existing Pandoc commands, Lua 5.4 filters, and citeproc workflows keep working, while native mode reads 56 formats and writes 83 (52 and 77 in Pandoc compatibility mode). Its built-in PDF engine typesets with CSS Paged Media and Knuth-Plass line breaking, so Markdown-to-PDF needs no TeX installation, and it can also read PDFs back with layout awareness. Native-only extras include RAG chunking for LLM pipelines, semantic diff and Word redlines, redaction, HTML books, mail merge, exact source spans with a linter and LSP, an MCP and HTTP server so AI agents can call it directly, and sandboxed WebAssembly filters alongside Lua. Installs cover macOS, Linux (including static musl), and Windows via shell/PowerShell installers with checksum verification, Homebrew, Scoop, crates.io (`cargo install weavon-cli`), a GitHub Action, and a container image; it is also usable as a Rust library. The project reports matching 66,073 of 66,119 Pandoc 3.14 baseline test units (99.93%) and conversion speeds 15–120× Pandoc's across its own workloads — both figures are project-reported and unverified, and the repo is young (created November 2026, v0.3.0 on 7 December 2026), so treat parity claims as a fast-moving target. Licensed MIT or Apache-2.0."
+  },
+  {
+    "title": "Doriterm",
+    "week": "3–10 Dec 2026",
+    "url": "https://terminal.dori.bot/",
+    "sharer": "thelaggingway",
+    "date": "9 Dec",
+    "categories": [
+      "dev-tool",
+      "ai-tool"
+    ],
+    "brief": "Doriterm, from Sisyphus Labs (makers of Dori and OmO), links every machine you own — laptop, home server, cloud box, phone — into one end-to-end encrypted terminal mesh built on herdr-core, so all your terminals and coding agents sit in a single sidebar with no SSH and no open ports. It ships as desktop, browser, and phone apps with a file inspector, browser pane, and an opt-in MCP server that lets an agent drive your terminals after you approve its first connection; the code is open-source under AGPL-3.0.",
+    "id": "doriterm",
+    "warning": "The security model (Ed25519-signed membership records, Noise IK pairing, a relay that stores only ciphertext) is vendor-described and unverified; the relay still sees host ids, session timing, and connection addresses, and the pairing code path has a documented fake-host caveat on the site itself.",
+    "details": "Doriterm is a terminal mesh from Sisyphus Labs, the team behind Dori and OmO: you run a host command on each machine you own, approve it from an existing member, and every machine's terminals and coding agents then appear in one sidebar across desktop, browser, and phone apps, with sessions living in herdr-core on their own machine so closing a tab never kills work. Machines join with Ed25519-signed membership records synced over an end-to-end encrypted relay (Noise IK pairing, ChaCha20-Poly1305 records rekeyed every 220 messages); the vendor says the relay, running on Cloudflare Workers, stores no messages and holds no accounts, though it can still see host ids, session timing, and connection addresses, and the site documents a fake-host caveat for typed pairing codes. The workspace adds spaces per machine, agents ordered Needs you / Done / Working, a read-only file inspector with git marks and Markdown/image/PDF viewers, a browser pane for links clicked in terminals, and diff review. An opt-in MCP server exposes one `doriterm` tool so an AI agent can list terminals, read screens, and run commands across the mesh, with first connection requiring approval on your own device. Pairing is by QR/link (secret in the URL fragment) or an 8-character code with fingerprint comparison. The code is open source under AGPL-3.0 with a published wire format; all security properties are vendor-described and unverified."
+  },
+  {
+    "title": "Terminal-RSI: Recursive Self-Improving Terminal Agents",
+    "week": "3–10 Dec 2026",
+    "url": "https://arxiv.org/abs/2610.22192",
+    "sharer": "simply_roo",
+    "date": "9 Dec",
+    "categories": [
+      "article"
+    ],
+    "brief": "Terminal-RSI is a Tencent Hy Frontier paper on recursive self-improvement for terminal agents, alternating Recursive Self-Rewrite of verified trajectories with critic-inheriting Recursive Policy-Refine (plus TB-GAE, Family Dense Reward, and Success-Prioritized Reward) across five training stages starting from Qwen3.8-27B. The resulting Terminal-RSI-27B is reported at 86.52% on Terminal-Bench 2.1 (up from the base model's 51.70%), 19.84% on Terminal-Bench 4.0, and 79.00% on Terminal-Bench Hard; the official codebase is indexed separately as Terminal-RSI (code).",
+    "id": "terminal-rsi-recursive-self-improving-terminal-agents",
+    "warning": "All benchmark figures are author-reported on the authors' own evaluation setup and unverified independently; a channel member already flagged the result as possibly \"benchmaxxing with better branding\".",
+    "details": "This arXiv paper (submitted 15 October 2026, Tencent Hy Frontier and collaborators) tackles a specific failure of terminal agents: fluent plans and locally passing checks do not count unless the environment ends in a state a protected verifier accepts. Terminal-RSI alternates Recursive Self-Rewrite (RSR), which turns verified trajectories from complementary harnesses into runbook-planned, leakage-screened, freshly re-executed supervision, with Recursive Policy-Refine (RPR), an actor-critic phase where a Warm-up Critic is inherited across cycles while values, rewards, and actor learning rates are recalibrated per phase. Supporting pieces include Turn-Boundary Skip-Observation GAE for token-level credit across interaction turns, Family Dense Reward to normalize progress within task families, and Success-Prioritized Reward to keep strict success above bounded partial credit. Starting from Qwen3.8-27B, the five-stage Base, RSR-1, RPR-1, RSR-2, RPR-2 sequence yields Terminal-RSI-27B, which the authors report at 86.52% on Terminal-Bench 2.1 (base 51.70%), 19.84% on Terminal-Bench 4.0, 16.95% on 3.0, 79.00% on Hard, and a 50.58% four-suite mean, with smaller gains on long-horizon suites (LHTB strict completion 0/46 to 5/46). All numbers are author-reported on the authors' evaluation setup and unverified independently; the official codebase is indexed separately in this library."
+  },
+  {
+    "title": "Terminal-RSI (code)",
+    "week": "3–10 Dec 2026",
+    "url": "https://github.com/jyyang26/Terminal-RSI",
+    "sharer": "simply_roo",
+    "date": "9 Dec",
+    "categories": [
+      "ai-tool",
+      "github"
+    ],
+    "brief": "The official open-source (Apache-2.0) codebase for the Terminal-RSI paper above: training recipes and framework for Recursive Self-Rewrite and critic-inheriting Recursive Policy-Refine, built as a plugin layer on the slime Megatron/SGLang RL stack with Harbor terminal environments. It includes the RPR-1/RPR-2 launchers, FDR/SPR reward code, checkpoint conversion tools, and CPU sanity tests, for researchers who want to reproduce or adapt the recursive terminal-agent training loop.",
+    "id": "terminal-rsi-code",
+    "warning": "Reproduction is heavyweight — it needs a CUDA SGLang/Megatron setup (the slime Docker image is the recommended path), Daytona sandboxes for rollouts, and your own checkpoints and task data; the headline scores are author-reported and unverified.",
+    "details": "This is the official Apache-2.0 codebase for the Terminal-RSI paper, containing the training recipes and framework for Recursive Self-Rewrite and critic-inheriting Recursive Policy-Refine. It is structured as a plugin layer (`slime_plugins`) on top of the slime Megatron-LM/SGLang RL stack running over Ray, with Harbor as the terminal-environment runtime: `examples/terminal_rsi/` holds the RPR-1 and RPR-2 launchers and FDR/SPR divisor configs, `tools/` converts checkpoints between Hugging Face and Megatron formats, and reward unit tests can run CPU-only as a sanity check. Reproducing the full pipeline is a serious undertaking — the README recommends the slime Docker image with a CUDA build of SGLang and Megatron-LM, Daytona sandboxes for rollouts (with your own API keys), prepared actor/critic checkpoints and task data, and phase-specific learning rates (5e-7 for RPR-1, 1e-7 for RPR-2); there are no default resource configurations, so cluster sizing is on you. The repo also carries the T1 terminal-training recipes the method builds on and model specs for Qwen3.5/3.8. Reported results in the README (Terminal-Bench 2.1 rising from 51.70% to 86.52% across the five stages) are author-reported and unverified."
+  },
+  {
     "title": "Annnimate",
     "week": "1–8 Oct 2026",
     "url": "https://annnimate.com",

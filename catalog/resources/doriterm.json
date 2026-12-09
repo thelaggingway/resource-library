@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "doriterm",
+  "title": "Doriterm",
+  "canonical_url": "https://terminal.dori.bot/",
+  "brief": "Doriterm, from Sisyphus Labs (makers of Dori and OmO), links every machine you own — laptop, home server, cloud box, phone — into one end-to-end encrypted terminal mesh built on herdr-core, so all your terminals and coding agents sit in a single sidebar with no SSH and no open ports. It ships as desktop, browser, and phone apps with a file inspector, browser pane, and an opt-in MCP server that lets an agent drive your terminals after you approve its first connection; the code is open-source under AGPL-3.0.",
+  "caveat": "The security model (Ed25519-signed membership records, Noise IK pairing, a relay that stores only ciphertext) is vendor-described and unverified; the relay still sees host ids, session timing, and connection addresses, and the pairing code path has a documented fake-host caveat on the site itself.",
+  "details": "Doriterm is a terminal mesh from Sisyphus Labs, the team behind Dori and OmO: you run a host command on each machine you own, approve it from an existing member, and every machine's terminals and coding agents then appear in one sidebar across desktop, browser, and phone apps, with sessions living in herdr-core on their own machine so closing a tab never kills work. Machines join with Ed25519-signed membership records synced over an end-to-end encrypted relay (Noise IK pairing, ChaCha20-Poly1305 records rekeyed every 220 messages); the vendor says the relay, running on Cloudflare Workers, stores no messages and holds no accounts, though it can still see host ids, session timing, and connection addresses, and the site documents a fake-host caveat for typed pairing codes. The workspace adds spaces per machine, agents ordered Needs you / Done / Working, a read-only file inspector with git marks and Markdown/image/PDF viewers, a browser pane for links clicked in terminals, and diff review. An opt-in MCP server exposes one `doriterm` tool so an AI agent can list terminals, read screens, and run commands across the mesh, with first connection requiring approval on your own device. Pairing is by QR/link (secret in the URL fragment) or an 8-character code with fingerprint comparison. The code is open source under AGPL-3.0 with a published wire format; all security properties are vendor-described and unverified.",
+  "resource_type": "tool",
+  "topics": [
+    "developer-tools",
+    "ai-agents",
+    "self-hosting"
+  ],
+  "use_cases": [
+    "manage-agents",
+    "automate-workflows"
+  ],
+  "interfaces": [
+    "desktop",
+    "web",
+    "mcp"
+  ],
+  "technologies": [
+    "mcp-protocol"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "3–10 Dec 2026",
+  "legacy_categories": [
+    "dev-tool",
+    "ai-tool"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "thelaggingway"
+  },
+  "shared_on": "2026-12-09",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}
