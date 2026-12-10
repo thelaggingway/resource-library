@@ -1,6 +1,6 @@
 # Inference providers — curated from CheapInfra #providers
 
-136 curated providers, with briefs.
+137 curated providers, with briefs.
 
 ## Isoquant
 - URL: https://isoquant.ai/
@@ -361,6 +361,12 @@
 - Shared by: one_phantomic (8 Dec)
 - Categories: providers
 - Brief: Rate Cloud sells flat-rate API subscriptions to five self-hosted open models — GLM 5.3 and 5.3 Flash, DeepSeek V4.1 Flash and V4 Pro, Qwen 3.8 Max — with no token quota: you pay for a 3-, 7- or 30-day term and get 4 parallel request slots per model subscription (30 days from $32.49; a Full model pack with 1 slot on each of the five is $62.55 per 30 days). One account key in OpenAI or Anthropic format plugs into OpenCode, Codex, Claude Code, VS Code or Cursor, and a 3-hour free trial (email and Telegram linked) lets you test before paying.
+
+## Fortytwo
+- URL: https://fortytwo.network/
+- Shared by: ROman (9 Dec)
+- Categories: providers
+- Brief: Fortytwo is a decentralized inference provider whose Fortytwo Engine API runs open-weight models through "Swarm Inference" — multiple small models generate and peer-rank answers to pick a consensus response — behind an OpenAI-compatible endpoint (v1/chat/completions, streaming, function calling, structured outputs). Current models include Qwen3.8-27B, DeepSeek V4.1 Flash 1017 ($0.30 input / $1.20 output per 1M tokens) and a free Nemotron 3.5 Super VL tier, with rate limits from 30 RPM (Core) to 600 RPM (Scale); a separate Harbor product runs the swarm on-premises inside your own perimeter.
 
 ## Prism Inference
 - URL: https://prisminference.com/pricing

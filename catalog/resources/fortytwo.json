@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "id": "fortytwo",
+  "title": "Fortytwo",
+  "canonical_url": "https://fortytwo.network/",
+  "brief": "Fortytwo is a decentralized inference provider whose Fortytwo Engine API runs open-weight models through \"Swarm Inference\" — multiple small models generate and peer-rank answers to pick a consensus response — behind an OpenAI-compatible endpoint (v1/chat/completions, streaming, function calling, structured outputs). Current models include Qwen3.8-27B, DeepSeek V4.1 Flash 1017 ($0.30 input / $1.20 output per 1M tokens) and a free Nemotron 3.5 Super VL tier, with rate limits from 30 RPM (Core) to 600 RPM (Scale); a separate Harbor product runs the swarm on-premises inside your own perimeter.",
+  "caveat": "The sharer reported the site down on the evening of 9 Dec (it was back up, HTTP 200, when checked on 10 Dec); on free models, prompts and responses are stored and used to improve Fortytwo's models and services — do not send personal or confidential information — and the accuracy/token-efficiency gains over base models (e.g. 1.37× scores, 2× token efficiency) are vendor-reported on the vendor's own benchmarks and unverified.",
+  "details": "Fortytwo is an inference provider built around \"Swarm Inference\": instead of serving a single open-weight model, its Fortytwo Engine API routes a request to multiple small models that generate candidate answers and peer-rank each other, with reputation-weighted consensus picking the final response. The API is OpenAI-compatible (v1/chat/completions with streaming, function calling, JSON mode, structured outputs, and text/image input), so existing agents and apps can point at it with an API key from platform.fortytwo.network. Models listed on the Engine page include Qwen3.8-27B (262k context; $0.34 input / $2.04 output per 1M tokens at the discounted rate shown), DeepSeek V4.1 Flash 1017 (1M context; $0.30 input / $0.014 cache-read / $1.20 output per 1M tokens), and Nemotron 3.5 Super VL as a free model (1M context). Rate limits scale by tier from 30 RPM / 750 requests per hour (Core) through 200 RPM (Pro) to 600 RPM / 20,000 per hour (Scale). Paid models are described as private by default with zero data retention, but on free models prompts and responses are stored and used to improve Fortytwo's models and services, so confidential material should not be sent to the free tier. A second product, Fortytwo Harbor, runs the swarm entirely inside your own perimeter at fixed hardware cost with no data egress, aimed at prompt-injection resistance and predictable spend. The headline gains — 1.37× higher scores and 2× token efficiency versus base models, plus per-benchmark tables on the Engine page — are vendor-reported on the vendor's own evaluations and unverified independently; the sharer also reported the site down on the evening of 9 December 2026, though it returned HTTP 200 when checked the next morning.",
+  "resource_type": "provider",
+  "topics": [
+    "inference"
+  ],
+  "use_cases": [
+    "run-inference"
+  ],
+  "interfaces": [
+    "api",
+    "web"
+  ],
+  "technologies": [
+    "openai-api"
+  ],
+  "license": null,
+  "open_source": null,
+  "display_period": "providers",
+  "legacy_categories": [
+    "providers"
+  ],
+  "source": {
+    "channel": "providers",
+    "sharer": "ROman"
+  },
+  "shared_on": "2026-12-09",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}
