@@ -1,12 +1,12 @@
 {
   "api_version": "1",
-  "generated_at": "2026-12-10T02:39:10Z",
-  "record_count": 520,
+  "generated_at": "2026-12-11T02:37:46Z",
+  "record_count": 524,
   "channels": [
     "providers",
     "share-tech"
   ],
-  "resources_sha256": "81dcb2665b1b97fff1bb25fa0fecb115e397bdc9c58efe168332d01edc014875",
+  "resources_sha256": "f24cce0c488aa038c57a440cdc9f0d1ac154a2ba96812d99ec537a26c1c566f8",
   "endpoints": {
     "records": "api/v1/resources.json",
     "taxonomy": "api/v1/taxonomy.json",

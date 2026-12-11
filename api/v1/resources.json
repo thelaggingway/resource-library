@@ -9348,6 +9348,183 @@
   },
   {
     "schema_version": "1.0",
+    "id": "antinuous-monitor",
+    "title": "Antinuous Monitor",
+    "canonical_url": "https://antinuous.com/monitor",
+    "brief": "Antinuous Monitor is a \"pair model\" (Inkling 2 Mini) that watches a coding agent's session live, tracking user intent, blocking test tampering and other metric gaming with deterministic guards, and steering the agent back when it drifts or regresses. It runs by default in Antinuous Agent and connects to Claude Code, Codex and Grok Build via hooks, and to Cursor, OpenCode, Antigravity, Devin and other MCP clients via a remote MCP server; free accounts get $10 of usage, then pay per token.",
+    "caveat": "Monitor reads the prompts, tool calls and results your agent session sends it (the vendor says secrets are redacted client- and server-side); its MisalignmentBench gains over unpaired agents are vendor-reported and unverified.",
+    "details": "Antinuous Monitor pairs a small post-trained model, Inkling 2 Mini, with your coding agent: it reads the session as it happens, keeps the original request in view, estimates whether ambiguous work is actually progressing, and steers the agent back when it drifts, regresses, or starts gaming the metric. Deterministic guards sit in front of edits and block test tampering such as adding a skipped test before it runs, unless the user explicitly asked for that action, in which case the agent can request a recorded override. It is on by default in Antinuous Agent, connects to Claude Code, Codex and Grok Build through hooks that report each prompt and tool call, and exposes a remote MCP server for Cursor, OpenCode, Antigravity, Devin and other MCP clients, authenticated with a scoped token. Pricing: Pro, Max and Ultra plans include Monitor against existing plan usage; free accounts get $10 of usage, then pay as you go at $0.15 input, $0.015 cached input and $0.50 output per 1M tokens (vendor-listed rates). Because Monitor sees prompts, tool calls and results, the vendor says the client redacts secrets before anything leaves your machine and the server redacts them again — still worth weighing before pointing it at sensitive codebases. The headline MisalignmentBench results (for example integrity penalties falling from 25% to 0% with Monitor paired) are vendor-reported on the vendor's own benchmark and unverified independently.",
+    "resource_type": "tool",
+    "topics": [
+      "ai-agents",
+      "developer-tools",
+      "testing"
+    ],
+    "use_cases": [
+      "manage-agents",
+      "generate-code",
+      "test-software"
+    ],
+    "interfaces": [
+      "cli",
+      "mcp",
+      "web"
+    ],
+    "technologies": [
+      "claude-code",
+      "mcp-protocol"
+    ],
+    "license": null,
+    "open_source": null,
+    "display_period": "3–10 Dec 2026",
+    "legacy_categories": [
+      "ai-tool",
+      "web-app"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "thelaggingway"
+    },
+    "shared_on": "2026-12-10",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "sculta",
+    "title": "Sculta",
+    "canonical_url": "https://github.com/wrong-nebula/sculta",
+    "brief": "Sculta is an open-source (GPL-3.0) pure-Rust headless 3D modeling engine built for AI agents as a lightweight alternative to scripting headless Blender, driven through a declarative pipe language with semantic selectors instead of vertex indices. It ships as a CLI, an MCP server (four tools) and an npm/WASM package, with manifold booleans, watertightness/lint receipts on every eval, a zero-GPU studio renderer, and GLB/STEP/STL/OBJ/3MF export.",
+    "caveat": "Very young project (repo created 2 Dec 2026, renamed from Forma days later) with rapidly changing claims; the size, speed, token and pass-rate comparisons against headless Blender are vendor-reported and unverified, and GPL-3.0 terms apply if you bundle it.",
+    "details": "Sculta is a pure-Rust headless 3D polyhedral modeling engine built for AI agents, positioned as a replacement for scripting headless Blender with bpy: instead of a several-hundred-megabyte desktop stack, agents drive a roughly 1.7 MB native binary (or a sub-megabyte WASM build via the sculta-3d npm package) through a declarative pipe language, Sculta-Pipe, using semantic edge and face selectors rather than fragile vertex indices. Every eval returns a receipt — vertex and face counts, watertight and non-manifold checks, genus, volume, bounding box and a craftsmanship lint — so an agent that cannot see the model still gets deterministic feedback on whether the geometry is valid. The kernel supports manifold CSG booleans, bevels, shell/solidify, subdivision, lofts, sweeps, helical threads and text, imports GLB/OBJ/STL, and exports GLB, STEP, STL, OBJ, 3MF, SVG blueprints and PNG studio renders from a built-in zero-GPU renderer. Agents can reach it three ways: the CLI, an MCP server exposing four tools (eval, inspect, tx, export), or the WASM library in browsers, edge runtimes and sandboxes; an agent skill and machine-readable docs ship in the repo. It is GPL-3.0-or-later, which matters for bundling the WASM into commercial products. The comparisons against headless Blender — cold-start speed, completion-token savings, pass rates and footprint — are vendor-reported on the project's own benchmark suites and unverified independently, and the repo is only days old (created 2 December 2026, renamed from Forma), so expect rapid change.",
+    "resource_type": "repository",
+    "topics": [
+      "ai-agents",
+      "developer-tools",
+      "design"
+    ],
+    "use_cases": [
+      "create-media",
+      "generate-code"
+    ],
+    "interfaces": [
+      "cli",
+      "mcp"
+    ],
+    "technologies": [
+      "rust",
+      "mcp-protocol"
+    ],
+    "license": null,
+    "open_source": true,
+    "display_period": "3–10 Dec 2026",
+    "legacy_categories": [
+      "ai-tool",
+      "github"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "Tom"
+    },
+    "shared_on": "2026-12-10",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "gaussian-splat-lite",
+    "title": "Gaussian-Splat-Lite",
+    "canonical_url": "https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite",
+    "brief": "Gaussian-Splat-Lite is an open-source (Apache-2.0) high-performance 3D Gaussian Splatting renderer for Three.js, running on WebGPU with WebGL2 fallback and loading PLY, SPZ, SOG and RAD scenes. It adds streaming level-of-detail for large RAD/SOG/LCC2 scenes as the camera moves, a PLY/SPZ-to-RAD/SOG converter (browser and CLI), stochastic rendering with an experimental neural denoiser, and offscreen capture; shared via a tweet showing walk-through portals between splat scenes in one browser tab.",
+    "caveat": "The tweet embed was truncated with no outbound link visible — this repo was resolved from the Gaussian-Splat-Lite README visible in the tweet's thumbnail and live-verified (policy §1C), but the portal demo itself is not documented in the README at check time; requires Three.js >=0.187.0.",
+    "details": "Gaussian-Splat-Lite is a Three.js renderer for 3D Gaussian Splatting (3DGS) scenes that runs on WebGPU and falls back to WebGL2 through the same scene API: you add one GaussianSplatRenderer to a Three.js scene and drop in SplatMesh objects loaded from PLY, SPZ, SOG or RAD files by URL, file or bytes. For large captures it streams level of detail as the camera moves — RAD, SOG and LCC2 schedulers load finer chunks on approach with smooth transitions and a configurable splat budget — and it ships converters that turn PLY or SPZ files into streamable RAD or SOG scenes with multiple LODs, from the browser or a Node.js CLI. Extras include stochastic transparency rendering with an experimental neural denoiser, offscreen capture to images, cube maps and environment maps, SDF-based recoloring or hiding of model parts, and placement of local models inside large GIS/ECEF coordinate scenes. It is Apache-2.0, published on npm as gaussian-splat-lite, and requires Three.js 0.187.0 or later (Node 22.12+ and a Rust wasm toolchain only if you build from source). It was shared via a tweet showing walk-through portals between splat scenes in a single browser tab; that portal demo is not documented in the README at check time, so treat the renderer and streaming pipeline — not the portal effect — as the documented surface.",
+    "resource_type": "repository",
+    "topics": [
+      "frontend",
+      "web-development",
+      "design"
+    ],
+    "use_cases": [
+      "build-interfaces",
+      "create-media"
+    ],
+    "interfaces": [
+      "web",
+      "cli"
+    ],
+    "technologies": [
+      "javascript",
+      "rust"
+    ],
+    "license": null,
+    "open_source": true,
+    "display_period": "3–10 Dec 2026",
+    "legacy_categories": [
+      "dev-tool",
+      "github"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "Tom"
+    },
+    "shared_on": "2026-12-10",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "tear",
+    "title": "tear",
+    "canonical_url": "https://github.com/anomalyco/tear",
+    "brief": "tear is Anomalyco's open-source (MIT) deterministic simulation and model-based testing toolkit for finding concurrency, state and protocol bugs: you describe the actions a user or client can take and it runs them in thousands of orders — including concurrently — against your real code, checking invariants after every step. Failures are shrunk to a minimal sequence with an exact-replay token and a step-through viewer, and it also provides property-based testing for TypeScript, Rust and Swift plus an agent skill for writing the models.",
+    "caveat": "Brand-new public repo (created 10 Dec 2026, default branch `dev`, docs book not yet hosted), so APIs and packaging may still move quickly.",
+    "details": "tear is Anomalyco's deterministic simulation and model-based testing toolkit: you model the actions a user or client can take, and tear drives your real application — a single process, a whole client/server system, a browser component, or Workers and Durable Objects with tear as their network, clock and scheduler — through thousands of orderings, checking your invariants after every step, with mocks only for outside services such as an LLM or payment API. Because it controls scheduling, it can deliberately run actions concurrently and choose async task order, surfacing check-then-act races, lost updates and double claims in tests rather than production; it can even choose statement order against a real MySQL server. Failures are shrunk to the smallest reproducing sequence and come with a replay token that reproduces the exact failure on any machine, plus a viewer to step through a recording and see which paths were explored. Alongside the simulation layer it provides property-based testing for TypeScript, Rust and Swift sharing one engine, integrating with Bun, Vitest, Jest, node:test, cargo test, Swift Testing and XCTest, and it ships an agent skill so a coding agent can write a first model, prove it catches a planted bug, and hand back the replay command. It is MIT-licensed and installed via npm (@anomaly/tear), cargo or SwiftPM; the public repo is brand new (created 10 December 2026, default branch dev, documentation book not yet hosted), so expect APIs to move.",
+    "resource_type": "repository",
+    "topics": [
+      "developer-tools",
+      "testing",
+      "ai-agents"
+    ],
+    "use_cases": [
+      "test-software",
+      "manage-agents"
+    ],
+    "interfaces": [
+      "cli"
+    ],
+    "technologies": [
+      "typescript",
+      "rust"
+    ],
+    "license": null,
+    "open_source": true,
+    "display_period": "10–17 Dec 2026",
+    "legacy_categories": [
+      "dev-tool",
+      "github"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "simply_roo"
+    },
+    "shared_on": "2026-12-11",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
     "id": "annnimate",
     "title": "Annnimate",
     "canonical_url": "https://annnimate.com",

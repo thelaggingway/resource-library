@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "sculta",
+  "title": "Sculta",
+  "canonical_url": "https://github.com/wrong-nebula/sculta",
+  "brief": "Sculta is an open-source (GPL-3.0) pure-Rust headless 3D modeling engine built for AI agents as a lightweight alternative to scripting headless Blender, driven through a declarative pipe language with semantic selectors instead of vertex indices. It ships as a CLI, an MCP server (four tools) and an npm/WASM package, with manifold booleans, watertightness/lint receipts on every eval, a zero-GPU studio renderer, and GLB/STEP/STL/OBJ/3MF export.",
+  "caveat": "Very young project (repo created 2 Dec 2026, renamed from Forma days later) with rapidly changing claims; the size, speed, token and pass-rate comparisons against headless Blender are vendor-reported and unverified, and GPL-3.0 terms apply if you bundle it.",
+  "details": "Sculta is a pure-Rust headless 3D polyhedral modeling engine built for AI agents, positioned as a replacement for scripting headless Blender with bpy: instead of a several-hundred-megabyte desktop stack, agents drive a roughly 1.7 MB native binary (or a sub-megabyte WASM build via the sculta-3d npm package) through a declarative pipe language, Sculta-Pipe, using semantic edge and face selectors rather than fragile vertex indices. Every eval returns a receipt — vertex and face counts, watertight and non-manifold checks, genus, volume, bounding box and a craftsmanship lint — so an agent that cannot see the model still gets deterministic feedback on whether the geometry is valid. The kernel supports manifold CSG booleans, bevels, shell/solidify, subdivision, lofts, sweeps, helical threads and text, imports GLB/OBJ/STL, and exports GLB, STEP, STL, OBJ, 3MF, SVG blueprints and PNG studio renders from a built-in zero-GPU renderer. Agents can reach it three ways: the CLI, an MCP server exposing four tools (eval, inspect, tx, export), or the WASM library in browsers, edge runtimes and sandboxes; an agent skill and machine-readable docs ship in the repo. It is GPL-3.0-or-later, which matters for bundling the WASM into commercial products. The comparisons against headless Blender — cold-start speed, completion-token savings, pass rates and footprint — are vendor-reported on the project's own benchmark suites and unverified independently, and the repo is only days old (created 2 December 2026, renamed from Forma), so expect rapid change.",
+  "resource_type": "repository",
+  "topics": [
+    "ai-agents",
+    "developer-tools",
+    "design"
+  ],
+  "use_cases": [
+    "create-media",
+    "generate-code"
+  ],
+  "interfaces": [
+    "cli",
+    "mcp"
+  ],
+  "technologies": [
+    "rust",
+    "mcp-protocol"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "3–10 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "Tom"
+  },
+  "shared_on": "2026-12-10",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

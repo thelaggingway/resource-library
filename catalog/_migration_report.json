@@ -1,6 +1,6 @@
 {
-  "migrated": 520,
-  "source_rows": 520,
+  "migrated": 524,
+  "source_rows": 524,
   "order_preserved": true,
   "all_fields_equal": true,
   "rows": [
@@ -3875,6 +3875,70 @@
       "all_equal": true,
       "shared_on": "2026-12-09",
       "date_evidence": "posted '9 Dec' within documented #providers lifetime 2026-07-20..2026-09-25 (raw/providers_2026-07-20_to_2026-09-25.md)"
+    },
+    {
+      "id": "antinuous-monitor",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-10",
+      "date_evidence": "posted '10 Dec' inside week label '3–10 Dec 2026'"
+    },
+    {
+      "id": "sculta",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-10",
+      "date_evidence": "posted '10 Dec' inside week label '3–10 Dec 2026'"
+    },
+    {
+      "id": "gaussian-splat-lite",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-10",
+      "date_evidence": "posted '10 Dec' inside week label '3–10 Dec 2026'"
+    },
+    {
+      "id": "tear",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-11",
+      "date_evidence": "posted '11 Dec' inside week label '10–17 Dec 2026'"
     },
     {
       "id": "annnimate",

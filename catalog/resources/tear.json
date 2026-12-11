@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "tear",
+  "title": "tear",
+  "canonical_url": "https://github.com/anomalyco/tear",
+  "brief": "tear is Anomalyco's open-source (MIT) deterministic simulation and model-based testing toolkit for finding concurrency, state and protocol bugs: you describe the actions a user or client can take and it runs them in thousands of orders — including concurrently — against your real code, checking invariants after every step. Failures are shrunk to a minimal sequence with an exact-replay token and a step-through viewer, and it also provides property-based testing for TypeScript, Rust and Swift plus an agent skill for writing the models.",
+  "caveat": "Brand-new public repo (created 10 Dec 2026, default branch `dev`, docs book not yet hosted), so APIs and packaging may still move quickly.",
+  "details": "tear is Anomalyco's deterministic simulation and model-based testing toolkit: you model the actions a user or client can take, and tear drives your real application — a single process, a whole client/server system, a browser component, or Workers and Durable Objects with tear as their network, clock and scheduler — through thousands of orderings, checking your invariants after every step, with mocks only for outside services such as an LLM or payment API. Because it controls scheduling, it can deliberately run actions concurrently and choose async task order, surfacing check-then-act races, lost updates and double claims in tests rather than production; it can even choose statement order against a real MySQL server. Failures are shrunk to the smallest reproducing sequence and come with a replay token that reproduces the exact failure on any machine, plus a viewer to step through a recording and see which paths were explored. Alongside the simulation layer it provides property-based testing for TypeScript, Rust and Swift sharing one engine, integrating with Bun, Vitest, Jest, node:test, cargo test, Swift Testing and XCTest, and it ships an agent skill so a coding agent can write a first model, prove it catches a planted bug, and hand back the replay command. It is MIT-licensed and installed via npm (@anomaly/tear), cargo or SwiftPM; the public repo is brand new (created 10 December 2026, default branch dev, documentation book not yet hosted), so expect APIs to move.",
+  "resource_type": "repository",
+  "topics": [
+    "developer-tools",
+    "testing",
+    "ai-agents"
+  ],
+  "use_cases": [
+    "test-software",
+    "manage-agents"
+  ],
+  "interfaces": [
+    "cli"
+  ],
+  "technologies": [
+    "typescript",
+    "rust"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "10–17 Dec 2026",
+  "legacy_categories": [
+    "dev-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo"
+  },
+  "shared_on": "2026-12-11",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}
