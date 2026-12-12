@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "id": "coilbase",
+  "title": "CoilBase",
+  "canonical_url": "https://github.com/PVRLabs/coilbase",
+  "brief": "CoilBase is an open-source (Apache-2.0) lightweight Java application framework with Spring Boot-inspired organization — repositories, services, explicit transaction boundaries and constructor wiring — but no DI container, ORM or heavyweight runtime, keeping SQL explicit via Jdbi. An optional Avaje Jex module adds HTTP startup, JSON and error handling; artifacts are published to the PVR Labs Maven repository rather than Maven Central.",
+  "caveat": "Very young project (repo created 5 Nov 2026, version 0.1.0) with a deliberately narrow scope — no automatic migration, distributed transactions or cross-thread propagation; its memory comparisons against Spring Boot are vendor-reported and unverified.",
+  "details": "CoilBase is a lightweight Java application framework that keeps Spring Boot's familiar organization — controllers, services, repositories, explicit transaction boundaries and constructor wiring — without a dependency-injection container, ORM or heavyweight runtime. Persistence builds on Jdbi with explicit SQL and visible resource ownership; applications supply their own JDBC driver, datasource and row mappers, and business logic stays portable across HTTP frameworks. The optional coilbase-jex module (Java 21+, core is Java 17+) adds Avaje Jex HTTP startup, JSON and error handling without hiding native Jex APIs, and the repo ships a PetClinic reference application, a Spring Boot migration guide, monitoring and OAuth2/OIDC guidance. Release artifacts (0.1.0) are hosted in the public PVR Labs Maven repository on GitHub, not Maven Central. The README's memory comparisons — roughly 37% less memory than Spring Boot plus Spring JDBC in the project's own 512 MiB VM experiments — are vendor-reported from an early prototype and unverified independently. Apache-2.0 licensed; repository created 5 November 2026, so expect a young, deliberately narrow-scope framework with no automatic migration or distributed-transaction support.",
+  "resource_type": "library-framework",
+  "topics": [
+    "backend",
+    "databases"
+  ],
+  "use_cases": [
+    "operate-databases",
+    "deploy-applications"
+  ],
+  "interfaces": [],
+  "technologies": [],
+  "license": null,
+  "open_source": true,
+  "display_period": "10–17 Dec 2026",
+  "legacy_categories": [
+    "dev-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo"
+  },
+  "shared_on": "2026-12-11",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

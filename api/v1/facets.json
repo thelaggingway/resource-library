@@ -1,10 +1,10 @@
 {
   "resource_type": {
-    "repository": 148,
-    "provider": 137,
-    "tool": 81,
+    "repository": 149,
+    "provider": 138,
+    "tool": 82,
     "article-guide": 50,
-    "library-framework": 41,
+    "library-framework": 42,
     "directory-gallery": 33,
     "service-platform": 28,
     "documentation": 3,
@@ -13,9 +13,9 @@
     "other": 0
   },
   "topic": {
-    "ai-agents": 215,
-    "inference": 196,
-    "developer-tools": 131,
+    "ai-agents": 217,
+    "inference": 197,
+    "developer-tools": 133,
     "design": 51,
     "frontend": 51,
     "cloud-infrastructure": 34,
@@ -24,42 +24,42 @@
     "self-hosting": 16,
     "app-development": 13,
     "testing": 11,
-    "backend": 8,
+    "backend": 9,
     "devops": 8,
     "web-development": 7,
-    "observability": 6,
-    "databases": 5
+    "databases": 6,
+    "observability": 6
   },
   "use_case": {
-    "run-inference": 166,
-    "manage-agents": 131,
+    "run-inference": 167,
+    "manage-agents": 133,
     "learn-technique": 88,
-    "generate-code": 44,
+    "generate-code": 45,
     "build-interfaces": 43,
     "automate-workflows": 34,
     "create-media": 29,
     "test-software": 22,
     "discover-design-references": 21,
     "provision-infrastructure": 20,
-    "deploy-applications": 11,
+    "deploy-applications": 13,
     "host-models": 11,
     "monitor-systems": 10,
     "search-code": 9,
-    "operate-databases": 4
+    "operate-databases": 5
   },
   "interface": {
-    "web": 232,
-    "api": 165,
-    "cli": 90,
+    "web": 234,
+    "api": 166,
+    "cli": 92,
     "desktop": 43,
-    "mcp": 24,
+    "mcp": 25,
     "extension": 13
   },
   "technology": {
-    "rust": 28,
-    "typescript": 28,
+    "rust": 29,
+    "typescript": 29,
+    "mcp-protocol": 25,
     "claude-code": 24,
-    "mcp-protocol": 24,
     "react": 24,
     "python": 23,
     "openai-api": 22,
@@ -67,7 +67,7 @@
     "anthropic-api": 12,
     "go": 8,
     "docker": 5,
-    "node-js": 4,
+    "node-js": 5,
     "sqlite": 4,
     "next-js": 3,
     "ollama": 3,
@@ -83,11 +83,11 @@
     "zed": 0
   },
   "channel": {
-    "share-tech": 387,
-    "providers": 137
+    "share-tech": 390,
+    "providers": 138
   },
   "open_source": {
-    "true": 78,
+    "true": 80,
     "false": 24
   }
 }

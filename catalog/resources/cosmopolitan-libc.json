@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "id": "cosmopolitan-libc",
+  "title": "Cosmopolitan Libc",
+  "canonical_url": "https://github.com/jart/cosmopolitan",
+  "brief": "Cosmopolitan is an open-source (ISC) C library and toolchain that makes C/C++ build-once run-anywhere: stock GCC/Clang are reconfigured to emit a POSIX polyglot binary that runs natively on Linux, macOS, Windows, the BSDs and BIOS with no interpreter or VM. Shared via the v5.0.0 release link, normalized to the repository as the evergreen resource.",
+  "caveat": "Actually Portable Executables are unusual binaries — some Windows antivirus and OS loaders may need the APE loader registered (e.g. via binfmt_misc on Linux) before they run.",
+  "details": "Cosmopolitan Libc makes C and C++ build-once run-anywhere, like Java but without an interpreter or virtual machine: it reconfigures stock GCC and Clang (via the downloadable cosmocc compiler) to output a POSIX-approved polyglot Actually Portable Executable that runs natively on Linux, macOS, Windows, FreeBSD, OpenBSD, NetBSD and even BIOS, with a small footprint. The runtime links troubleshooting features by default, including system-call logging with --strace and function-call tracing with --ftrace, and the toolchain can build conventional autotools projects by pointing CC/CXX at the cosmo compilers. It was shared via the v5.0.0 release page and is indexed here at the repository as the evergreen resource. Practical caveats: APE binaries are unusual polyglots, so some systems need the APE loader installed or registered via binfmt_misc, and Windows antivirus may look twice at them. The project is ISC-licensed and long-running (repository created 2020), with API documentation and background writing at justine.lol.",
+  "resource_type": "repository",
+  "topics": [
+    "developer-tools"
+  ],
+  "use_cases": [
+    "deploy-applications"
+  ],
+  "interfaces": [
+    "cli"
+  ],
+  "technologies": [],
+  "license": null,
+  "open_source": true,
+  "display_period": "10–17 Dec 2026",
+  "legacy_categories": [
+    "dev-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "Blessed Piss Enjoyer"
+  },
+  "shared_on": "2026-12-11",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

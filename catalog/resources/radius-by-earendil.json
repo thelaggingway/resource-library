@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "radius-by-earendil",
+  "title": "Radius by Earendil",
+  "canonical_url": "https://radius.earendil.com/",
+  "brief": "Radius is Earendil's Pi-native inference gateway and control plane: a curated set of language, image and decision models (inference run with OpenRouter) with virtual models, routing and rewrite rules, shared organization budgets, service-account API keys, usage analytics, plus web search and artifact hosting via an MCP server. It is paid — memberships or pay-as-you-go credit, connected from Pi with `pi auth login radius`.",
+  "caveat": "Paid service tied to the Pi harness; membership pricing and the free-usage bonus are vendor-listed and can change, and the sharer's own follow-up (\"just another router?\") flags that it overlaps existing routers such as OpenRouter, which also powers its inference.",
+  "details": "Radius is Earendil's paid, Pi-native control plane and inference gateway for agent workloads, built by the makers of the Pi agent harness. Radius Inference offers a curated set of language, image and decision models in Pi's own message format — inference is run with OpenRouter as partner — selected in Pi with /model and paid for by membership or pay-as-you-go organization credit. On top of the models it adds virtual models (one team-facing name whose backing model an organization can swap centrally), per-request routing rules, rewrite rules that trim oversized tool output before the model reads it, shared budgets with limits and automatic top-ups, service accounts with API keys for autonomous agents, and usage/spend analytics by member and model. An MCP server lets Pi itself set up and manage Radius, and the same account adds web search powered by Parallel and shareable artifacts (reports, dashboards, small sites). Connect with `pi auth login radius`. Membership tiers and the free-usage bonus are vendor-listed pricing and can change; because inference runs through OpenRouter, weigh it against using a router directly if you do not need the Pi-native controls. (Coverage note: written from the Radius homepage, its documentation pages and launch coverage — the homepage itself is sparse.)",
+  "resource_type": "provider",
+  "topics": [
+    "inference",
+    "ai-agents"
+  ],
+  "use_cases": [
+    "run-inference",
+    "manage-agents"
+  ],
+  "interfaces": [
+    "api",
+    "mcp",
+    "web"
+  ],
+  "technologies": [
+    "mcp-protocol"
+  ],
+  "license": null,
+  "open_source": null,
+  "display_period": "providers",
+  "legacy_categories": [
+    "providers"
+  ],
+  "source": {
+    "channel": "providers",
+    "sharer": "npfy"
+  },
+  "shared_on": "2026-12-11",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

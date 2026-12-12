@@ -1,6 +1,6 @@
 {
-  "migrated": 524,
-  "source_rows": 524,
+  "migrated": 528,
+  "source_rows": 528,
   "order_preserved": true,
   "all_fields_equal": true,
   "rows": [
@@ -3939,6 +3939,70 @@
       "all_equal": true,
       "shared_on": "2026-12-11",
       "date_evidence": "posted '11 Dec' inside week label '10–17 Dec 2026'"
+    },
+    {
+      "id": "ael-agentic-engineering-language",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-11",
+      "date_evidence": "posted '11 Dec' inside week label '10–17 Dec 2026'"
+    },
+    {
+      "id": "cosmopolitan-libc",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-11",
+      "date_evidence": "posted '11 Dec' inside week label '10–17 Dec 2026'"
+    },
+    {
+      "id": "coilbase",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-11",
+      "date_evidence": "posted '11 Dec' inside week label '10–17 Dec 2026'"
+    },
+    {
+      "id": "radius-by-earendil",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-11",
+      "date_evidence": "posted '11 Dec' within documented #providers lifetime 2026-07-20..2026-09-25 (raw/providers_2026-07-20_to_2026-09-25.md)"
     },
     {
       "id": "annnimate",
