@@ -461,10 +461,10 @@
    "60db-token-factory",
    "anthropic-claude-haiku-5-5",
    "baseten",
-   "infron"
+   "fortytwo"
   ],
   "expect_none": false,
-  "note": "re-reviewed 2026-12-02 against 503-record catalog; new 60db-token-factory and infron (both OpenAI-compatible API providers, added 2 Dec) legitimately rank #2 and #5, shifting piramyd-cloud and refuseless to #6-7"
+  "note": "re-reviewed 2026-12-10 against 520-record catalog; new fortytwo (OpenAI-compatible swarm-inference API provider, added 10 Dec) legitimately ranks #5, shifting infron to #6"
  },
  {
   "query": "benchmark",

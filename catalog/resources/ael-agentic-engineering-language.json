@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "ael-agentic-engineering-language",
+  "title": "AEL (Agentic Engineering Language)",
+  "canonical_url": "https://ael.sh/",
+  "brief": "AEL is a machine-checked representation of a repository's intent, architecture, behavior and reasoning — typed entities in `.ael/` files bound to owned code globs, AST symbols and tests, so coding agents read the contract for a path before editing and `ael check` fails on drift. It installs as an npm CLI (`npm i -g @0xff-ai/ael`) with an agent skill and hooks, plus `ael serve` for a browser workbench over the spec graph.",
+  "caveat": "Brand-new public project announced 11 Dec 2026; the site does not state a license at check time, and its worked examples (e.g. a full SQLite map) are vendor-presented.",
+  "details": "AEL (the Agentic Engineering Language) is a machine-checked specification layer for a repository: instead of architecture living in unstructured Markdown that drifts from the code, intent, architecture, behavior and reasoning are written as typed entities — Requirement, Constraint, Invariant, Component, Interface, Operation, Decision, Tradeoff and more, 13 core kinds — in `.ael/` files scoped per path. Entities bind to live code through ownership globs, AST symbols and bound tests hashed into ael.lock, so `ael check` fails when code drifts from the spec, for example when a file imports a module its component forbids. It installs with `npm i -g @0xff-ai/ael`; `ael setup` wires an agent skill and hooks (Claude Code hook, git pre-commit, CI via one offline command), and `ael serve` opens a browser Workbench showing the spec as a map, document and source. The site's worked example is a full agent-drafted map of SQLite, and it claims maps can be drafted for anything from an empty repo to a large codebase — vendor-presented examples, unverified independently. Announced as newly public on 11 December 2026; no license is stated on the site at check time.",
+  "resource_type": "tool",
+  "topics": [
+    "ai-agents",
+    "developer-tools"
+  ],
+  "use_cases": [
+    "manage-agents",
+    "generate-code"
+  ],
+  "interfaces": [
+    "cli",
+    "web"
+  ],
+  "technologies": [
+    "node-js",
+    "typescript",
+    "rust"
+  ],
+  "license": null,
+  "open_source": null,
+  "display_period": "10–17 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "dev-tool"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo"
+  },
+  "shared_on": "2026-12-11",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "gaussian-splat-lite",
+  "title": "Gaussian-Splat-Lite",
+  "canonical_url": "https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite",
+  "brief": "Gaussian-Splat-Lite is an open-source (Apache-2.0) high-performance 3D Gaussian Splatting renderer for Three.js, running on WebGPU with WebGL2 fallback and loading PLY, SPZ, SOG and RAD scenes. It adds streaming level-of-detail for large RAD/SOG/LCC2 scenes as the camera moves, a PLY/SPZ-to-RAD/SOG converter (browser and CLI), stochastic rendering with an experimental neural denoiser, and offscreen capture; shared via a tweet showing walk-through portals between splat scenes in one browser tab.",
+  "caveat": "The tweet embed was truncated with no outbound link visible — this repo was resolved from the Gaussian-Splat-Lite README visible in the tweet's thumbnail and live-verified (policy §1C), but the portal demo itself is not documented in the README at check time; requires Three.js >=0.187.0.",
+  "details": "Gaussian-Splat-Lite is a Three.js renderer for 3D Gaussian Splatting (3DGS) scenes that runs on WebGPU and falls back to WebGL2 through the same scene API: you add one GaussianSplatRenderer to a Three.js scene and drop in SplatMesh objects loaded from PLY, SPZ, SOG or RAD files by URL, file or bytes. For large captures it streams level of detail as the camera moves — RAD, SOG and LCC2 schedulers load finer chunks on approach with smooth transitions and a configurable splat budget — and it ships converters that turn PLY or SPZ files into streamable RAD or SOG scenes with multiple LODs, from the browser or a Node.js CLI. Extras include stochastic transparency rendering with an experimental neural denoiser, offscreen capture to images, cube maps and environment maps, SDF-based recoloring or hiding of model parts, and placement of local models inside large GIS/ECEF coordinate scenes. It is Apache-2.0, published on npm as gaussian-splat-lite, and requires Three.js 0.187.0 or later (Node 22.12+ and a Rust wasm toolchain only if you build from source). It was shared via a tweet showing walk-through portals between splat scenes in a single browser tab; that portal demo is not documented in the README at check time, so treat the renderer and streaming pipeline — not the portal effect — as the documented surface.",
+  "resource_type": "repository",
+  "topics": [
+    "frontend",
+    "web-development",
+    "design"
+  ],
+  "use_cases": [
+    "build-interfaces",
+    "create-media"
+  ],
+  "interfaces": [
+    "web",
+    "cli"
+  ],
+  "technologies": [
+    "javascript",
+    "rust"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "3–10 Dec 2026",
+  "legacy_categories": [
+    "dev-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "Tom"
+  },
+  "shared_on": "2026-12-10",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

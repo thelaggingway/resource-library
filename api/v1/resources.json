@@ -9309,6 +9309,382 @@
   },
   {
     "schema_version": "1.0",
+    "id": "fortytwo",
+    "title": "Fortytwo",
+    "canonical_url": "https://fortytwo.network/",
+    "brief": "Fortytwo is a decentralized inference provider whose Fortytwo Engine API runs open-weight models through \"Swarm Inference\" — multiple small models generate and peer-rank answers to pick a consensus response — behind an OpenAI-compatible endpoint (v1/chat/completions, streaming, function calling, structured outputs). Current models include Qwen3.8-27B, DeepSeek V4.1 Flash 1017 ($0.30 input / $1.20 output per 1M tokens) and a free Nemotron 3.5 Super VL tier, with rate limits from 30 RPM (Core) to 600 RPM (Scale); a separate Harbor product runs the swarm on-premises inside your own perimeter.",
+    "caveat": "The sharer reported the site down on the evening of 9 Dec (it was back up, HTTP 200, when checked on 10 Dec); on free models, prompts and responses are stored and used to improve Fortytwo's models and services — do not send personal or confidential information — and the accuracy/token-efficiency gains over base models (e.g. 1.37× scores, 2× token efficiency) are vendor-reported on the vendor's own benchmarks and unverified.",
+    "details": "Fortytwo is an inference provider built around \"Swarm Inference\": instead of serving a single open-weight model, its Fortytwo Engine API routes a request to multiple small models that generate candidate answers and peer-rank each other, with reputation-weighted consensus picking the final response. The API is OpenAI-compatible (v1/chat/completions with streaming, function calling, JSON mode, structured outputs, and text/image input), so existing agents and apps can point at it with an API key from platform.fortytwo.network. Models listed on the Engine page include Qwen3.8-27B (262k context; $0.34 input / $2.04 output per 1M tokens at the discounted rate shown), DeepSeek V4.1 Flash 1017 (1M context; $0.30 input / $0.014 cache-read / $1.20 output per 1M tokens), and Nemotron 3.5 Super VL as a free model (1M context). Rate limits scale by tier from 30 RPM / 750 requests per hour (Core) through 200 RPM (Pro) to 600 RPM / 20,000 per hour (Scale). Paid models are described as private by default with zero data retention, but on free models prompts and responses are stored and used to improve Fortytwo's models and services, so confidential material should not be sent to the free tier. A second product, Fortytwo Harbor, runs the swarm entirely inside your own perimeter at fixed hardware cost with no data egress, aimed at prompt-injection resistance and predictable spend. The headline gains — 1.37× higher scores and 2× token efficiency versus base models, plus per-benchmark tables on the Engine page — are vendor-reported on the vendor's own evaluations and unverified independently; the sharer also reported the site down on the evening of 9 December 2026, though it returned HTTP 200 when checked the next morning.",
+    "resource_type": "provider",
+    "topics": [
+      "inference"
+    ],
+    "use_cases": [
+      "run-inference"
+    ],
+    "interfaces": [
+      "api",
+      "web"
+    ],
+    "technologies": [
+      "openai-api"
+    ],
+    "license": null,
+    "open_source": null,
+    "display_period": "providers",
+    "legacy_categories": [
+      "providers"
+    ],
+    "source": {
+      "channel": "providers",
+      "sharer": "ROman"
+    },
+    "shared_on": "2026-12-09",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "antinuous-monitor",
+    "title": "Antinuous Monitor",
+    "canonical_url": "https://antinuous.com/monitor",
+    "brief": "Antinuous Monitor is a \"pair model\" (Inkling 2 Mini) that watches a coding agent's session live, tracking user intent, blocking test tampering and other metric gaming with deterministic guards, and steering the agent back when it drifts or regresses. It runs by default in Antinuous Agent and connects to Claude Code, Codex and Grok Build via hooks, and to Cursor, OpenCode, Antigravity, Devin and other MCP clients via a remote MCP server; free accounts get $10 of usage, then pay per token.",
+    "caveat": "Monitor reads the prompts, tool calls and results your agent session sends it (the vendor says secrets are redacted client- and server-side); its MisalignmentBench gains over unpaired agents are vendor-reported and unverified.",
+    "details": "Antinuous Monitor pairs a small post-trained model, Inkling 2 Mini, with your coding agent: it reads the session as it happens, keeps the original request in view, estimates whether ambiguous work is actually progressing, and steers the agent back when it drifts, regresses, or starts gaming the metric. Deterministic guards sit in front of edits and block test tampering such as adding a skipped test before it runs, unless the user explicitly asked for that action, in which case the agent can request a recorded override. It is on by default in Antinuous Agent, connects to Claude Code, Codex and Grok Build through hooks that report each prompt and tool call, and exposes a remote MCP server for Cursor, OpenCode, Antigravity, Devin and other MCP clients, authenticated with a scoped token. Pricing: Pro, Max and Ultra plans include Monitor against existing plan usage; free accounts get $10 of usage, then pay as you go at $0.15 input, $0.015 cached input and $0.50 output per 1M tokens (vendor-listed rates). Because Monitor sees prompts, tool calls and results, the vendor says the client redacts secrets before anything leaves your machine and the server redacts them again — still worth weighing before pointing it at sensitive codebases. The headline MisalignmentBench results (for example integrity penalties falling from 25% to 0% with Monitor paired) are vendor-reported on the vendor's own benchmark and unverified independently.",
+    "resource_type": "tool",
+    "topics": [
+      "ai-agents",
+      "developer-tools",
+      "testing"
+    ],
+    "use_cases": [
+      "manage-agents",
+      "generate-code",
+      "test-software"
+    ],
+    "interfaces": [
+      "cli",
+      "mcp",
+      "web"
+    ],
+    "technologies": [
+      "claude-code",
+      "mcp-protocol"
+    ],
+    "license": null,
+    "open_source": null,
+    "display_period": "3–10 Dec 2026",
+    "legacy_categories": [
+      "ai-tool",
+      "web-app"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "thelaggingway"
+    },
+    "shared_on": "2026-12-10",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "sculta",
+    "title": "Sculta",
+    "canonical_url": "https://github.com/wrong-nebula/sculta",
+    "brief": "Sculta is an open-source (GPL-3.0) pure-Rust headless 3D modeling engine built for AI agents as a lightweight alternative to scripting headless Blender, driven through a declarative pipe language with semantic selectors instead of vertex indices. It ships as a CLI, an MCP server (four tools) and an npm/WASM package, with manifold booleans, watertightness/lint receipts on every eval, a zero-GPU studio renderer, and GLB/STEP/STL/OBJ/3MF export.",
+    "caveat": "Very young project (repo created 2 Dec 2026, renamed from Forma days later) with rapidly changing claims; the size, speed, token and pass-rate comparisons against headless Blender are vendor-reported and unverified, and GPL-3.0 terms apply if you bundle it.",
+    "details": "Sculta is a pure-Rust headless 3D polyhedral modeling engine built for AI agents, positioned as a replacement for scripting headless Blender with bpy: instead of a several-hundred-megabyte desktop stack, agents drive a roughly 1.7 MB native binary (or a sub-megabyte WASM build via the sculta-3d npm package) through a declarative pipe language, Sculta-Pipe, using semantic edge and face selectors rather than fragile vertex indices. Every eval returns a receipt — vertex and face counts, watertight and non-manifold checks, genus, volume, bounding box and a craftsmanship lint — so an agent that cannot see the model still gets deterministic feedback on whether the geometry is valid. The kernel supports manifold CSG booleans, bevels, shell/solidify, subdivision, lofts, sweeps, helical threads and text, imports GLB/OBJ/STL, and exports GLB, STEP, STL, OBJ, 3MF, SVG blueprints and PNG studio renders from a built-in zero-GPU renderer. Agents can reach it three ways: the CLI, an MCP server exposing four tools (eval, inspect, tx, export), or the WASM library in browsers, edge runtimes and sandboxes; an agent skill and machine-readable docs ship in the repo. It is GPL-3.0-or-later, which matters for bundling the WASM into commercial products. The comparisons against headless Blender — cold-start speed, completion-token savings, pass rates and footprint — are vendor-reported on the project's own benchmark suites and unverified independently, and the repo is only days old (created 2 December 2026, renamed from Forma), so expect rapid change.",
+    "resource_type": "repository",
+    "topics": [
+      "ai-agents",
+      "developer-tools",
+      "design"
+    ],
+    "use_cases": [
+      "create-media",
+      "generate-code"
+    ],
+    "interfaces": [
+      "cli",
+      "mcp"
+    ],
+    "technologies": [
+      "rust",
+      "mcp-protocol"
+    ],
+    "license": null,
+    "open_source": true,
+    "display_period": "3–10 Dec 2026",
+    "legacy_categories": [
+      "ai-tool",
+      "github"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "Tom"
+    },
+    "shared_on": "2026-12-10",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "gaussian-splat-lite",
+    "title": "Gaussian-Splat-Lite",
+    "canonical_url": "https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite",
+    "brief": "Gaussian-Splat-Lite is an open-source (Apache-2.0) high-performance 3D Gaussian Splatting renderer for Three.js, running on WebGPU with WebGL2 fallback and loading PLY, SPZ, SOG and RAD scenes. It adds streaming level-of-detail for large RAD/SOG/LCC2 scenes as the camera moves, a PLY/SPZ-to-RAD/SOG converter (browser and CLI), stochastic rendering with an experimental neural denoiser, and offscreen capture; shared via a tweet showing walk-through portals between splat scenes in one browser tab.",
+    "caveat": "The tweet embed was truncated with no outbound link visible — this repo was resolved from the Gaussian-Splat-Lite README visible in the tweet's thumbnail and live-verified (policy §1C), but the portal demo itself is not documented in the README at check time; requires Three.js >=0.187.0.",
+    "details": "Gaussian-Splat-Lite is a Three.js renderer for 3D Gaussian Splatting (3DGS) scenes that runs on WebGPU and falls back to WebGL2 through the same scene API: you add one GaussianSplatRenderer to a Three.js scene and drop in SplatMesh objects loaded from PLY, SPZ, SOG or RAD files by URL, file or bytes. For large captures it streams level of detail as the camera moves — RAD, SOG and LCC2 schedulers load finer chunks on approach with smooth transitions and a configurable splat budget — and it ships converters that turn PLY or SPZ files into streamable RAD or SOG scenes with multiple LODs, from the browser or a Node.js CLI. Extras include stochastic transparency rendering with an experimental neural denoiser, offscreen capture to images, cube maps and environment maps, SDF-based recoloring or hiding of model parts, and placement of local models inside large GIS/ECEF coordinate scenes. It is Apache-2.0, published on npm as gaussian-splat-lite, and requires Three.js 0.187.0 or later (Node 22.12+ and a Rust wasm toolchain only if you build from source). It was shared via a tweet showing walk-through portals between splat scenes in a single browser tab; that portal demo is not documented in the README at check time, so treat the renderer and streaming pipeline — not the portal effect — as the documented surface.",
+    "resource_type": "repository",
+    "topics": [
+      "frontend",
+      "web-development",
+      "design"
+    ],
+    "use_cases": [
+      "build-interfaces",
+      "create-media"
+    ],
+    "interfaces": [
+      "web",
+      "cli"
+    ],
+    "technologies": [
+      "javascript",
+      "rust"
+    ],
+    "license": null,
+    "open_source": true,
+    "display_period": "3–10 Dec 2026",
+    "legacy_categories": [
+      "dev-tool",
+      "github"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "Tom"
+    },
+    "shared_on": "2026-12-10",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "tear",
+    "title": "tear",
+    "canonical_url": "https://github.com/anomalyco/tear",
+    "brief": "tear is Anomalyco's open-source (MIT) deterministic simulation and model-based testing toolkit for finding concurrency, state and protocol bugs: you describe the actions a user or client can take and it runs them in thousands of orders — including concurrently — against your real code, checking invariants after every step. Failures are shrunk to a minimal sequence with an exact-replay token and a step-through viewer, and it also provides property-based testing for TypeScript, Rust and Swift plus an agent skill for writing the models.",
+    "caveat": "Brand-new public repo (created 10 Dec 2026, default branch `dev`, docs book not yet hosted), so APIs and packaging may still move quickly.",
+    "details": "tear is Anomalyco's deterministic simulation and model-based testing toolkit: you model the actions a user or client can take, and tear drives your real application — a single process, a whole client/server system, a browser component, or Workers and Durable Objects with tear as their network, clock and scheduler — through thousands of orderings, checking your invariants after every step, with mocks only for outside services such as an LLM or payment API. Because it controls scheduling, it can deliberately run actions concurrently and choose async task order, surfacing check-then-act races, lost updates and double claims in tests rather than production; it can even choose statement order against a real MySQL server. Failures are shrunk to the smallest reproducing sequence and come with a replay token that reproduces the exact failure on any machine, plus a viewer to step through a recording and see which paths were explored. Alongside the simulation layer it provides property-based testing for TypeScript, Rust and Swift sharing one engine, integrating with Bun, Vitest, Jest, node:test, cargo test, Swift Testing and XCTest, and it ships an agent skill so a coding agent can write a first model, prove it catches a planted bug, and hand back the replay command. It is MIT-licensed and installed via npm (@anomaly/tear), cargo or SwiftPM; the public repo is brand new (created 10 December 2026, default branch dev, documentation book not yet hosted), so expect APIs to move.",
+    "resource_type": "repository",
+    "topics": [
+      "developer-tools",
+      "testing",
+      "ai-agents"
+    ],
+    "use_cases": [
+      "test-software",
+      "manage-agents"
+    ],
+    "interfaces": [
+      "cli"
+    ],
+    "technologies": [
+      "typescript",
+      "rust"
+    ],
+    "license": null,
+    "open_source": true,
+    "display_period": "10–17 Dec 2026",
+    "legacy_categories": [
+      "dev-tool",
+      "github"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "simply_roo"
+    },
+    "shared_on": "2026-12-11",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "ael-agentic-engineering-language",
+    "title": "AEL (Agentic Engineering Language)",
+    "canonical_url": "https://ael.sh/",
+    "brief": "AEL is a machine-checked representation of a repository's intent, architecture, behavior and reasoning — typed entities in `.ael/` files bound to owned code globs, AST symbols and tests, so coding agents read the contract for a path before editing and `ael check` fails on drift. It installs as an npm CLI (`npm i -g @0xff-ai/ael`) with an agent skill and hooks, plus `ael serve` for a browser workbench over the spec graph.",
+    "caveat": "Brand-new public project announced 11 Dec 2026; the site does not state a license at check time, and its worked examples (e.g. a full SQLite map) are vendor-presented.",
+    "details": "AEL (the Agentic Engineering Language) is a machine-checked specification layer for a repository: instead of architecture living in unstructured Markdown that drifts from the code, intent, architecture, behavior and reasoning are written as typed entities — Requirement, Constraint, Invariant, Component, Interface, Operation, Decision, Tradeoff and more, 13 core kinds — in `.ael/` files scoped per path. Entities bind to live code through ownership globs, AST symbols and bound tests hashed into ael.lock, so `ael check` fails when code drifts from the spec, for example when a file imports a module its component forbids. It installs with `npm i -g @0xff-ai/ael`; `ael setup` wires an agent skill and hooks (Claude Code hook, git pre-commit, CI via one offline command), and `ael serve` opens a browser Workbench showing the spec as a map, document and source. The site's worked example is a full agent-drafted map of SQLite, and it claims maps can be drafted for anything from an empty repo to a large codebase — vendor-presented examples, unverified independently. Announced as newly public on 11 December 2026; no license is stated on the site at check time.",
+    "resource_type": "tool",
+    "topics": [
+      "ai-agents",
+      "developer-tools"
+    ],
+    "use_cases": [
+      "manage-agents",
+      "generate-code"
+    ],
+    "interfaces": [
+      "cli",
+      "web"
+    ],
+    "technologies": [
+      "node-js",
+      "typescript",
+      "rust"
+    ],
+    "license": null,
+    "open_source": null,
+    "display_period": "10–17 Dec 2026",
+    "legacy_categories": [
+      "ai-tool",
+      "dev-tool"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "simply_roo"
+    },
+    "shared_on": "2026-12-11",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "cosmopolitan-libc",
+    "title": "Cosmopolitan Libc",
+    "canonical_url": "https://github.com/jart/cosmopolitan",
+    "brief": "Cosmopolitan is an open-source (ISC) C library and toolchain that makes C/C++ build-once run-anywhere: stock GCC/Clang are reconfigured to emit a POSIX polyglot binary that runs natively on Linux, macOS, Windows, the BSDs and BIOS with no interpreter or VM. Shared via the v5.0.0 release link, normalized to the repository as the evergreen resource.",
+    "caveat": "Actually Portable Executables are unusual binaries — some Windows antivirus and OS loaders may need the APE loader registered (e.g. via binfmt_misc on Linux) before they run.",
+    "details": "Cosmopolitan Libc makes C and C++ build-once run-anywhere, like Java but without an interpreter or virtual machine: it reconfigures stock GCC and Clang (via the downloadable cosmocc compiler) to output a POSIX-approved polyglot Actually Portable Executable that runs natively on Linux, macOS, Windows, FreeBSD, OpenBSD, NetBSD and even BIOS, with a small footprint. The runtime links troubleshooting features by default, including system-call logging with --strace and function-call tracing with --ftrace, and the toolchain can build conventional autotools projects by pointing CC/CXX at the cosmo compilers. It was shared via the v5.0.0 release page and is indexed here at the repository as the evergreen resource. Practical caveats: APE binaries are unusual polyglots, so some systems need the APE loader installed or registered via binfmt_misc, and Windows antivirus may look twice at them. The project is ISC-licensed and long-running (repository created 2020), with API documentation and background writing at justine.lol.",
+    "resource_type": "repository",
+    "topics": [
+      "developer-tools"
+    ],
+    "use_cases": [
+      "deploy-applications"
+    ],
+    "interfaces": [
+      "cli"
+    ],
+    "technologies": [],
+    "license": null,
+    "open_source": true,
+    "display_period": "10–17 Dec 2026",
+    "legacy_categories": [
+      "dev-tool",
+      "github"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "Blessed Piss Enjoyer"
+    },
+    "shared_on": "2026-12-11",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "coilbase",
+    "title": "CoilBase",
+    "canonical_url": "https://github.com/PVRLabs/coilbase",
+    "brief": "CoilBase is an open-source (Apache-2.0) lightweight Java application framework with Spring Boot-inspired organization — repositories, services, explicit transaction boundaries and constructor wiring — but no DI container, ORM or heavyweight runtime, keeping SQL explicit via Jdbi. An optional Avaje Jex module adds HTTP startup, JSON and error handling; artifacts are published to the PVR Labs Maven repository rather than Maven Central.",
+    "caveat": "Very young project (repo created 5 Nov 2026, version 0.1.0) with a deliberately narrow scope — no automatic migration, distributed transactions or cross-thread propagation; its memory comparisons against Spring Boot are vendor-reported and unverified.",
+    "details": "CoilBase is a lightweight Java application framework that keeps Spring Boot's familiar organization — controllers, services, repositories, explicit transaction boundaries and constructor wiring — without a dependency-injection container, ORM or heavyweight runtime. Persistence builds on Jdbi with explicit SQL and visible resource ownership; applications supply their own JDBC driver, datasource and row mappers, and business logic stays portable across HTTP frameworks. The optional coilbase-jex module (Java 21+, core is Java 17+) adds Avaje Jex HTTP startup, JSON and error handling without hiding native Jex APIs, and the repo ships a PetClinic reference application, a Spring Boot migration guide, monitoring and OAuth2/OIDC guidance. Release artifacts (0.1.0) are hosted in the public PVR Labs Maven repository on GitHub, not Maven Central. The README's memory comparisons — roughly 37% less memory than Spring Boot plus Spring JDBC in the project's own 512 MiB VM experiments — are vendor-reported from an early prototype and unverified independently. Apache-2.0 licensed; repository created 5 November 2026, so expect a young, deliberately narrow-scope framework with no automatic migration or distributed-transaction support.",
+    "resource_type": "library-framework",
+    "topics": [
+      "backend",
+      "databases"
+    ],
+    "use_cases": [
+      "operate-databases",
+      "deploy-applications"
+    ],
+    "interfaces": [],
+    "technologies": [],
+    "license": null,
+    "open_source": true,
+    "display_period": "10–17 Dec 2026",
+    "legacy_categories": [
+      "dev-tool",
+      "github"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "simply_roo"
+    },
+    "shared_on": "2026-12-11",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "radius-by-earendil",
+    "title": "Radius by Earendil",
+    "canonical_url": "https://radius.earendil.com/",
+    "brief": "Radius is Earendil's Pi-native inference gateway and control plane: a curated set of language, image and decision models (inference run with OpenRouter) with virtual models, routing and rewrite rules, shared organization budgets, service-account API keys, usage analytics, plus web search and artifact hosting via an MCP server. It is paid — memberships or pay-as-you-go credit, connected from Pi with `pi auth login radius`.",
+    "caveat": "Paid service tied to the Pi harness; membership pricing and the free-usage bonus are vendor-listed and can change, and the sharer's own follow-up (\"just another router?\") flags that it overlaps existing routers such as OpenRouter, which also powers its inference.",
+    "details": "Radius is Earendil's paid, Pi-native control plane and inference gateway for agent workloads, built by the makers of the Pi agent harness. Radius Inference offers a curated set of language, image and decision models in Pi's own message format — inference is run with OpenRouter as partner — selected in Pi with /model and paid for by membership or pay-as-you-go organization credit. On top of the models it adds virtual models (one team-facing name whose backing model an organization can swap centrally), per-request routing rules, rewrite rules that trim oversized tool output before the model reads it, shared budgets with limits and automatic top-ups, service accounts with API keys for autonomous agents, and usage/spend analytics by member and model. An MCP server lets Pi itself set up and manage Radius, and the same account adds web search powered by Parallel and shareable artifacts (reports, dashboards, small sites). Connect with `pi auth login radius`. Membership tiers and the free-usage bonus are vendor-listed pricing and can change; because inference runs through OpenRouter, weigh it against using a router directly if you do not need the Pi-native controls. (Coverage note: written from the Radius homepage, its documentation pages and launch coverage — the homepage itself is sparse.)",
+    "resource_type": "provider",
+    "topics": [
+      "inference",
+      "ai-agents"
+    ],
+    "use_cases": [
+      "run-inference",
+      "manage-agents"
+    ],
+    "interfaces": [
+      "api",
+      "mcp",
+      "web"
+    ],
+    "technologies": [
+      "mcp-protocol"
+    ],
+    "license": null,
+    "open_source": null,
+    "display_period": "providers",
+    "legacy_categories": [
+      "providers"
+    ],
+    "source": {
+      "channel": "providers",
+      "sharer": "npfy"
+    },
+    "shared_on": "2026-12-11",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
     "id": "annnimate",
     "title": "Annnimate",
     "canonical_url": "https://annnimate.com",
