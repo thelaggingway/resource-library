@@ -1,6 +1,6 @@
 # Inference providers — curated from CheapInfra #providers
 
-138 curated providers, with briefs.
+139 curated providers, with briefs.
 
 ## Isoquant
 - URL: https://isoquant.ai/
@@ -373,6 +373,12 @@
 - Shared by: npfy (11 Dec)
 - Categories: providers
 - Brief: Radius is Earendil's Pi-native inference gateway and control plane: a curated set of language, image and decision models (inference run with OpenRouter) with virtual models, routing and rewrite rules, shared organization budgets, service-account API keys, usage analytics, plus web search and artifact hosting via an MCP server. It is paid — memberships or pay-as-you-go credit, connected from Pi with `pi auth login radius`.
+
+## EpsilonCode
+- URL: https://epsiloncode.eu/
+- Shared by: one_phantomic (14 Dec)
+- Categories: providers
+- Brief: EpsilonCode sells prepaid 30-day plans (from 40 PLN, no subscription or auto-renewal) for one API key covering Claude, GPT and Gemini models, used in Claude Code (terminal, VS Code or desktop) or its own optional EpsilonCLI. Plans carry a monthly dollar-denominated usage limit at API prices plus a separate "Ultra" pool for blocked or errored requests, with slower queue-last "-slow" models available once the normal limit runs out on higher tiers.
 
 ## Prism Inference
 - URL: https://prisminference.com/pricing

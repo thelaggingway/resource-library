@@ -1,12 +1,12 @@
 {
  "baseline_commit": "scripts/regen.py",
  "generated_sha256": {
-  "CHANGELOG.md": "0c29174c8147f5eb0f67f99722c659824e3efa34be3d6f8e36ae91a696333008",
-  "data.json": "6cff8d2dee02af25a87484a71a244969b3adbe46fd74e386c7da4802bfb23ce9",
-  "feed.xml": "3590dd881d9688002f302a57f5c71611a922c60605747a39150e6c916d414807",
-  "index.html": "72718c24739780ae08321bcb0dcb401e81faf3d97deb03a52f67466614f0f1db",
-  "llms.txt": "e97daac86d6465b0f1c57ae2d755bb5760c8b26529a634b4bc3fdcb531f7bd2e",
-  "og-image.png": "936379e925245f3355c2a1f14bedceada935bf5855b4f17141ab937107eb35c4",
+  "CHANGELOG.md": "74451df463dd645387a09482c7b7d7b1c63226e455c59eebe9d008f6beabe4f1",
+  "data.json": "e97c37b038d07623b0b7b72f035c3c79baea330f44de6166f0c5d734a1e9092b",
+  "feed.xml": "dfeff666357c6ca0dfe49372a7e4782d492c54c33a8c34ca61d37083ec453056",
+  "index.html": "0f969edad7fc2962e028ffc8fe39e3d6b4014a9a280c8bab5a7aed842508c392",
+  "llms.txt": "1090959f6da7fbf902b144c9e85f45be1606e13c457e6530256cae9b439ca136",
+  "og-image.png": "11bb8db02f6c3078ef6341477350f29f8f8b0ce225d5ff03320faf522e930cf5",
   "robots.txt": "b2834e28a8a876d4adf4d27806f0ac783dc0f6617aaf32dd42e9f5453a0ac56e",
   "sitemap.xml": "8c6e0387984a19b71bcb0cbaa5cd498917ab28511c847a5b35efe7fa66676aea",
   "weeks/2026-06-04_to_2026-06-10.md": "f17652a5eb159df59ced4eeb8cc4e1704e99ee37c8202da73c2c78fa8635de15",
@@ -37,7 +37,7 @@
   "weeks/2026-11-26_to_2026-12-03.md": "71eaa795f6f45791109bfbd21e710e0fe4593dbbbdddb26990dd7c8d17820251",
   "weeks/2026-12-03_to_2026-12-10.md": "f21e8755360623026ba69cca4ead7da614a3f5e52daaf639e3af75a84c72e393",
   "weeks/2026-12-10_to_2026-12-17.md": "f59976d6431804a632c44f0678923c8b31af4184c455b0838d3efd10a0a2a231",
-  "weeks/providers.md": "89b7ac9999655634006771830f2d073cdb971457c3d74610d63336b0fd9a971a"
+  "weeks/providers.md": "6618632f6d934553077b126aacaec3a36615647f45de52eb8f9c6e8969d3e456"
  },
  "inventory": {
   "categories": [
@@ -48,13 +48,13 @@
    "providers",
    "web-app"
   ],
-  "https_urls": 529,
-  "nonempty_warnings": 192,
-  "providers": 138,
+  "https_urls": 530,
+  "nonempty_warnings": 193,
+  "providers": 139,
   "share_tech": 391,
-  "total": 529,
-  "unique_ids": 529,
-  "unique_urls": 529
+  "total": 530,
+  "unique_ids": 530,
+  "unique_urls": 530
  },
  "ordered_ids": [
   "railway-changelog-0309-free-vms-without-an-account",
@@ -308,6 +308,7 @@
   "coilbase",
   "radius-by-earendil",
   "layerfs",
+  "epsiloncode",
   "annnimate",
   "hyperiux",
   "vanta-ui",

@@ -457,14 +457,14 @@
   },
   "expect_top1": null,
   "expect_top5": [
+   "epsiloncode",
    "z-ai",
    "60db-token-factory",
    "anthropic-claude-haiku-5-5",
-   "baseten",
-   "fortytwo"
+   "baseten"
   ],
   "expect_none": false,
-  "note": "re-reviewed 2026-12-10 against 520-record catalog; new fortytwo (OpenAI-compatible swarm-inference API provider, added 10 Dec) legitimately ranks #5, shifting infron to #6"
+  "note": "re-reviewed 2026-12-14 against 530-record catalog; new epsiloncode (prepaid Claude/GPT/Gemini API-key provider for Claude Code, added 14 Dec) legitimately ranks #1 (tied with z-ai), shifting fortytwo to #6"
  },
  {
   "query": "benchmark",
