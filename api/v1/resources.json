@@ -9774,6 +9774,171 @@
   },
   {
     "schema_version": "1.0",
+    "id": "grad",
+    "title": "grad",
+    "canonical_url": "https://github.com/gradiated/grad",
+    "brief": "grad is an open-source (MIT) post-training stack for turning production traces into small task-specific models: import a dataset (JSONL/Parquet, Hugging Face, or live traces from Langfuse/LangSmith/Braintrust/PostHog), plan the run's cost, train with recipes (SFT, router, decision model; DPO/GRPO/distill coming), then deploy or download LoRA adapters to serve yourself with vLLM/SGLang. It runs as a CLI with Python, TypeScript, Go and Rust SDKs, locally, self-hosted on Kubernetes (Postgres + S3 + Redis), or on Gradiated's hosted service, and a Trainer API lets a custom training loop run locally while weight updates run on a cloud GPU.",
+    "caveat": "The project is in beta and states APIs, CLI flags and recipes may change between releases; the claim that a small trained model can be 100–1000x cheaper than a frontier model is vendor-reported and unverified.",
+    "details": "grad is Gradiated's open-source (MIT) post-training stack for building small task-specific models (the README scopes 100M–27B parameters) from production data instead of calling a frontier model for every request, aimed at jobs like model routing, safety classification, decision models and embeddings. The workflow is CLI-first (`grad login`, `grad datasets import`, `grad train --plan` to see configuration and estimated cost before committing, then `grad train --max-cost-usd` with a live loss curve) with datasets imported from JSONL/Parquet, Hugging Face, or live trace integrations (Langfuse, LangSmith, Braintrust, PostHog), recipes for SFT LoRA fine-tuning, routers and decision models (DPO, GRPO, distillation, embeddings and cartridge recipes listed as coming soon), and deployment either hosted or as downloadable LoRA adapters served with vLLM or SGLang. A Trainer API splits custom training loops so data loading and environment code run on your machine while weight updates run on a cloud GPU, with GRPO, DAPO, Dr. GRPO, GKD and SDFT implementations provided, and there are Python, TypeScript, Go and Rust SDKs with agent-friendly `--json` CLI output. It can run locally (`grad local up`, including tiny CPU test models), self-hosted on Kubernetes with Postgres, S3 and Redis so prompts, traces, checkpoints and weights stay in your infrastructure, or on Gradiated's hosted service with free credits. The project is in beta — APIs, CLI flags and recipes may change — and the headline claim that a right-sized trained model is often a vendor-reported 100–1000x cheaper than a frontier model is vendor-reported and unverified.",
+    "resource_type": "repository",
+    "topics": [
+      "developer-tools",
+      "inference"
+    ],
+    "use_cases": [
+      "host-models",
+      "generate-code"
+    ],
+    "interfaces": [
+      "cli",
+      "api"
+    ],
+    "technologies": [
+      "python",
+      "typescript",
+      "go",
+      "rust"
+    ],
+    "license": null,
+    "open_source": true,
+    "display_period": "10–17 Dec 2026",
+    "legacy_categories": [
+      "ai-tool",
+      "github"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "simply_roo"
+    },
+    "shared_on": "2026-12-15",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "inveil",
+    "title": "InVeil",
+    "canonical_url": "https://verse-lab.org/InVeil/",
+    "brief": "InVeil is a fully automated neuro-symbolic verifier for distributed protocols from NUS's VERSE lab: an LLM agent picks abstractions and invariants, the Veil framework in Lean 4 proves them, and Lean checks the proofs. The site reports full TLAPS-Bench results (94 TLA+ specifications, Paxos to ZooKeeper/MongoDB) and eleven Byzantine fault-tolerant protocols ported to Veil, with commands to re-check saved proofs or infer a new one for your own Veil model.",
+    "caveat": "Research software accompanying a paper (to appear at OOPSLA'26); the benchmark results, costs and speedups on the page are author-reported and unverified, and runs are measured in hours and tens to hundreds of dollars of model API spend per protocol.",
+    "details": "InVeil, from the VERSE lab at the National University of Singapore, is a fully automated neuro-symbolic verifier for distributed protocols: an LLM agent proposes abstractions and invariants, the Veil multi-modal verification framework (built in Lean 4, with the Lentil library for linear temporal logic) proves them, and Lean independently checks the proofs, so the trusted artifact is the checked proof rather than the model's word. The project page reports an evaluation on TLAPS-Bench — 94 TLA+ specifications from Paxos and Raft to ZooKeeper and MongoDB, 95 safety/liveness tasks — where InVeil is author-reported to have proved 92 of 95 tasks, found three previously unknown property violations, and on the 90 specifications both systems prove cost a vendor-reported 45% less ($451 vs $815) at 2.5x the speed of the TLAPS agentic harness, with per-specification cost and time tables, an isolated no-network sandbox except the model API, and Veil ports validated against TLC. A second suite ports eleven Byzantine fault-tolerant protocols (Ben-Or, Tendermint, HotStuff, PBFT, Tenderbake and others) to Veil, author-reported to prove nine safety properties each in under 1.5 hours and $10 and to find violations in the published PBFT and Tenderbake models. The page gives copy-paste commands to re-check a saved proof with Lean and Lake only, or to infer a proof anew (the Lock mutual-exclusion example within 20 minutes, or your own Veil model file) given the agent setup. It accompanies a paper to appear at OOPSLA'26; all benchmark, cost and speedup figures are author-reported and unverified, and individual runs can take hours and tens to hundreds of dollars in model spend.",
+    "resource_type": "tool",
+    "topics": [
+      "ai-agents",
+      "testing",
+      "developer-tools"
+    ],
+    "use_cases": [
+      "test-software"
+    ],
+    "interfaces": [
+      "cli",
+      "web"
+    ],
+    "technologies": [],
+    "license": null,
+    "open_source": null,
+    "display_period": "10–17 Dec 2026",
+    "legacy_categories": [
+      "ai-tool",
+      "dev-tool"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "simply_roo"
+    },
+    "shared_on": "2026-12-15",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "skydive",
+    "title": "Skydive",
+    "canonical_url": "https://openai.com/index/meet-skydive/",
+    "brief": "Skydive is OpenAI's real-time computer-use interface in the ChatGPT desktop app for macOS: give typed or voice instructions and watch it see the screen and click, type and navigate through your apps, with an on-screen overlay that annotates what it is doing and lets you redirect it mid-task. It streams live video/audio to the model rather than screenshot loops, draws from existing ChatGPT/Codex usage limits, and can be stopped instantly via the overlay, Escape, or its keyboard shortcut.",
+    "caveat": "At launch it is limited to ChatGPT Pro users outside the EEA/UK/Switzerland and Business Premium users globally, on macOS only (Windows promised soon); the speed and OSWorld figures are vendor-reported and unverified, and usage is metered against plan allowances (e.g. a vendor-reported 5–25 hours/week depending on tier).",
+    "details": "Skydive is OpenAI's real-time computer-use interface, accessed through the ChatGPT desktop app for macOS (plus a Dock icon and keyboard shortcut): you give typed or voice instructions and watch it see the screen and click, type and navigate through your apps, with a screen overlay that draws annotations, circles elements it is explaining, and shows what it is about to do so you can give feedback or redirect it mid-task. Instead of the older screenshot loop it streams a live video feed of the desktop and a stream of audio tokens to the model — OpenAI states screen images/video and microphone audio are never stored or retained, though transcripts, summaries and action records may be kept if safety checks flag a concern — and it can be stopped immediately with the overlay stop button, double-Escape, or the session shortcut, pausing for review before actions like sending a message or permanently deleting files. OpenAI reports, vendor-reported and unverified, action response times 17x faster on the Default tier and 26x on Fastest versus its previous computer use, and OSWorld 2.1 tasks completing in around 2 minutes versus 11 at similar accuracy. At launch it rolls out to ChatGPT Pro users outside the EEA, UK and Switzerland and to Business Premium users globally, with Windows and the excluded regions promised later, and usage draws from existing ChatGPT/Codex allowances — vendor-reported equivalents of 5 hours/week (Pro 100 and Business Premium), 10 (Pro 200), 25 (Pro 500 Default) or 2.7 (Pro 500 Fastest) if the whole allowance went to Skydive.",
+    "resource_type": "tool",
+    "topics": [
+      "ai-agents",
+      "productivity"
+    ],
+    "use_cases": [
+      "automate-workflows",
+      "manage-agents"
+    ],
+    "interfaces": [
+      "desktop"
+    ],
+    "technologies": [],
+    "license": null,
+    "open_source": null,
+    "display_period": "10–17 Dec 2026",
+    "legacy_categories": [
+      "ai-tool"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "Felix"
+    },
+    "shared_on": "2026-12-15",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "diri",
+    "title": "Diri",
+    "canonical_url": "https://github.com/cristicretu/diri",
+    "brief": "Diri is a free, open source (AGPL-3.0) native app — rebuilt in Odin + Metal for 2.0 — that runs the real Claude Code, Codex, Gemini and 18 other coding agents on your own accounts in one workspace that opens in a vendor-reported 80 ms. Agents run in real terminals or Diri chats beside each other, can be group-chatted and tiled on a live canvas for subagent orchestration, work in separate Git worktrees or over SSH, can use Mac apps and the web in the background, and can be approved or steered from a new iPhone app over your own Tailscale network.",
+    "caveat": "Diri ships no model access — you install each agent CLI and use your own accounts and billing — and it is a young, fast-moving project whose 2.0 release is a from-scratch rewrite; the launch-speed and feature claims are vendor-reported and unverified.",
+    "details": "Diri is a free, open source (AGPL-3.0) native workspace for coding agents, rebuilt in Odin with a 120 Hz Metal UI for the 2.0 release, that runs the real Claude Code, Codex, Gemini and 18 other agents (including Cursor, Copilot, OpenCode, Pi and Amp) on your own installed CLIs, accounts and billing — it ships no model access and needs no Diri account or hosted relay. Agents run in real terminals or Diri's own chats (where you can @-mention another agent for a second opinion), sessions can be pinched into tiles on a live canvas for subagent orchestration, one agent can start and check other agents, and each task can get its own Git worktree with diffs reviewed beside the session, or move to a server over SSH. It also does background computer use in web and Mac apps without stealing focus (watching and scrubbing back through each step), scheduled or event-triggered runs from Slack, GitHub, Linear, Sentry or Vercel including waking a sleeping Mac, shared notes agents can tick off, and full-history search across chats and terminals, with sessions surviving app quit or update. A new iPhone app (iOS 17+, TestFlight beta) can approve commands, reply, or start work, talking to the Mac over your own Tailscale network; installs are a macOS 14+ DMG or Homebrew cask, with Linux and Windows builds from the same releases. The vendor-reported 80 ms launch and other feature claims are vendor-reported and unverified, and 2.0 is a from-scratch rewrite of a young project, so expect fast-moving edges.",
+    "resource_type": "repository",
+    "topics": [
+      "ai-agents",
+      "developer-tools"
+    ],
+    "use_cases": [
+      "manage-agents",
+      "generate-code"
+    ],
+    "interfaces": [
+      "desktop",
+      "cli"
+    ],
+    "technologies": [
+      "claude-code"
+    ],
+    "license": null,
+    "open_source": true,
+    "display_period": "10–17 Dec 2026",
+    "legacy_categories": [
+      "ai-tool",
+      "github"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "simply_roo"
+    },
+    "shared_on": "2026-12-15",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
     "id": "annnimate",
     "title": "Annnimate",
     "canonical_url": "https://annnimate.com",

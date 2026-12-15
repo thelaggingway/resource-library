@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "inveil",
+  "title": "InVeil",
+  "canonical_url": "https://verse-lab.org/InVeil/",
+  "brief": "InVeil is a fully automated neuro-symbolic verifier for distributed protocols from NUS's VERSE lab: an LLM agent picks abstractions and invariants, the Veil framework in Lean 4 proves them, and Lean checks the proofs. The site reports full TLAPS-Bench results (94 TLA+ specifications, Paxos to ZooKeeper/MongoDB) and eleven Byzantine fault-tolerant protocols ported to Veil, with commands to re-check saved proofs or infer a new one for your own Veil model.",
+  "caveat": "Research software accompanying a paper (to appear at OOPSLA'26); the benchmark results, costs and speedups on the page are author-reported and unverified, and runs are measured in hours and tens to hundreds of dollars of model API spend per protocol.",
+  "details": "InVeil, from the VERSE lab at the National University of Singapore, is a fully automated neuro-symbolic verifier for distributed protocols: an LLM agent proposes abstractions and invariants, the Veil multi-modal verification framework (built in Lean 4, with the Lentil library for linear temporal logic) proves them, and Lean independently checks the proofs, so the trusted artifact is the checked proof rather than the model's word. The project page reports an evaluation on TLAPS-Bench — 94 TLA+ specifications from Paxos and Raft to ZooKeeper and MongoDB, 95 safety/liveness tasks — where InVeil is author-reported to have proved 92 of 95 tasks, found three previously unknown property violations, and on the 90 specifications both systems prove cost a vendor-reported 45% less ($451 vs $815) at 2.5x the speed of the TLAPS agentic harness, with per-specification cost and time tables, an isolated no-network sandbox except the model API, and Veil ports validated against TLC. A second suite ports eleven Byzantine fault-tolerant protocols (Ben-Or, Tendermint, HotStuff, PBFT, Tenderbake and others) to Veil, author-reported to prove nine safety properties each in under 1.5 hours and $10 and to find violations in the published PBFT and Tenderbake models. The page gives copy-paste commands to re-check a saved proof with Lean and Lake only, or to infer a proof anew (the Lock mutual-exclusion example within 20 minutes, or your own Veil model file) given the agent setup. It accompanies a paper to appear at OOPSLA'26; all benchmark, cost and speedup figures are author-reported and unverified, and individual runs can take hours and tens to hundreds of dollars in model spend.",
+  "resource_type": "tool",
+  "topics": [
+    "ai-agents",
+    "testing",
+    "developer-tools"
+  ],
+  "use_cases": [
+    "test-software"
+  ],
+  "interfaces": [
+    "cli",
+    "web"
+  ],
+  "technologies": [],
+  "license": null,
+  "open_source": null,
+  "display_period": "10–17 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "dev-tool"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo"
+  },
+  "shared_on": "2026-12-15",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

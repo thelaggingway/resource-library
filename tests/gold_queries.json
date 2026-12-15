@@ -179,11 +179,11 @@
   "filters": {},
   "expect_top1": null,
   "expect_top5": [
-   "sable",
+   "grad",
    "deeprelay"
   ],
   "expect_none": false,
-  "note": "re-reviewed 2026-11-14 against 454-record catalog: the three model-weights records it expected were removed under the no-models rule; Sable (bit-exact proof of committed weights) and DeepRelay (weights-verification results) are now the relevant hits"
+  "note": "re-reviewed 2026-12-15 against 534-record catalog: grad (imports Hugging Face datasets, trains and downloads LoRA adapter weights) legitimately enters the top 5 and displaces Sable; DeepRelay remains a relevant hit"
  },
  {
   "query": "vector graphics",
@@ -271,10 +271,12 @@
  {
   "query": "postgres",
   "filters": {},
-  "expect_top1": null,
-  "expect_top5": null,
-  "expect_none": true,
-  "note": "reviewed 2026-09-29 against 285-record catalog"
+  "expect_top1": "grad",
+  "expect_top5": [
+   "grad"
+  ],
+  "expect_none": false,
+  "note": "re-reviewed 2026-12-15 against 534-record catalog: grad's self-hosting stack (Postgres + S3 + Redis) is now a legitimate sole hit, so this is no longer a no-result query"
  },
  {
   "query": "cli",
