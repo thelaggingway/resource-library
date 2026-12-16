@@ -1,6 +1,6 @@
 # Inference providers — curated from CheapInfra #providers
 
-139 curated providers, with briefs.
+142 curated providers, with briefs.
 
 ## Isoquant
 - URL: https://isoquant.ai/
@@ -379,6 +379,24 @@
 - Shared by: one_phantomic (14 Dec)
 - Categories: providers
 - Brief: EpsilonCode sells prepaid 30-day plans (from 40 PLN, no subscription or auto-renewal) for one API key covering Claude, GPT and Gemini models, used in Claude Code (terminal, VS Code or desktop) or its own optional EpsilonCLI. Plans carry a monthly dollar-denominated usage limit at API prices plus a separate "Ultra" pool for blocked or errored requests, with slower queue-last "-slow" models available once the normal limit runs out on higher tiers.
+
+## Canada Quant Labs
+- URL: https://cql.ca/
+- Shared by: thelaggingway (15 Dec)
+- Categories: providers
+- Brief: Canada Quant Labs (CQL) is a Canadian sovereign-AI provider offering an OpenAI-compatible API (api.cql.ca/v1) to its Digby-Dart-1 multimodal reasoning model — vendor-reported 1M context, structured tool calling and configurable reasoning effort — hosted on dedicated Canadian-owned GPU nodes in Kamloops, BC, plus dedicated-GPU compute aimed at regulated and air-gapped deployments. Pricing is in CAD: $0.14/$0.70 per 1M input/output tokens for Digby-Dart-1, with prompt-cache reads at $0.007 per 1M and a zero-data-retention policy.
+
+## Malibu
+- URL: https://malibu.tech/
+- Shared by: baanish (15 Dec)
+- Categories: providers
+- Brief: Malibu is an OpenAI- and Anthropic-compatible inference router (api.malibu.tech/v1) that routes requests across competitively priced providers for Claude, GPT, Gemini, DeepSeek and uncensored open-weight models, with pay-as-you-go per-token rates, deposit plans that keep 100% of the deposit as non-expiring credits in exchange for 30 days of member rates, and a $25/30-day Unlimited plan for flat-rate DeepSeek V4.1 Flash across two concurrent agent slots. It also runs a marketplace where you can connect your own API keys or unused credits and earn USDC for serving routed requests.
+
+## Sail Research
+- URL: https://www.sailresearch.com/pricing
+- Shared by: thelaggingway (16 Dec)
+- Categories: providers
+- Brief: Sail is a serverless open-model inference provider priced per token, with three service tiers trading speed for cost — Default (50–100 TPS), Balanced (30–50 TPS) and Flex (10–20 TPS, for background/agent work) — across DeepSeek V4.1 Flash checkpoints, Kimi K3/K3.1 Pro, GLM-5.3, Gemma 4 and other open models, plus automatic prompt caching with a 1-hour TTL. Flex-tier DeepSeek V4.1 Flash is $0.05/$0.15 per 1M input/output tokens with free cache reads; Sail also offers LoRA fine-tune serving, Reserved TPM, and usage-billed Sailbox sandboxes.
 
 ## Prism Inference
 - URL: https://prisminference.com/pricing

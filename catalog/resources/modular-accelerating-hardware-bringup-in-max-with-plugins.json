@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "modular-accelerating-hardware-bringup-in-max-with-plugins",
+  "title": "Modular: Accelerating hardware bringup in MAX with plugins",
+  "canonical_url": "https://www.modular.com/blog/accelerating-hardware-bringup-in-max-with-plugins",
+  "brief": "Modular's engineering post introducing MAX hardware plugins: everything needed to bring up a new accelerator — Mojo target description, hooks for common operations, a compiler plugin wrapping the vendor's LLVM/MLIR compiler, and a driver plugin wrapping its runtime — now lives in one place instead of across the compiler, driver, standard library and kernels. The source and docs are in the `plugins/` directory of the public modular GitHub repository, with a fill-in-the-blanks template, a generic OpenCL plugin, and the full production source for Qualcomm Cloud AI 100 Ultra and Dragonfly AI 200 support as the first example.",
+  "caveat": "MAX itself is source-available rather than fully open source, the plugin system is new (NVIDIA/AMD/Apple backends are still being ported onto it), and the portability and bring-up-effort claims are vendor-reported and unverified.",
+  "details": "This Modular engineering post (15 December 2026) introduces MAX hardware plugins, a reorganization of how new AI accelerators are brought up in the Mojo/MAX stack: instead of modifying the Mojo compiler, driver, standard library and MAX kernels in four places, a vendor now ships one plugin containing a target description (LLVM triple, architecture, data layout, shared-memory sizes), Mojo hooks implementing common operations like thread_idx and barrier(), a compiler plugin wrapping their LLVM- or MLIR-based compiler, and a driver plugin wrapping their runtime behind a small C interface that MAX loads with dlopen, so it builds on machines without the vendor SDK. Source and initial documentation live in the plugins/ directory of the public modular GitHub repository, including a fill-in-the-blanks template in plugins/example, a generic OpenCL plugin in plugins/opencl, and — as the first production example — the full source of Modular's Qualcomm Cloud AI 100 Ultra and Dragonfly AI 200 support in plugins/dragonfly, which Modular describes as its first published source for a non-GPU accelerator architecture. The templates are written for both AI agents and humans, and Modular says the existing NVIDIA, AMD and Apple silicon GPU backends will move onto the plugin architecture over the following months. MAX is source-available rather than fully open source, and the bring-up-effort and portability claims are vendor-reported and unverified.",
+  "resource_type": "article-guide",
+  "topics": [
+    "inference",
+    "developer-tools"
+  ],
+  "use_cases": [
+    "learn-technique",
+    "host-models"
+  ],
+  "interfaces": [
+    "web"
+  ],
+  "technologies": [],
+  "license": null,
+  "open_source": null,
+  "display_period": "10–17 Dec 2026",
+  "legacy_categories": [
+    "article"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo"
+  },
+  "shared_on": "2026-12-16",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

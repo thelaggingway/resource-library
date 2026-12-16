@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "code-proof",
+  "title": "code-proof",
+  "canonical_url": "https://github.com/facebookresearch/code-proof",
+  "brief": "code-proof is Meta's open-source (Apache-2.0) agent skill for finding bugs in real code with Lean 4 proofs — and, for C, proving their absence: install it into Claude Code, Codex, pi, Cursor or another Agent Skills harness and ask it to check a function against its spec. It has three lanes — breeze (minutes, any language, encodes functions in a small Lean model and replays counterexamples on the real code), flight (multi-function properties over mechanically translated semantics, built on the companion leanified-hoare-logic repo), and cert (C extracted into CompCert's formal semantics via the companion proofcert verifier, proving no undefined behaviour for all valid inputs).",
+  "caveat": "A proof only holds inside its formal model and specification — breeze/flight proofs are only as good as the encoding or tested semantics, cert covers sequential C on Linux x86_64 only, and flight/cert runs take days to weeks and pause for human approval; the skill executes code locally with no sandbox of its own, and Meta's internal bug-finding results are vendor-reported and unverified.",
+  "details": "code-proof is Meta Superintelligence Labs' open-source (Apache-2.0) agent skill for using AI agents to prove properties of real code in Lean 4, released alongside the Leanified Hoare Logic embedding and the ProofCert C verifier as separate companion repositories. It installs into Claude Code as a plugin or into Codex, pi, Cursor, Gemini CLI, GitHub Copilot, OpenCode and other Agent Skills harnesses via the skills CLI, and offers three lanes: breeze encodes a few functions in a small imperative Lean model, logs every simplification, proves or refutes the spec in minutes, and replays counterexamples on the real code; flight translates many functions mechanically into a Lean semantics tested against the language's own compiler or interpreter (15 bootstrapped example languages, extended on demand) and proves multi-function properties over them; cert extracts sequential C into CompCert's formal C semantics and proves absence of undefined behaviour or library-contract violations for all valid inputs. Every report states the lane, theorem scope and what remained unchecked, and the README is explicit that a proof only holds inside its model — breeze/flight proofs depend on the encoding or tested semantics matching the real code, and cert's trusted base excludes signed overflow, termination, stack overflow, unmodelled concurrency and compiler binaries. Requirements are bash, Python 3.11+, git, jq and Lean via elan, with Linux x86_64, gcc and rustc additionally for cert; the skill runs code locally with no sandbox of its own, so untrusted code belongs in a disposable worktree or container. Meta's claims about bugs found in internal code and CVE patches are vendor-reported and unverified.",
+  "resource_type": "repository",
+  "topics": [
+    "ai-agents",
+    "developer-tools",
+    "security"
+  ],
+  "use_cases": [
+    "test-software",
+    "generate-code"
+  ],
+  "interfaces": [
+    "cli"
+  ],
+  "technologies": [
+    "claude-code",
+    "python"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "10–17 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo"
+  },
+  "shared_on": "2026-12-15",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

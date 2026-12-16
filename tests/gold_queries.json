@@ -271,12 +271,13 @@
  {
   "query": "postgres",
   "filters": {},
-  "expect_top1": "grad",
+  "expect_top1": "kyber",
   "expect_top5": [
+   "kyber",
    "grad"
   ],
   "expect_none": false,
-  "note": "re-reviewed 2026-12-15 against 534-record catalog: grad's self-hosting stack (Postgres + S3 + Redis) is now a legitimate sole hit, so this is no longer a no-result query"
+  "note": "re-reviewed 2026-12-16 against 541-record catalog: Kyber is a Postgres extension (live queries in Postgres), a legitimate top hit ahead of grad, whose self-hosting stack merely uses Postgres"
  },
  {
   "query": "cli",

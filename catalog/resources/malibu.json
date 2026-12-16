@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "malibu",
+  "title": "Malibu",
+  "canonical_url": "https://malibu.tech/",
+  "brief": "Malibu is an OpenAI- and Anthropic-compatible inference router (api.malibu.tech/v1) that routes requests across competitively priced providers for Claude, GPT, Gemini, DeepSeek and uncensored open-weight models, with pay-as-you-go per-token rates, deposit plans that keep 100% of the deposit as non-expiring credits in exchange for 30 days of member rates, and a $25/30-day Unlimited plan for flat-rate DeepSeek V4.1 Flash across two concurrent agent slots. It also runs a marketplace where you can connect your own API keys or unused credits and earn USDC for serving routed requests.",
+  "caveat": "The headline savings (up to 95% off), routed-volume and plan token-equivalence figures are vendor-reported and unverified; the Unlimited plan is a consumed subscription fee (not kept as credits) with a 100M output-equivalent-unit allowance and a rolling 24-hour pace cap, excess billing at standard PAYG, and funding is by card, Base USDC or Tron USDT.",
+  "details": "Malibu is an inference router and API-key marketplace at malibu.tech: one OpenAI- and Anthropic Messages-compatible API (api.malibu.tech/v1) routes requests across competitively priced providers for frontier models (Claude, GPT, Gemini), DeepSeek checkpoints and uncensored open-weight variants, including hardware-attested TEE routes, switching automatically when a better price appears. Beyond pay-as-you-go per-token rates (vendor-reported examples include DeepSeek V4.1 Flash at $0.042/$0.175 per 1M input/output tokens), deposit plans of $9–$149 per 30 days keep 100% of the deposit as non-expiring universal credits while unlocking member rates on three core models, and a separate $25/30-day Unlimited plan gives flat-rate DeepSeek V4.1 Flash across two concurrent agent slots with no 5-hour or weekly windows — subject to a 100M output-equivalent-unit allowance, a 15M rolling 24-hour pace cap, and PAYG billing beyond that. The other side is a sellers' market: connect your own API keys or unused cloud credits, set your price, and earn USDC (paid out on Base) for routed requests. Funding is by card, Base USDC or Tron USDT; the up-to-95%-off savings, routed-volume counters and plan token-equivalence estimates are vendor-reported and unverified.",
+  "resource_type": "provider",
+  "topics": [
+    "inference",
+    "ai-agents"
+  ],
+  "use_cases": [
+    "run-inference",
+    "generate-code"
+  ],
+  "interfaces": [
+    "api"
+  ],
+  "technologies": [
+    "openai-api",
+    "anthropic-api"
+  ],
+  "license": null,
+  "open_source": null,
+  "display_period": "providers",
+  "legacy_categories": [
+    "providers"
+  ],
+  "source": {
+    "channel": "providers",
+    "sharer": "baanish"
+  },
+  "shared_on": "2026-12-15",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

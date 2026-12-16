@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "id": "sail-research",
+  "title": "Sail Research",
+  "canonical_url": "https://www.sailresearch.com/pricing",
+  "brief": "Sail is a serverless open-model inference provider priced per token, with three service tiers trading speed for cost — Default (50–100 TPS), Balanced (30–50 TPS) and Flex (10–20 TPS, for background/agent work) — across DeepSeek V4.1 Flash checkpoints, Kimi K3/K3.1 Pro, GLM-5.3, Gemma 4 and other open models, plus automatic prompt caching with a 1-hour TTL. Flex-tier DeepSeek V4.1 Flash is $0.05/$0.15 per 1M input/output tokens with free cache reads; Sail also offers LoRA fine-tune serving, Reserved TPM, and usage-billed Sailbox sandboxes.",
+  "caveat": "Tier speeds (TPS bands) and the up-to-10x cost-saving claims are vendor-reported and unverified, Flex latency suits background work rather than interactive use, and Starter/Pro run on prepaid credits that expire one year after purchase.",
+  "details": "Sail Research is a serverless, self-serve inference provider for open models, priced per token with three service tiers that trade latency for cost: Default (vendor-reported 50–100 tokens/sec), Balanced (30–50 TPS) and Flex (10–20 TPS) for background and proactive agent work. The pricing page lists DeepSeek V4.1 Flash 1214/1017 at $0.09/$0.30 per 1M input/output tokens on Default down to $0.05/$0.15 on Flex with free Flex cache reads, Kimi K3/K3.1 Pro at $1.50/$10.00 Default down to $0.70/$6.00 Flex, plus GLM-5.3, GLM-5.3-Flash, Gemma 4 31B, Inkling 2 Mini and Qwen3.6 35B, all in USD with automatic prompt caching on a 1-hour TTL included at no extra cost. Beyond the model APIs, Sail offers bring-your-own-LoRA serving (including sampling rollouts from Tinker checkpoints), Reserved TPM for guaranteed throughput at pay-per-token prices, and Sailboxes — usage-billed sandboxes charged only for vCPU, RAM and disk actually consumed. Starter and Pro run on prepaid credits (expiring one year after purchase) shared across all Sail products, with Enterprise invoiced monthly. Tier speed bands and the up-to-10x cost-saving claims are vendor-reported and unverified.",
+  "resource_type": "provider",
+  "topics": [
+    "inference"
+  ],
+  "use_cases": [
+    "run-inference"
+  ],
+  "interfaces": [
+    "api"
+  ],
+  "technologies": [],
+  "license": null,
+  "open_source": null,
+  "display_period": "providers",
+  "legacy_categories": [
+    "providers"
+  ],
+  "source": {
+    "channel": "providers",
+    "sharer": "thelaggingway"
+  },
+  "shared_on": "2026-12-16",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}
