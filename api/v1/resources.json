@@ -9685,6 +9685,538 @@
   },
   {
     "schema_version": "1.0",
+    "id": "layerfs",
+    "title": "LayerFS",
+    "canonical_url": "https://github.com/Ephemeral-AI-Lab/layerfs",
+    "brief": "LayerFS is an open-source (MIT) Rust filesystem substrate for coding agents: each agent mounts a complete, writable Workspace over shared committed history without copying the base, works in parallel on its own Branch, then commits deduplicated checkpoints that can be branched, rewound or merged. It ships as a CLI with Node and MCP APIs plus agent skills, with SQLite (single machine) or PostgreSQL (shared across machines) Stores and sandbox modes via Docker, Apple Container or Lima.",
+    "caveat": "Version 2.0.0 is source-only and breaks 1.1.0 code, homes and Stores; the README states its release gates were waived by the owner rather than run and that no power-loss durability is claimed yet, so irreplaceable data should live elsewhere too. Storage and mount-speed figures are vendor-reported and unverified.",
+    "details": "LayerFS is a versioned filesystem substrate built for parallel coding agents: instead of copying a repository per agent, each agent mounts a complete, writable Workspace over shared committed history, works on its own Branch, and commits only what changed as deduplicated, content-addressed checkpoints that can later be branched, rewound or merged, with conflict rules refusing or resolving writes to already-changed files. Agents on different machines can share one serverless Store — a single SQLite file locally, or PostgreSQL when several machines attach — and dependencies travel with every mount, so a fresh Workspace does not need packages reinstalled. The interface is a Rust CLI (`layerfs <family> <call>`, with `--json` output and a named caller per invocation) covering homes, machines, stores, projects, branches, commits, files, sandboxes and workspaces, plus Node (`@layerfs/node`) and MCP APIs and two agent skills (develop-in-layerfs, contribute-to-layerfs). It runs on macOS, Linux and Windows via WSL2, in host mode or sandboxed via Docker, Apple Container or Lima. The README's storage and speed figures — for example 10 projects' node_modules in 166 MB versus 4.98 GB of whole-file copies, and 51.1 ms mounts at 1,000 branches — are vendor-reported from the project's own benchmark suites and unverified independently. Version 2.0.0 is source-only, breaks 1.1.0 code, homes and Stores, and the project states its release gates were waived by the owner rather than run and that no power-loss durability is claimed yet. MIT licensed.",
+    "resource_type": "repository",
+    "topics": [
+      "ai-agents",
+      "developer-tools"
+    ],
+    "use_cases": [
+      "manage-agents",
+      "provision-infrastructure"
+    ],
+    "interfaces": [
+      "cli",
+      "mcp",
+      "api"
+    ],
+    "technologies": [
+      "rust",
+      "sqlite",
+      "postgres",
+      "docker"
+    ],
+    "license": null,
+    "open_source": true,
+    "display_period": "10–17 Dec 2026",
+    "legacy_categories": [
+      "ai-tool",
+      "github"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "ROman"
+    },
+    "shared_on": "2026-12-12",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "epsiloncode",
+    "title": "EpsilonCode",
+    "canonical_url": "https://epsiloncode.eu/",
+    "brief": "EpsilonCode sells prepaid 30-day plans (from 40 PLN, no subscription or auto-renewal) for one API key covering Claude, GPT and Gemini models, used in Claude Code (terminal, VS Code or desktop) or its own optional EpsilonCLI. Plans carry a monthly dollar-denominated usage limit at API prices plus a separate \"Ultra\" pool for blocked or errored requests, with slower queue-last \"-slow\" models available once the normal limit runs out on higher tiers.",
+    "caveat": "The headline limits (e.g. a vendor-reported $6,000 monthly limit on the 80 PLN Pro plan) and the claim that models come straight from vendor APIs rather than scraped accounts are vendor-reported and unverified; the sharer warned it must be used through Claude Code or the account gets \"nuked\" and speculated it may be abusing startup credits. Pricing is in PLN, login is via Discord, and the site states there are no refunds.",
+    "details": "EpsilonCode is a prepaid inference gateway aimed at Claude Code users: log in with Discord, pick a 30-day plan priced in PLN, create a key, and point Claude Code (CLI, VS Code or desktop) or the optional EpsilonCLI terminal agent at it for Claude, GPT and Gemini models under one key. The live page lists 12 models from three vendors — Claude Fable 5.1/5, Opus 5.5/5/4.8, Sonnet 5.5 and Haiku 5.5, GPT-6 Astra and GPT-6.1 Sol, and Gemini 4 argon, plus queue-last \"-slow\" variants — with model availability gated by plan tier. Pricing at check time (PLN, VAT included where applicable): Lite 40 PLN/30 days with a vendor-reported $1,000 monthly usage limit at API prices, Pro 80 PLN with $6,000, Max x3 140 PLN with $15,000, and Max x5 220 PLN with $30,000; each plan also has a separate monthly \"Ultra\" dollar pool ($10–$55) consumed by Secure Guard blocks, model errors or manipulation attempts, and a 55 PLN top-up buys $15 more Ultra. Limits reset on the 1st of the month (02:00 Warsaw time), plans do not auto-renew, and once the normal limit is exhausted higher tiers can keep working on the slower one-at-a-time \"-slow\" models at 200k context. All limit and value figures, the \"332+ customers\" claim, and the assertion that models come straight from vendor APIs rather than scraped Claude Code/Kiro accounts are vendor-reported and unverified; the Discord sharer warned it must be used through Claude Code or the account gets \"nuked\" and speculated it may be abusing startup credits. The site states there are no refunds and that prices and the model list may change without notice.",
+    "resource_type": "provider",
+    "topics": [
+      "inference",
+      "ai-agents"
+    ],
+    "use_cases": [
+      "run-inference",
+      "generate-code"
+    ],
+    "interfaces": [
+      "api",
+      "cli"
+    ],
+    "technologies": [
+      "anthropic-api",
+      "openai-api",
+      "claude-code"
+    ],
+    "license": null,
+    "open_source": null,
+    "display_period": "providers",
+    "legacy_categories": [
+      "providers"
+    ],
+    "source": {
+      "channel": "providers",
+      "sharer": "one_phantomic"
+    },
+    "shared_on": "2026-12-14",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "grad",
+    "title": "grad",
+    "canonical_url": "https://github.com/gradiated/grad",
+    "brief": "grad is an open-source (MIT) post-training stack for turning production traces into small task-specific models: import a dataset (JSONL/Parquet, Hugging Face, or live traces from Langfuse/LangSmith/Braintrust/PostHog), plan the run's cost, train with recipes (SFT, router, decision model; DPO/GRPO/distill coming), then deploy or download LoRA adapters to serve yourself with vLLM/SGLang. It runs as a CLI with Python, TypeScript, Go and Rust SDKs, locally, self-hosted on Kubernetes (Postgres + S3 + Redis), or on Gradiated's hosted service, and a Trainer API lets a custom training loop run locally while weight updates run on a cloud GPU.",
+    "caveat": "The project is in beta and states APIs, CLI flags and recipes may change between releases; the claim that a small trained model can be 100–1000x cheaper than a frontier model is vendor-reported and unverified.",
+    "details": "grad is Gradiated's open-source (MIT) post-training stack for building small task-specific models (the README scopes 100M–27B parameters) from production data instead of calling a frontier model for every request, aimed at jobs like model routing, safety classification, decision models and embeddings. The workflow is CLI-first (`grad login`, `grad datasets import`, `grad train --plan` to see configuration and estimated cost before committing, then `grad train --max-cost-usd` with a live loss curve) with datasets imported from JSONL/Parquet, Hugging Face, or live trace integrations (Langfuse, LangSmith, Braintrust, PostHog), recipes for SFT LoRA fine-tuning, routers and decision models (DPO, GRPO, distillation, embeddings and cartridge recipes listed as coming soon), and deployment either hosted or as downloadable LoRA adapters served with vLLM or SGLang. A Trainer API splits custom training loops so data loading and environment code run on your machine while weight updates run on a cloud GPU, with GRPO, DAPO, Dr. GRPO, GKD and SDFT implementations provided, and there are Python, TypeScript, Go and Rust SDKs with agent-friendly `--json` CLI output. It can run locally (`grad local up`, including tiny CPU test models), self-hosted on Kubernetes with Postgres, S3 and Redis so prompts, traces, checkpoints and weights stay in your infrastructure, or on Gradiated's hosted service with free credits. The project is in beta — APIs, CLI flags and recipes may change — and the headline claim that a right-sized trained model is often a vendor-reported 100–1000x cheaper than a frontier model is vendor-reported and unverified.",
+    "resource_type": "repository",
+    "topics": [
+      "developer-tools",
+      "inference"
+    ],
+    "use_cases": [
+      "host-models",
+      "generate-code"
+    ],
+    "interfaces": [
+      "cli",
+      "api"
+    ],
+    "technologies": [
+      "python",
+      "typescript",
+      "go",
+      "rust"
+    ],
+    "license": null,
+    "open_source": true,
+    "display_period": "10–17 Dec 2026",
+    "legacy_categories": [
+      "ai-tool",
+      "github"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "simply_roo"
+    },
+    "shared_on": "2026-12-15",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "inveil",
+    "title": "InVeil",
+    "canonical_url": "https://verse-lab.org/InVeil/",
+    "brief": "InVeil is a fully automated neuro-symbolic verifier for distributed protocols from NUS's VERSE lab: an LLM agent picks abstractions and invariants, the Veil framework in Lean 4 proves them, and Lean checks the proofs. The site reports full TLAPS-Bench results (94 TLA+ specifications, Paxos to ZooKeeper/MongoDB) and eleven Byzantine fault-tolerant protocols ported to Veil, with commands to re-check saved proofs or infer a new one for your own Veil model.",
+    "caveat": "Research software accompanying a paper (to appear at OOPSLA'26); the benchmark results, costs and speedups on the page are author-reported and unverified, and runs are measured in hours and tens to hundreds of dollars of model API spend per protocol.",
+    "details": "InVeil, from the VERSE lab at the National University of Singapore, is a fully automated neuro-symbolic verifier for distributed protocols: an LLM agent proposes abstractions and invariants, the Veil multi-modal verification framework (built in Lean 4, with the Lentil library for linear temporal logic) proves them, and Lean independently checks the proofs, so the trusted artifact is the checked proof rather than the model's word. The project page reports an evaluation on TLAPS-Bench — 94 TLA+ specifications from Paxos and Raft to ZooKeeper and MongoDB, 95 safety/liveness tasks — where InVeil is author-reported to have proved 92 of 95 tasks, found three previously unknown property violations, and on the 90 specifications both systems prove cost a vendor-reported 45% less ($451 vs $815) at 2.5x the speed of the TLAPS agentic harness, with per-specification cost and time tables, an isolated no-network sandbox except the model API, and Veil ports validated against TLC. A second suite ports eleven Byzantine fault-tolerant protocols (Ben-Or, Tendermint, HotStuff, PBFT, Tenderbake and others) to Veil, author-reported to prove nine safety properties each in under 1.5 hours and $10 and to find violations in the published PBFT and Tenderbake models. The page gives copy-paste commands to re-check a saved proof with Lean and Lake only, or to infer a proof anew (the Lock mutual-exclusion example within 20 minutes, or your own Veil model file) given the agent setup. It accompanies a paper to appear at OOPSLA'26; all benchmark, cost and speedup figures are author-reported and unverified, and individual runs can take hours and tens to hundreds of dollars in model spend.",
+    "resource_type": "tool",
+    "topics": [
+      "ai-agents",
+      "testing",
+      "developer-tools"
+    ],
+    "use_cases": [
+      "test-software"
+    ],
+    "interfaces": [
+      "cli",
+      "web"
+    ],
+    "technologies": [],
+    "license": null,
+    "open_source": null,
+    "display_period": "10–17 Dec 2026",
+    "legacy_categories": [
+      "ai-tool",
+      "dev-tool"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "simply_roo"
+    },
+    "shared_on": "2026-12-15",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "skydive",
+    "title": "Skydive",
+    "canonical_url": "https://openai.com/index/meet-skydive/",
+    "brief": "Skydive is OpenAI's real-time computer-use interface in the ChatGPT desktop app for macOS: give typed or voice instructions and watch it see the screen and click, type and navigate through your apps, with an on-screen overlay that annotates what it is doing and lets you redirect it mid-task. It streams live video/audio to the model rather than screenshot loops, draws from existing ChatGPT/Codex usage limits, and can be stopped instantly via the overlay, Escape, or its keyboard shortcut.",
+    "caveat": "At launch it is limited to ChatGPT Pro users outside the EEA/UK/Switzerland and Business Premium users globally, on macOS only (Windows promised soon); the speed and OSWorld figures are vendor-reported and unverified, and usage is metered against plan allowances (e.g. a vendor-reported 5–25 hours/week depending on tier).",
+    "details": "Skydive is OpenAI's real-time computer-use interface, accessed through the ChatGPT desktop app for macOS (plus a Dock icon and keyboard shortcut): you give typed or voice instructions and watch it see the screen and click, type and navigate through your apps, with a screen overlay that draws annotations, circles elements it is explaining, and shows what it is about to do so you can give feedback or redirect it mid-task. Instead of the older screenshot loop it streams a live video feed of the desktop and a stream of audio tokens to the model — OpenAI states screen images/video and microphone audio are never stored or retained, though transcripts, summaries and action records may be kept if safety checks flag a concern — and it can be stopped immediately with the overlay stop button, double-Escape, or the session shortcut, pausing for review before actions like sending a message or permanently deleting files. OpenAI reports, vendor-reported and unverified, action response times 17x faster on the Default tier and 26x on Fastest versus its previous computer use, and OSWorld 2.1 tasks completing in around 2 minutes versus 11 at similar accuracy. At launch it rolls out to ChatGPT Pro users outside the EEA, UK and Switzerland and to Business Premium users globally, with Windows and the excluded regions promised later, and usage draws from existing ChatGPT/Codex allowances — vendor-reported equivalents of 5 hours/week (Pro 100 and Business Premium), 10 (Pro 200), 25 (Pro 500 Default) or 2.7 (Pro 500 Fastest) if the whole allowance went to Skydive.",
+    "resource_type": "tool",
+    "topics": [
+      "ai-agents",
+      "productivity"
+    ],
+    "use_cases": [
+      "automate-workflows",
+      "manage-agents"
+    ],
+    "interfaces": [
+      "desktop"
+    ],
+    "technologies": [],
+    "license": null,
+    "open_source": null,
+    "display_period": "10–17 Dec 2026",
+    "legacy_categories": [
+      "ai-tool"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "Felix"
+    },
+    "shared_on": "2026-12-15",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "diri",
+    "title": "Diri",
+    "canonical_url": "https://github.com/cristicretu/diri",
+    "brief": "Diri is a free, open source (AGPL-3.0) native app — rebuilt in Odin + Metal for 2.0 — that runs the real Claude Code, Codex, Gemini and 18 other coding agents on your own accounts in one workspace that opens in a vendor-reported 80 ms. Agents run in real terminals or Diri chats beside each other, can be group-chatted and tiled on a live canvas for subagent orchestration, work in separate Git worktrees or over SSH, can use Mac apps and the web in the background, and can be approved or steered from a new iPhone app over your own Tailscale network.",
+    "caveat": "Diri ships no model access — you install each agent CLI and use your own accounts and billing — and it is a young, fast-moving project whose 2.0 release is a from-scratch rewrite; the launch-speed and feature claims are vendor-reported and unverified.",
+    "details": "Diri is a free, open source (AGPL-3.0) native workspace for coding agents, rebuilt in Odin with a 120 Hz Metal UI for the 2.0 release, that runs the real Claude Code, Codex, Gemini and 18 other agents (including Cursor, Copilot, OpenCode, Pi and Amp) on your own installed CLIs, accounts and billing — it ships no model access and needs no Diri account or hosted relay. Agents run in real terminals or Diri's own chats (where you can @-mention another agent for a second opinion), sessions can be pinched into tiles on a live canvas for subagent orchestration, one agent can start and check other agents, and each task can get its own Git worktree with diffs reviewed beside the session, or move to a server over SSH. It also does background computer use in web and Mac apps without stealing focus (watching and scrubbing back through each step), scheduled or event-triggered runs from Slack, GitHub, Linear, Sentry or Vercel including waking a sleeping Mac, shared notes agents can tick off, and full-history search across chats and terminals, with sessions surviving app quit or update. A new iPhone app (iOS 17+, TestFlight beta) can approve commands, reply, or start work, talking to the Mac over your own Tailscale network; installs are a macOS 14+ DMG or Homebrew cask, with Linux and Windows builds from the same releases. The vendor-reported 80 ms launch and other feature claims are vendor-reported and unverified, and 2.0 is a from-scratch rewrite of a young project, so expect fast-moving edges.",
+    "resource_type": "repository",
+    "topics": [
+      "ai-agents",
+      "developer-tools"
+    ],
+    "use_cases": [
+      "manage-agents",
+      "generate-code"
+    ],
+    "interfaces": [
+      "desktop",
+      "cli"
+    ],
+    "technologies": [
+      "claude-code"
+    ],
+    "license": null,
+    "open_source": true,
+    "display_period": "10–17 Dec 2026",
+    "legacy_categories": [
+      "ai-tool",
+      "github"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "simply_roo"
+    },
+    "shared_on": "2026-12-15",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "code-proof",
+    "title": "code-proof",
+    "canonical_url": "https://github.com/facebookresearch/code-proof",
+    "brief": "code-proof is Meta's open-source (Apache-2.0) agent skill for finding bugs in real code with Lean 4 proofs — and, for C, proving their absence: install it into Claude Code, Codex, pi, Cursor or another Agent Skills harness and ask it to check a function against its spec. It has three lanes — breeze (minutes, any language, encodes functions in a small Lean model and replays counterexamples on the real code), flight (multi-function properties over mechanically translated semantics, built on the companion leanified-hoare-logic repo), and cert (C extracted into CompCert's formal semantics via the companion proofcert verifier, proving no undefined behaviour for all valid inputs).",
+    "caveat": "A proof only holds inside its formal model and specification — breeze/flight proofs are only as good as the encoding or tested semantics, cert covers sequential C on Linux x86_64 only, and flight/cert runs take days to weeks and pause for human approval; the skill executes code locally with no sandbox of its own, and Meta's internal bug-finding results are vendor-reported and unverified.",
+    "details": "code-proof is Meta Superintelligence Labs' open-source (Apache-2.0) agent skill for using AI agents to prove properties of real code in Lean 4, released alongside the Leanified Hoare Logic embedding and the ProofCert C verifier as separate companion repositories. It installs into Claude Code as a plugin or into Codex, pi, Cursor, Gemini CLI, GitHub Copilot, OpenCode and other Agent Skills harnesses via the skills CLI, and offers three lanes: breeze encodes a few functions in a small imperative Lean model, logs every simplification, proves or refutes the spec in minutes, and replays counterexamples on the real code; flight translates many functions mechanically into a Lean semantics tested against the language's own compiler or interpreter (15 bootstrapped example languages, extended on demand) and proves multi-function properties over them; cert extracts sequential C into CompCert's formal C semantics and proves absence of undefined behaviour or library-contract violations for all valid inputs. Every report states the lane, theorem scope and what remained unchecked, and the README is explicit that a proof only holds inside its model — breeze/flight proofs depend on the encoding or tested semantics matching the real code, and cert's trusted base excludes signed overflow, termination, stack overflow, unmodelled concurrency and compiler binaries. Requirements are bash, Python 3.11+, git, jq and Lean via elan, with Linux x86_64, gcc and rustc additionally for cert; the skill runs code locally with no sandbox of its own, so untrusted code belongs in a disposable worktree or container. Meta's claims about bugs found in internal code and CVE patches are vendor-reported and unverified.",
+    "resource_type": "repository",
+    "topics": [
+      "ai-agents",
+      "developer-tools",
+      "security"
+    ],
+    "use_cases": [
+      "test-software",
+      "generate-code"
+    ],
+    "interfaces": [
+      "cli"
+    ],
+    "technologies": [
+      "claude-code",
+      "python"
+    ],
+    "license": null,
+    "open_source": true,
+    "display_period": "10–17 Dec 2026",
+    "legacy_categories": [
+      "ai-tool",
+      "github"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "simply_roo"
+    },
+    "shared_on": "2026-12-15",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "modular-accelerating-hardware-bringup-in-max-with-plugins",
+    "title": "Modular: Accelerating hardware bringup in MAX with plugins",
+    "canonical_url": "https://www.modular.com/blog/accelerating-hardware-bringup-in-max-with-plugins",
+    "brief": "Modular's engineering post introducing MAX hardware plugins: everything needed to bring up a new accelerator — Mojo target description, hooks for common operations, a compiler plugin wrapping the vendor's LLVM/MLIR compiler, and a driver plugin wrapping its runtime — now lives in one place instead of across the compiler, driver, standard library and kernels. The source and docs are in the `plugins/` directory of the public modular GitHub repository, with a fill-in-the-blanks template, a generic OpenCL plugin, and the full production source for Qualcomm Cloud AI 100 Ultra and Dragonfly AI 200 support as the first example.",
+    "caveat": "MAX itself is source-available rather than fully open source, the plugin system is new (NVIDIA/AMD/Apple backends are still being ported onto it), and the portability and bring-up-effort claims are vendor-reported and unverified.",
+    "details": "This Modular engineering post (15 December 2026) introduces MAX hardware plugins, a reorganization of how new AI accelerators are brought up in the Mojo/MAX stack: instead of modifying the Mojo compiler, driver, standard library and MAX kernels in four places, a vendor now ships one plugin containing a target description (LLVM triple, architecture, data layout, shared-memory sizes), Mojo hooks implementing common operations like thread_idx and barrier(), a compiler plugin wrapping their LLVM- or MLIR-based compiler, and a driver plugin wrapping their runtime behind a small C interface that MAX loads with dlopen, so it builds on machines without the vendor SDK. Source and initial documentation live in the plugins/ directory of the public modular GitHub repository, including a fill-in-the-blanks template in plugins/example, a generic OpenCL plugin in plugins/opencl, and — as the first production example — the full source of Modular's Qualcomm Cloud AI 100 Ultra and Dragonfly AI 200 support in plugins/dragonfly, which Modular describes as its first published source for a non-GPU accelerator architecture. The templates are written for both AI agents and humans, and Modular says the existing NVIDIA, AMD and Apple silicon GPU backends will move onto the plugin architecture over the following months. MAX is source-available rather than fully open source, and the bring-up-effort and portability claims are vendor-reported and unverified.",
+    "resource_type": "article-guide",
+    "topics": [
+      "inference",
+      "developer-tools"
+    ],
+    "use_cases": [
+      "learn-technique",
+      "host-models"
+    ],
+    "interfaces": [
+      "web"
+    ],
+    "technologies": [],
+    "license": null,
+    "open_source": null,
+    "display_period": "10–17 Dec 2026",
+    "legacy_categories": [
+      "article"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "simply_roo"
+    },
+    "shared_on": "2026-12-16",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "kyber",
+    "title": "Kyber",
+    "canonical_url": "https://github.com/reylosql/kyber",
+    "brief": "Kyber is an open-source (MIT) Postgres extension that turns any deterministic SELECT — joins, aggregates, CTEs and window functions included — into a live query streaming Firebase-style added/changed/removed row diffs on every commit, with no polling, no LISTEN/NOTIFY triggers and no external sync engine. It runs inside vanilla Postgres 14–19, records the index ranges and row keys each query reads, decodes the WAL in-process to rerun only queries a commit can change, and reruns under each subscriber's role so row-level security still applies; subscribe over plain SQL from any driver or use the first-party kybersql TypeScript driver (product site: kybersql.com).",
+    "caveat": "Kyber is in preview (v0.1.1) and needs a C extension installed plus `wal_level = logical`, so managed Postgres hosts that block arbitrary extensions (RDS, Cloud SQL, Supabase, Neon) cannot run it yet — self-hosted or bring-your-own-container only; the latency/throughput comparisons against Convex, Neon and Supabase are vendor-reported and unverified.",
+    "details": "Kyber is an open-source (MIT) in-database reactivity engine for Postgres 14–19, from the Reylo team, that makes any deterministic SELECT — joins, aggregates, CTEs and window functions included — a live query streaming added/changed/removed row diffs on every commit, without polling, hand-written LISTEN/NOTIFY triggers, or an external sync/IVM server. The C extension records the B-tree index ranges and row keys each query reads during execution, decodes the write-ahead log in-process in a per-database background worker to skip unrelated commits, and reruns affected queries under each subscriber's role and session settings so row-level security policies apply on every rerun; eligible single-table queries take a delta path that probes changed rows by key. You can subscribe over plain SQL (kyber.subscribe()/kyber.next()) from any Postgres driver, or use the first-party kybersql TypeScript driver, a postgres.js drop-in adding typed .watch() streams, local row state and replica routing; installs are via Docker images per Postgres major version, PGXN, Debian packages or a source build, and Postgres 14–18 need wal_level = logical plus a restart. It is in preview at v0.1.1 and, because it is a C extension, cannot run on managed hosts that block arbitrary extensions (RDS, Cloud SQL, Supabase, Neon) — self-hosted or bring-your-own-container only for now. The site's latency and throughput comparisons against Convex, Neon Realtime and Supabase Realtime (vendor-reported figures such as 2.01 ms write-to-update latency) are vendor-reported and unverified; see kybersql.com for docs, benchmarks and the design whitepaper.",
+    "resource_type": "repository",
+    "topics": [
+      "databases",
+      "backend",
+      "developer-tools"
+    ],
+    "use_cases": [
+      "operate-databases",
+      "build-interfaces"
+    ],
+    "interfaces": [
+      "api"
+    ],
+    "technologies": [
+      "postgres",
+      "typescript",
+      "docker",
+      "node-js"
+    ],
+    "license": null,
+    "open_source": true,
+    "display_period": "10–17 Dec 2026",
+    "legacy_categories": [
+      "dev-tool",
+      "github"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "simply_roo"
+    },
+    "shared_on": "2026-12-16",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "hotd0g",
+    "title": "hotd0g",
+    "canonical_url": "https://github.com/lostfnm/hotd0g",
+    "brief": "hotd0g is a security researcher's write-up and PoC for an iOS sandbox escape affecting iOS 15.0 to 27.3 (RC): a missing access check in siriactionsd's bookmark-resolution XPC method lets an app forge FileProvider bookmark identifiers, chained with a PhotosFileProvider path traversal to read and write other apps' containers and mobile-owned files (excluding Keychain, TCC and live Health data). The README walks through the bug, the escalation chain, and the disclosure timeline in detail.",
+    "caveat": "At publication this was an unpatched 0-day released after the author says Apple left their July 2026 report unaddressed for five months — treat the affected-version and impact claims as author-reported, and only run the PoC on your own devices.",
+    "details": "hotd0g is a GPL-3.0 security research repository — a detailed write-up plus a proof-of-concept directory — for an iOS sandbox escape the author reports affects iOS 15.0 through 27.3 (RC). The core bug is in siriactionsd, the Shortcuts daemon: its VoiceShortcuts XPC resolveBookmarkData method resolves caller-supplied bookmark data without the allowFileBookmarksAccess check its sibling methods perform, and the FileProvider identifier inside a bookmark (provider/domain/item) is not integrity-checked on that path, so an app can forge identifiers pointing at other providers. Chaining that with a path traversal in PhotosFileProvider gives read/write access to other apps' containers under /private/var/mobile/Containers and /private/var/mobile/Media, and a LocalStorage inode variant reaches /private/var/mobile/Library, excluding Keychain, TCC and live Health data. The author says they reported the vulnerability to Apple on 24 July 2026 and released it as a 0-day five months later after the report stalled and a Fall 2026 fix estimate disappeared, forfeiting any bounty. Affected-version and impact claims are author-reported; only run the PoC on devices you own.",
+    "resource_type": "repository",
+    "topics": [
+      "security"
+    ],
+    "use_cases": [
+      "learn-technique"
+    ],
+    "interfaces": [],
+    "technologies": [],
+    "license": null,
+    "open_source": null,
+    "display_period": "10–17 Dec 2026",
+    "legacy_categories": [
+      "dev-tool",
+      "github"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "simply_roo"
+    },
+    "shared_on": "2026-12-16",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "canada-quant-labs",
+    "title": "Canada Quant Labs",
+    "canonical_url": "https://cql.ca/",
+    "brief": "Canada Quant Labs (CQL) is a Canadian sovereign-AI provider offering an OpenAI-compatible API (api.cql.ca/v1) to its Digby-Dart-1 multimodal reasoning model — vendor-reported 1M context, structured tool calling and configurable reasoning effort — hosted on dedicated Canadian-owned GPU nodes in Kamloops, BC, plus dedicated-GPU compute aimed at regulated and air-gapped deployments. Pricing is in CAD: $0.14/$0.70 per 1M input/output tokens for Digby-Dart-1, with prompt-cache reads at $0.007 per 1M and a zero-data-retention policy.",
+    "caveat": "The benchmark, neutrality-audit, compliance (PIPEDA, Quebec Law 25, OSFI E-23) and ACAF cost-sharing claims are vendor-reported and unverified, pricing is CAD-denominated, and the $20 CAD welcome credit is for new verified accounts.",
+    "details": "Canada Quant Labs (CQL) is a Canadian sovereign-AI provider selling two things: an OpenAI-compatible model API at api.cql.ca/v1 serving its Digby-Dart-1 multimodal reasoning model, and dedicated Canadian-owned GPU compute (Equinix KA1, Kamloops, BC) aimed at regulated, air-gapped and public-sector deployments under PIPEDA, Quebec Law 25 and OSFI E-23. Digby-Dart-1 is vendor-reported as a 1M-context model with structured tool calling and configurable reasoning effort that fits in 37.26 GiB native FP8 on a single H100 80GB or RTX PRO 6000, with server-side web search/fetch tools and a zero-data-retention policy. Pricing is CAD-denominated: $0.14 per 1M input and $0.70 per 1M output tokens (about $0.10/$0.50 USD), prompt-cache reads at $0.007 per 1M, web search at $0.011 CAD per search, and a $20 CAD welcome credit for new verified accounts. CQL also publishes open-weight quantizations and a speculative drafter on Hugging Face, and pitches its dedicated nodes around Canada's AI Compute Access Fund cost-sharing for qualifying Canadian SMEs. The benchmark results, bilingual neutrality audits, compliance posture and ACAF eligibility figures are vendor-reported and unverified.",
+    "resource_type": "provider",
+    "topics": [
+      "inference",
+      "cloud-infrastructure"
+    ],
+    "use_cases": [
+      "run-inference",
+      "host-models"
+    ],
+    "interfaces": [
+      "api"
+    ],
+    "technologies": [
+      "openai-api"
+    ],
+    "license": null,
+    "open_source": null,
+    "display_period": "providers",
+    "legacy_categories": [
+      "providers"
+    ],
+    "source": {
+      "channel": "providers",
+      "sharer": "thelaggingway"
+    },
+    "shared_on": "2026-12-15",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "malibu",
+    "title": "Malibu",
+    "canonical_url": "https://malibu.tech/",
+    "brief": "Malibu is an OpenAI- and Anthropic-compatible inference router (api.malibu.tech/v1) that routes requests across competitively priced providers for Claude, GPT, Gemini, DeepSeek and uncensored open-weight models, with pay-as-you-go per-token rates, deposit plans that keep 100% of the deposit as non-expiring credits in exchange for 30 days of member rates, and a $25/30-day Unlimited plan for flat-rate DeepSeek V4.1 Flash across two concurrent agent slots. It also runs a marketplace where you can connect your own API keys or unused credits and earn USDC for serving routed requests.",
+    "caveat": "The headline savings (up to 95% off), routed-volume and plan token-equivalence figures are vendor-reported and unverified; the Unlimited plan is a consumed subscription fee (not kept as credits) with a 100M output-equivalent-unit allowance and a rolling 24-hour pace cap, excess billing at standard PAYG, and funding is by card, Base USDC or Tron USDT.",
+    "details": "Malibu is an inference router and API-key marketplace at malibu.tech: one OpenAI- and Anthropic Messages-compatible API (api.malibu.tech/v1) routes requests across competitively priced providers for frontier models (Claude, GPT, Gemini), DeepSeek checkpoints and uncensored open-weight variants, including hardware-attested TEE routes, switching automatically when a better price appears. Beyond pay-as-you-go per-token rates (vendor-reported examples include DeepSeek V4.1 Flash at $0.042/$0.175 per 1M input/output tokens), deposit plans of $9–$149 per 30 days keep 100% of the deposit as non-expiring universal credits while unlocking member rates on three core models, and a separate $25/30-day Unlimited plan gives flat-rate DeepSeek V4.1 Flash across two concurrent agent slots with no 5-hour or weekly windows — subject to a 100M output-equivalent-unit allowance, a 15M rolling 24-hour pace cap, and PAYG billing beyond that. The other side is a sellers' market: connect your own API keys or unused cloud credits, set your price, and earn USDC (paid out on Base) for routed requests. Funding is by card, Base USDC or Tron USDT; the up-to-95%-off savings, routed-volume counters and plan token-equivalence estimates are vendor-reported and unverified.",
+    "resource_type": "provider",
+    "topics": [
+      "inference",
+      "ai-agents"
+    ],
+    "use_cases": [
+      "run-inference",
+      "generate-code"
+    ],
+    "interfaces": [
+      "api"
+    ],
+    "technologies": [
+      "openai-api",
+      "anthropic-api"
+    ],
+    "license": null,
+    "open_source": null,
+    "display_period": "providers",
+    "legacy_categories": [
+      "providers"
+    ],
+    "source": {
+      "channel": "providers",
+      "sharer": "baanish"
+    },
+    "shared_on": "2026-12-15",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "sail-research",
+    "title": "Sail Research",
+    "canonical_url": "https://www.sailresearch.com/pricing",
+    "brief": "Sail is a serverless open-model inference provider priced per token, with three service tiers trading speed for cost — Default (50–100 TPS), Balanced (30–50 TPS) and Flex (10–20 TPS, for background/agent work) — across DeepSeek V4.1 Flash checkpoints, Kimi K3/K3.1 Pro, GLM-5.3, Gemma 4 and other open models, plus automatic prompt caching with a 1-hour TTL. Flex-tier DeepSeek V4.1 Flash is $0.05/$0.15 per 1M input/output tokens with free cache reads; Sail also offers LoRA fine-tune serving, Reserved TPM, and usage-billed Sailbox sandboxes.",
+    "caveat": "Tier speeds (TPS bands) and the up-to-10x cost-saving claims are vendor-reported and unverified, Flex latency suits background work rather than interactive use, and Starter/Pro run on prepaid credits that expire one year after purchase.",
+    "details": "Sail Research is a serverless, self-serve inference provider for open models, priced per token with three service tiers that trade latency for cost: Default (vendor-reported 50–100 tokens/sec), Balanced (30–50 TPS) and Flex (10–20 TPS) for background and proactive agent work. The pricing page lists DeepSeek V4.1 Flash 1214/1017 at $0.09/$0.30 per 1M input/output tokens on Default down to $0.05/$0.15 on Flex with free Flex cache reads, Kimi K3/K3.1 Pro at $1.50/$10.00 Default down to $0.70/$6.00 Flex, plus GLM-5.3, GLM-5.3-Flash, Gemma 4 31B, Inkling 2 Mini and Qwen3.6 35B, all in USD with automatic prompt caching on a 1-hour TTL included at no extra cost. Beyond the model APIs, Sail offers bring-your-own-LoRA serving (including sampling rollouts from Tinker checkpoints), Reserved TPM for guaranteed throughput at pay-per-token prices, and Sailboxes — usage-billed sandboxes charged only for vCPU, RAM and disk actually consumed. Starter and Pro run on prepaid credits (expiring one year after purchase) shared across all Sail products, with Enterprise invoiced monthly. Tier speed bands and the up-to-10x cost-saving claims are vendor-reported and unverified.",
+    "resource_type": "provider",
+    "topics": [
+      "inference"
+    ],
+    "use_cases": [
+      "run-inference"
+    ],
+    "interfaces": [
+      "api"
+    ],
+    "technologies": [],
+    "license": null,
+    "open_source": null,
+    "display_period": "providers",
+    "legacy_categories": [
+      "providers"
+    ],
+    "source": {
+      "channel": "providers",
+      "sharer": "thelaggingway"
+    },
+    "shared_on": "2026-12-16",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
     "id": "annnimate",
     "title": "Annnimate",
     "canonical_url": "https://annnimate.com",

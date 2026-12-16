@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "canada-quant-labs",
+  "title": "Canada Quant Labs",
+  "canonical_url": "https://cql.ca/",
+  "brief": "Canada Quant Labs (CQL) is a Canadian sovereign-AI provider offering an OpenAI-compatible API (api.cql.ca/v1) to its Digby-Dart-1 multimodal reasoning model — vendor-reported 1M context, structured tool calling and configurable reasoning effort — hosted on dedicated Canadian-owned GPU nodes in Kamloops, BC, plus dedicated-GPU compute aimed at regulated and air-gapped deployments. Pricing is in CAD: $0.14/$0.70 per 1M input/output tokens for Digby-Dart-1, with prompt-cache reads at $0.007 per 1M and a zero-data-retention policy.",
+  "caveat": "The benchmark, neutrality-audit, compliance (PIPEDA, Quebec Law 25, OSFI E-23) and ACAF cost-sharing claims are vendor-reported and unverified, pricing is CAD-denominated, and the $20 CAD welcome credit is for new verified accounts.",
+  "details": "Canada Quant Labs (CQL) is a Canadian sovereign-AI provider selling two things: an OpenAI-compatible model API at api.cql.ca/v1 serving its Digby-Dart-1 multimodal reasoning model, and dedicated Canadian-owned GPU compute (Equinix KA1, Kamloops, BC) aimed at regulated, air-gapped and public-sector deployments under PIPEDA, Quebec Law 25 and OSFI E-23. Digby-Dart-1 is vendor-reported as a 1M-context model with structured tool calling and configurable reasoning effort that fits in 37.26 GiB native FP8 on a single H100 80GB or RTX PRO 6000, with server-side web search/fetch tools and a zero-data-retention policy. Pricing is CAD-denominated: $0.14 per 1M input and $0.70 per 1M output tokens (about $0.10/$0.50 USD), prompt-cache reads at $0.007 per 1M, web search at $0.011 CAD per search, and a $20 CAD welcome credit for new verified accounts. CQL also publishes open-weight quantizations and a speculative drafter on Hugging Face, and pitches its dedicated nodes around Canada's AI Compute Access Fund cost-sharing for qualifying Canadian SMEs. The benchmark results, bilingual neutrality audits, compliance posture and ACAF eligibility figures are vendor-reported and unverified.",
+  "resource_type": "provider",
+  "topics": [
+    "inference",
+    "cloud-infrastructure"
+  ],
+  "use_cases": [
+    "run-inference",
+    "host-models"
+  ],
+  "interfaces": [
+    "api"
+  ],
+  "technologies": [
+    "openai-api"
+  ],
+  "license": null,
+  "open_source": null,
+  "display_period": "providers",
+  "legacy_categories": [
+    "providers"
+  ],
+  "source": {
+    "channel": "providers",
+    "sharer": "thelaggingway"
+  },
+  "shared_on": "2026-12-15",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "skydive",
+  "title": "Skydive",
+  "canonical_url": "https://openai.com/index/meet-skydive/",
+  "brief": "Skydive is OpenAI's real-time computer-use interface in the ChatGPT desktop app for macOS: give typed or voice instructions and watch it see the screen and click, type and navigate through your apps, with an on-screen overlay that annotates what it is doing and lets you redirect it mid-task. It streams live video/audio to the model rather than screenshot loops, draws from existing ChatGPT/Codex usage limits, and can be stopped instantly via the overlay, Escape, or its keyboard shortcut.",
+  "caveat": "At launch it is limited to ChatGPT Pro users outside the EEA/UK/Switzerland and Business Premium users globally, on macOS only (Windows promised soon); the speed and OSWorld figures are vendor-reported and unverified, and usage is metered against plan allowances (e.g. a vendor-reported 5–25 hours/week depending on tier).",
+  "details": "Skydive is OpenAI's real-time computer-use interface, accessed through the ChatGPT desktop app for macOS (plus a Dock icon and keyboard shortcut): you give typed or voice instructions and watch it see the screen and click, type and navigate through your apps, with a screen overlay that draws annotations, circles elements it is explaining, and shows what it is about to do so you can give feedback or redirect it mid-task. Instead of the older screenshot loop it streams a live video feed of the desktop and a stream of audio tokens to the model — OpenAI states screen images/video and microphone audio are never stored or retained, though transcripts, summaries and action records may be kept if safety checks flag a concern — and it can be stopped immediately with the overlay stop button, double-Escape, or the session shortcut, pausing for review before actions like sending a message or permanently deleting files. OpenAI reports, vendor-reported and unverified, action response times 17x faster on the Default tier and 26x on Fastest versus its previous computer use, and OSWorld 2.1 tasks completing in around 2 minutes versus 11 at similar accuracy. At launch it rolls out to ChatGPT Pro users outside the EEA, UK and Switzerland and to Business Premium users globally, with Windows and the excluded regions promised later, and usage draws from existing ChatGPT/Codex allowances — vendor-reported equivalents of 5 hours/week (Pro 100 and Business Premium), 10 (Pro 200), 25 (Pro 500 Default) or 2.7 (Pro 500 Fastest) if the whole allowance went to Skydive.",
+  "resource_type": "tool",
+  "topics": [
+    "ai-agents",
+    "productivity"
+  ],
+  "use_cases": [
+    "automate-workflows",
+    "manage-agents"
+  ],
+  "interfaces": [
+    "desktop"
+  ],
+  "technologies": [],
+  "license": null,
+  "open_source": null,
+  "display_period": "10–17 Dec 2026",
+  "legacy_categories": [
+    "ai-tool"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "Felix"
+  },
+  "shared_on": "2026-12-15",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

@@ -179,11 +179,11 @@
   "filters": {},
   "expect_top1": null,
   "expect_top5": [
-   "sable",
+   "grad",
    "deeprelay"
   ],
   "expect_none": false,
-  "note": "re-reviewed 2026-11-14 against 454-record catalog: the three model-weights records it expected were removed under the no-models rule; Sable (bit-exact proof of committed weights) and DeepRelay (weights-verification results) are now the relevant hits"
+  "note": "re-reviewed 2026-12-15 against 534-record catalog: grad (imports Hugging Face datasets, trains and downloads LoRA adapter weights) legitimately enters the top 5 and displaces Sable; DeepRelay remains a relevant hit"
  },
  {
   "query": "vector graphics",
@@ -271,10 +271,13 @@
  {
   "query": "postgres",
   "filters": {},
-  "expect_top1": null,
-  "expect_top5": null,
-  "expect_none": true,
-  "note": "reviewed 2026-09-29 against 285-record catalog"
+  "expect_top1": "kyber",
+  "expect_top5": [
+   "kyber",
+   "grad"
+  ],
+  "expect_none": false,
+  "note": "re-reviewed 2026-12-16 against 541-record catalog: Kyber is a Postgres extension (live queries in Postgres), a legitimate top hit ahead of grad, whose self-hosting stack merely uses Postgres"
  },
  {
   "query": "cli",
@@ -457,14 +460,14 @@
   },
   "expect_top1": null,
   "expect_top5": [
+   "epsiloncode",
    "z-ai",
    "60db-token-factory",
    "anthropic-claude-haiku-5-5",
-   "baseten",
-   "fortytwo"
+   "baseten"
   ],
   "expect_none": false,
-  "note": "re-reviewed 2026-12-10 against 520-record catalog; new fortytwo (OpenAI-compatible swarm-inference API provider, added 10 Dec) legitimately ranks #5, shifting infron to #6"
+  "note": "re-reviewed 2026-12-14 against 530-record catalog; new epsiloncode (prepaid Claude/GPT/Gemini API-key provider for Claude Code, added 14 Dec) legitimately ranks #1 (tied with z-ai), shifting fortytwo to #6"
  },
  {
   "query": "benchmark",

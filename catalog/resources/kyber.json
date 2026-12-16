@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "kyber",
+  "title": "Kyber",
+  "canonical_url": "https://github.com/reylosql/kyber",
+  "brief": "Kyber is an open-source (MIT) Postgres extension that turns any deterministic SELECT — joins, aggregates, CTEs and window functions included — into a live query streaming Firebase-style added/changed/removed row diffs on every commit, with no polling, no LISTEN/NOTIFY triggers and no external sync engine. It runs inside vanilla Postgres 14–19, records the index ranges and row keys each query reads, decodes the WAL in-process to rerun only queries a commit can change, and reruns under each subscriber's role so row-level security still applies; subscribe over plain SQL from any driver or use the first-party kybersql TypeScript driver (product site: kybersql.com).",
+  "caveat": "Kyber is in preview (v0.1.1) and needs a C extension installed plus `wal_level = logical`, so managed Postgres hosts that block arbitrary extensions (RDS, Cloud SQL, Supabase, Neon) cannot run it yet — self-hosted or bring-your-own-container only; the latency/throughput comparisons against Convex, Neon and Supabase are vendor-reported and unverified.",
+  "details": "Kyber is an open-source (MIT) in-database reactivity engine for Postgres 14–19, from the Reylo team, that makes any deterministic SELECT — joins, aggregates, CTEs and window functions included — a live query streaming added/changed/removed row diffs on every commit, without polling, hand-written LISTEN/NOTIFY triggers, or an external sync/IVM server. The C extension records the B-tree index ranges and row keys each query reads during execution, decodes the write-ahead log in-process in a per-database background worker to skip unrelated commits, and reruns affected queries under each subscriber's role and session settings so row-level security policies apply on every rerun; eligible single-table queries take a delta path that probes changed rows by key. You can subscribe over plain SQL (kyber.subscribe()/kyber.next()) from any Postgres driver, or use the first-party kybersql TypeScript driver, a postgres.js drop-in adding typed .watch() streams, local row state and replica routing; installs are via Docker images per Postgres major version, PGXN, Debian packages or a source build, and Postgres 14–18 need wal_level = logical plus a restart. It is in preview at v0.1.1 and, because it is a C extension, cannot run on managed hosts that block arbitrary extensions (RDS, Cloud SQL, Supabase, Neon) — self-hosted or bring-your-own-container only for now. The site's latency and throughput comparisons against Convex, Neon Realtime and Supabase Realtime (vendor-reported figures such as 2.01 ms write-to-update latency) are vendor-reported and unverified; see kybersql.com for docs, benchmarks and the design whitepaper.",
+  "resource_type": "repository",
+  "topics": [
+    "databases",
+    "backend",
+    "developer-tools"
+  ],
+  "use_cases": [
+    "operate-databases",
+    "build-interfaces"
+  ],
+  "interfaces": [
+    "api"
+  ],
+  "technologies": [
+    "postgres",
+    "typescript",
+    "docker",
+    "node-js"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "10–17 Dec 2026",
+  "legacy_categories": [
+    "dev-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo"
+  },
+  "shared_on": "2026-12-16",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

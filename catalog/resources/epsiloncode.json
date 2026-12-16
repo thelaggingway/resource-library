@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "epsiloncode",
+  "title": "EpsilonCode",
+  "canonical_url": "https://epsiloncode.eu/",
+  "brief": "EpsilonCode sells prepaid 30-day plans (from 40 PLN, no subscription or auto-renewal) for one API key covering Claude, GPT and Gemini models, used in Claude Code (terminal, VS Code or desktop) or its own optional EpsilonCLI. Plans carry a monthly dollar-denominated usage limit at API prices plus a separate \"Ultra\" pool for blocked or errored requests, with slower queue-last \"-slow\" models available once the normal limit runs out on higher tiers.",
+  "caveat": "The headline limits (e.g. a vendor-reported $6,000 monthly limit on the 80 PLN Pro plan) and the claim that models come straight from vendor APIs rather than scraped accounts are vendor-reported and unverified; the sharer warned it must be used through Claude Code or the account gets \"nuked\" and speculated it may be abusing startup credits. Pricing is in PLN, login is via Discord, and the site states there are no refunds.",
+  "details": "EpsilonCode is a prepaid inference gateway aimed at Claude Code users: log in with Discord, pick a 30-day plan priced in PLN, create a key, and point Claude Code (CLI, VS Code or desktop) or the optional EpsilonCLI terminal agent at it for Claude, GPT and Gemini models under one key. The live page lists 12 models from three vendors — Claude Fable 5.1/5, Opus 5.5/5/4.8, Sonnet 5.5 and Haiku 5.5, GPT-6 Astra and GPT-6.1 Sol, and Gemini 4 argon, plus queue-last \"-slow\" variants — with model availability gated by plan tier. Pricing at check time (PLN, VAT included where applicable): Lite 40 PLN/30 days with a vendor-reported $1,000 monthly usage limit at API prices, Pro 80 PLN with $6,000, Max x3 140 PLN with $15,000, and Max x5 220 PLN with $30,000; each plan also has a separate monthly \"Ultra\" dollar pool ($10–$55) consumed by Secure Guard blocks, model errors or manipulation attempts, and a 55 PLN top-up buys $15 more Ultra. Limits reset on the 1st of the month (02:00 Warsaw time), plans do not auto-renew, and once the normal limit is exhausted higher tiers can keep working on the slower one-at-a-time \"-slow\" models at 200k context. All limit and value figures, the \"332+ customers\" claim, and the assertion that models come straight from vendor APIs rather than scraped Claude Code/Kiro accounts are vendor-reported and unverified; the Discord sharer warned it must be used through Claude Code or the account gets \"nuked\" and speculated it may be abusing startup credits. The site states there are no refunds and that prices and the model list may change without notice.",
+  "resource_type": "provider",
+  "topics": [
+    "inference",
+    "ai-agents"
+  ],
+  "use_cases": [
+    "run-inference",
+    "generate-code"
+  ],
+  "interfaces": [
+    "api",
+    "cli"
+  ],
+  "technologies": [
+    "anthropic-api",
+    "openai-api",
+    "claude-code"
+  ],
+  "license": null,
+  "open_source": null,
+  "display_period": "providers",
+  "legacy_categories": [
+    "providers"
+  ],
+  "source": {
+    "channel": "providers",
+    "sharer": "one_phantomic"
+  },
+  "shared_on": "2026-12-14",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

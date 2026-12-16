@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "id": "hotd0g",
+  "title": "hotd0g",
+  "canonical_url": "https://github.com/lostfnm/hotd0g",
+  "brief": "hotd0g is a security researcher's write-up and PoC for an iOS sandbox escape affecting iOS 15.0 to 27.3 (RC): a missing access check in siriactionsd's bookmark-resolution XPC method lets an app forge FileProvider bookmark identifiers, chained with a PhotosFileProvider path traversal to read and write other apps' containers and mobile-owned files (excluding Keychain, TCC and live Health data). The README walks through the bug, the escalation chain, and the disclosure timeline in detail.",
+  "caveat": "At publication this was an unpatched 0-day released after the author says Apple left their July 2026 report unaddressed for five months — treat the affected-version and impact claims as author-reported, and only run the PoC on your own devices.",
+  "details": "hotd0g is a GPL-3.0 security research repository — a detailed write-up plus a proof-of-concept directory — for an iOS sandbox escape the author reports affects iOS 15.0 through 27.3 (RC). The core bug is in siriactionsd, the Shortcuts daemon: its VoiceShortcuts XPC resolveBookmarkData method resolves caller-supplied bookmark data without the allowFileBookmarksAccess check its sibling methods perform, and the FileProvider identifier inside a bookmark (provider/domain/item) is not integrity-checked on that path, so an app can forge identifiers pointing at other providers. Chaining that with a path traversal in PhotosFileProvider gives read/write access to other apps' containers under /private/var/mobile/Containers and /private/var/mobile/Media, and a LocalStorage inode variant reaches /private/var/mobile/Library, excluding Keychain, TCC and live Health data. The author says they reported the vulnerability to Apple on 24 July 2026 and released it as a 0-day five months later after the report stalled and a Fall 2026 fix estimate disappeared, forfeiting any bounty. Affected-version and impact claims are author-reported; only run the PoC on devices you own.",
+  "resource_type": "repository",
+  "topics": [
+    "security"
+  ],
+  "use_cases": [
+    "learn-technique"
+  ],
+  "interfaces": [],
+  "technologies": [],
+  "license": null,
+  "open_source": null,
+  "display_period": "10–17 Dec 2026",
+  "legacy_categories": [
+    "dev-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo"
+  },
+  "shared_on": "2026-12-16",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

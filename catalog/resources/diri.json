@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "diri",
+  "title": "Diri",
+  "canonical_url": "https://github.com/cristicretu/diri",
+  "brief": "Diri is a free, open source (AGPL-3.0) native app — rebuilt in Odin + Metal for 2.0 — that runs the real Claude Code, Codex, Gemini and 18 other coding agents on your own accounts in one workspace that opens in a vendor-reported 80 ms. Agents run in real terminals or Diri chats beside each other, can be group-chatted and tiled on a live canvas for subagent orchestration, work in separate Git worktrees or over SSH, can use Mac apps and the web in the background, and can be approved or steered from a new iPhone app over your own Tailscale network.",
+  "caveat": "Diri ships no model access — you install each agent CLI and use your own accounts and billing — and it is a young, fast-moving project whose 2.0 release is a from-scratch rewrite; the launch-speed and feature claims are vendor-reported and unverified.",
+  "details": "Diri is a free, open source (AGPL-3.0) native workspace for coding agents, rebuilt in Odin with a 120 Hz Metal UI for the 2.0 release, that runs the real Claude Code, Codex, Gemini and 18 other agents (including Cursor, Copilot, OpenCode, Pi and Amp) on your own installed CLIs, accounts and billing — it ships no model access and needs no Diri account or hosted relay. Agents run in real terminals or Diri's own chats (where you can @-mention another agent for a second opinion), sessions can be pinched into tiles on a live canvas for subagent orchestration, one agent can start and check other agents, and each task can get its own Git worktree with diffs reviewed beside the session, or move to a server over SSH. It also does background computer use in web and Mac apps without stealing focus (watching and scrubbing back through each step), scheduled or event-triggered runs from Slack, GitHub, Linear, Sentry or Vercel including waking a sleeping Mac, shared notes agents can tick off, and full-history search across chats and terminals, with sessions surviving app quit or update. A new iPhone app (iOS 17+, TestFlight beta) can approve commands, reply, or start work, talking to the Mac over your own Tailscale network; installs are a macOS 14+ DMG or Homebrew cask, with Linux and Windows builds from the same releases. The vendor-reported 80 ms launch and other feature claims are vendor-reported and unverified, and 2.0 is a from-scratch rewrite of a young project, so expect fast-moving edges.",
+  "resource_type": "repository",
+  "topics": [
+    "ai-agents",
+    "developer-tools"
+  ],
+  "use_cases": [
+    "manage-agents",
+    "generate-code"
+  ],
+  "interfaces": [
+    "desktop",
+    "cli"
+  ],
+  "technologies": [
+    "claude-code"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "10–17 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo"
+  },
+  "shared_on": "2026-12-15",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}
