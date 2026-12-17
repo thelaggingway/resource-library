@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "id": "koi-compute",
+  "title": "Koi Compute",
+  "canonical_url": "https://koicompute.co/stream",
+  "brief": "Koi Compute's Stream is an OpenAI-compatible API for open models paid per token from the same prepaid credit as its GPUs: point any OpenAI or Anthropic SDK (or Claude Code/Cursor) at api.koicompute.co/v1, with streaming, tool calls and JSON output on the models marked for them. The live price list (also at GET /v1/models with no key) runs from DeepSeek V4.1 Flash at $0.02/$0.12 per 1M input/output tokens with $0.001 cached reads up to Kimi K3.1 Pro at $0.40/$2.00, and Koi says it records only model, token counts and cost, never prompts or replies.",
+  "caveat": "Prices and tokens-per-second figures are vendor-reported and unverified, access runs on prepaid credit shared with GPU rental, and the no-prompt-retention claim is the vendor's own.",
+  "details": "Koi Compute's Stream is an OpenAI-compatible inference API for open models, paid per token from the same prepaid credit as Koi's GPU rentals: create a key in the console, add credit, and point an OpenAI or Anthropic SDK — or Claude Code, Cursor and similar tools — at https://api.koicompute.co/v1, with streaming, tool calls and JSON output supported on the models marked for them. The public price list, also served live at GET /v1/models with no API key, is vendor-reported in USD per 1M tokens: DeepSeek V4.1 Flash 1214 at $0.02 input / $0.001 cached / $0.12 output (vendor-reported 251 tokens/sec, 1M context), GLM-5.3-Flash at $0.04/$0.008/$0.15, GLM-5.3 at $0.13/$0.03/$0.48, GLM-5.4 at $0.30/$0.06/$1.00, and Kimi K3.1 Pro at $0.40/$0.08/$2.00. The console shows per-request cost, Koi says it records only which model, how many tokens and what it cost — never prompts or replies — and if you outgrow per-token serving, a vLLM template serves a model on your own rented GPU behind the same API, billed per second. All prices, speeds and privacy claims are vendor-reported and unverified.",
+  "resource_type": "provider",
+  "topics": [
+    "inference"
+  ],
+  "use_cases": [
+    "run-inference"
+  ],
+  "interfaces": [
+    "api",
+    "web"
+  ],
+  "technologies": [
+    "openai-api"
+  ],
+  "license": null,
+  "open_source": null,
+  "display_period": "providers",
+  "legacy_categories": [
+    "providers"
+  ],
+  "source": {
+    "channel": "providers",
+    "sharer": "Febryan | フェブリアン"
+  },
+  "shared_on": "2026-12-16",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

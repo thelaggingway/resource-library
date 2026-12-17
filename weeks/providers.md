@@ -1,6 +1,6 @@
 # Inference providers — curated from CheapInfra #providers
 
-142 curated providers, with briefs.
+143 curated providers, with briefs.
 
 ## Isoquant
 - URL: https://isoquant.ai/
@@ -397,6 +397,12 @@
 - Shared by: thelaggingway (16 Dec)
 - Categories: providers
 - Brief: Sail is a serverless open-model inference provider priced per token, with three service tiers trading speed for cost — Default (50–100 TPS), Balanced (30–50 TPS) and Flex (10–20 TPS, for background/agent work) — across DeepSeek V4.1 Flash checkpoints, Kimi K3/K3.1 Pro, GLM-5.3, Gemma 4 and other open models, plus automatic prompt caching with a 1-hour TTL. Flex-tier DeepSeek V4.1 Flash is $0.05/$0.15 per 1M input/output tokens with free cache reads; Sail also offers LoRA fine-tune serving, Reserved TPM, and usage-billed Sailbox sandboxes.
+
+## Koi Compute
+- URL: https://koicompute.co/stream
+- Shared by: Febryan | フェブリアン (16 Dec)
+- Categories: providers
+- Brief: Koi Compute's Stream is an OpenAI-compatible API for open models paid per token from the same prepaid credit as its GPUs: point any OpenAI or Anthropic SDK (or Claude Code/Cursor) at api.koicompute.co/v1, with streaming, tool calls and JSON output on the models marked for them. The live price list (also at GET /v1/models with no key) runs from DeepSeek V4.1 Flash at $0.02/$0.12 per 1M input/output tokens with $0.001 cached reads up to Kimi K3.1 Pro at $0.40/$2.00, and Koi says it records only model, token counts and cost, never prompts or replies.
 
 ## Prism Inference
 - URL: https://prisminference.com/pricing

@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "lachesis",
+  "title": "Lachesis",
+  "canonical_url": "https://github.com/builtin-pb/Lachesis",
+  "brief": "Lachesis is an open-source (Apache-2.0) formal model of NVIDIA's PTX — the language every NVIDIA GPU kernel compiles to — written in Lean 4, against which kernels can be proved race-free, fault-free, deadlock-free and correct within an explicit floating-point error bound for every launch their theorem allows. The repo carries proofs for five production kernels (including FlashAttention-4's Blackwell forward pass), validates the model against more than 1,600 hardware litmus tests run on A100, H200 and B300 GPUs, and the team reports finding 26 bugs in kernels and libraries such as FBGEMM and CUTLASS along the way.",
+  "caveat": "Proofs hold only inside the PTX model and its parser (plus Lean's compiler), some kernels needed small edits such as added fences, and the bug counts and proof claims are author-reported; building re-checks every proof but takes about half an hour on a many-core machine with 64 GB of memory.",
+  "details": "Lachesis is a formal model of NVIDIA PTX written in Lean 4 (Apache-2.0, except production kernels and some hardware-test sources), defining exactly what PTX instructions may do so kernels can be proved safe for every launch their theorem allows: no data races, no undefined behaviour such as out-of-bounds accesses, no hangs under fair scheduling, and for several kernels every output within a proven floating-point error bound. The repository proves the compiler-emitted PTX for one build each of five production kernels — FlashAttention-4's Blackwell forward pass (also deterministic and batch-invariant), its causal persistent-blocks variant, TransformerEngine's FusedAdam, SealKV's split-attention merge, and FlashInfer's DeepSeek-V3 expert router — with some kernels needing small edits such as added fences, documented per kernel. To ground the model, the team ran more than 1,600 small litmus programs on A100, H200 and B300 GPUs and checked the model never rules out observed behaviour (with two documented exceptions: compiler multiply-add fusion, which it flags, and one load-buffering fault gap); the model itself is about 1,900 lines of Lean. Building with elan re-checks every proof in about half an hour on a many-core machine with 64 GB of memory. The reported 26 kernel/library bugs and 13 NVIDIA reports are author-reported and unverified.",
+  "resource_type": "repository",
+  "topics": [
+    "developer-tools",
+    "testing"
+  ],
+  "use_cases": [
+    "test-software"
+  ],
+  "interfaces": [
+    "cli"
+  ],
+  "technologies": [],
+  "license": null,
+  "open_source": true,
+  "display_period": "10–17 Dec 2026",
+  "legacy_categories": [
+    "dev-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo"
+  },
+  "shared_on": "2026-12-16",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

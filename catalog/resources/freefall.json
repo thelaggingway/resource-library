@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "freefall",
+  "title": "freefall",
+  "canonical_url": "https://github.com/walidboulanouar/freefall",
+  "brief": "freefall is an open-source (MIT) voice-and-screen computer-use agent for macOS (Windows and Linux in preview) that works with any model — OpenAI, Anthropic, Gemini, OpenRouter, a local server, or your ChatGPT plan via the Codex CLI — streaming your screen and voice, acting while you are still talking, and handing quick judgments to a fast decision model so the big model only plans. It ships a native menu-bar app with push-to-talk, dry-run/background/drive/guide modes, a safety gate that asks before sending, deleting, paying or entering passwords, and an MCP server so other agents can watch the screen and send commands through the same gate.",
+  "caveat": "It needs Screen Recording, Accessibility and Input Monitoring permissions and streams screen frames and voice to whichever model provider you pick (a local Whisper option keeps speech on-device); the macOS build is not signed with an Apple Developer ID yet, and the \"#1 Skydive alternative\" framing is the author's own.",
+  "details": "freefall is an open-source (MIT) voice-and-screen computer-use agent, primarily a native macOS 14+ menu-bar app for Apple silicon with Windows MSI and Linux AppImage previews, that works with any model: OpenAI, Anthropic, Gemini, OpenRouter, Ollama/LM Studio/vLLM or any OpenAI-compatible server, realtime and computer-use models, or a ChatGPT plan through the Codex CLI with no API key. It streams change-gated screen frames and voice, starts acting while you are still talking, routes quick judgments to a fast decision model while the big model plans one command per line (click, type, scroll, drag, open app), and passes every command through a safety gate — dry-run by default from the CLI, asking before sending, deleting, paying or entering passwords, pausing when you touch mouse or keyboard, and stopping on Esc twice. Input modes include push-to-talk, background operation inside another app, full drive, and guide-only pointing; instant commands like scroll and click run with no model call, a scripted demo needs no key, and an MCP server lets Claude Code, Codex or Cursor watch the screen and send commands through the same gate. Voice can stay on-device with a local Whisper server, but screen frames and text go to whichever provider you configure; the macOS build is not yet signed with an Apple Developer ID, and capability and speed claims are author-reported and unverified.",
+  "resource_type": "repository",
+  "topics": [
+    "ai-agents",
+    "app-development"
+  ],
+  "use_cases": [
+    "automate-workflows"
+  ],
+  "interfaces": [
+    "desktop",
+    "cli",
+    "mcp"
+  ],
+  "technologies": [
+    "mcp-protocol"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "10–17 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo"
+  },
+  "shared_on": "2026-12-16",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

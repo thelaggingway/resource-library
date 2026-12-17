@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "altitude",
+  "title": "Altitude",
+  "canonical_url": "https://github.com/carbongotfound/altitude",
+  "brief": "Altitude is an open-source (Apache-2.0), local-first computer-use assistant for macOS: press a shortcut, say or type what you want, and it sees your screen, moves its own cursor, clicks, types, and draws arrows and checklists over your apps, with Whisper speech recognition and Kokoro spoken replies running on your Mac. It works with your Claude Code or Codex subscription (no API key), local models via Ollama/LM Studio/llama.cpp/MLX, or any OpenAI-compatible API, remembers preferences rather than conversation history, and never types into password fields.",
+  "caveat": "It is not notarized by Apple, so first launch needs the Privacy & Security \"Open Anyway\" step, and it needs Screen Recording plus Accessibility permissions to act; it is a very young project (created 15 Dec 2026) and its demo claims are author-reported.",
+  "details": "Altitude is an open-source (Apache-2.0), local-first computer-use assistant for macOS 14+ (universal binary), installed via DMG or a Homebrew tap. Press Option-Space and say or type a request; Altitude screenshots the display your pointer is on, moves its own cursor, clicks, types, arranges windows, draws arrows and checklists, and can steer or loop on long tasks, checking the screen after each action. Speech recognition (Whisper, several model sizes) and optional Kokoro spoken replies run on your Mac, only the newest 1024px screenshot is sent to the model, and sessions are forgotten on close — only remembered preferences persist, listed in Settings where you can delete them. The model can be your Claude Code CLI (default) or Codex CLI subscription with the CLI's own tools disabled, a local vision model via Ollama/LM Studio/llama.cpp/MLX, or a hosted OpenAI-compatible/Anthropic/Gemini/OpenRouter/Groq API with keys in the Keychain; it never types into password fields. It is not notarized by Apple (first launch needs Open Anyway), needs Screen Recording and Accessibility permissions to act, and is a very young project whose demo and efficiency claims are author-reported and unverified.",
+  "resource_type": "repository",
+  "topics": [
+    "ai-agents",
+    "app-development"
+  ],
+  "use_cases": [
+    "automate-workflows"
+  ],
+  "interfaces": [
+    "desktop"
+  ],
+  "technologies": [
+    "claude-code",
+    "ollama"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "10–17 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo"
+  },
+  "shared_on": "2026-12-16",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

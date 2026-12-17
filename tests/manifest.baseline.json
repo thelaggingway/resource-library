@@ -1,12 +1,12 @@
 {
  "baseline_commit": "scripts/regen.py",
  "generated_sha256": {
-  "CHANGELOG.md": "f4b77444db48faf56bfa68b9df6f005aebbd31c7cc98551b2472ac0a42aeb114",
-  "data.json": "3edbcecb891c9fd1f8482a6e78eae4384bfdd70530a930bccd4d9d4ba527efe2",
-  "feed.xml": "be6059146194262e0bee0a6eb5b99a7ff81fe2eac0ca6ead975b324db7b1441e",
-  "index.html": "97f910066636a1ca20a9d08ccc321a6964431cf6f2499723c7ccf658d133e101",
-  "llms.txt": "e3d23d7bb9bfa74904f7e89256da56be232e5c52a08a85509bb286a7623f15f5",
-  "og-image.png": "b6d98324a2819e29842382f7359dbddc1a2dded855820905ee8bd55ab740e764",
+  "CHANGELOG.md": "a4e4094b0b5ef1df48c88eaf3a994901e1fd3b4ba406cd8efff91940ab524851",
+  "data.json": "eaa4dbf321c12a04fce0e318637f3a63da732596e81022b57bb709815780b78a",
+  "feed.xml": "58a70976b944656e2db0ff6768b8fd1ce1fac2e7dfb4ec7f4c50ee54df66b325",
+  "index.html": "767f5a3c3adfe25396678c9d6c580f37b57261a69f324b4f312daf9a91373559",
+  "llms.txt": "daaf27a5ca64a1c7fe6f7b3f50b518a1e4528d90a13eb804778096838319f636",
+  "og-image.png": "14029bae9d69452875bb4ff21ea35f436bf0ce652f87ce6d89fa7a9de9efb10f",
   "robots.txt": "b2834e28a8a876d4adf4d27806f0ac783dc0f6617aaf32dd42e9f5453a0ac56e",
   "sitemap.xml": "8c6e0387984a19b71bcb0cbaa5cd498917ab28511c847a5b35efe7fa66676aea",
   "weeks/2026-06-04_to_2026-06-10.md": "f17652a5eb159df59ced4eeb8cc4e1704e99ee37c8202da73c2c78fa8635de15",
@@ -36,8 +36,8 @@
   "weeks/2026-11-19_to_2026-11-26.md": "dca15c94506faffca95ee389ab03b41123e1b4c6732fd2453ba5bb04f7486ef7",
   "weeks/2026-11-26_to_2026-12-03.md": "71eaa795f6f45791109bfbd21e710e0fe4593dbbbdddb26990dd7c8d17820251",
   "weeks/2026-12-03_to_2026-12-10.md": "f21e8755360623026ba69cca4ead7da614a3f5e52daaf639e3af75a84c72e393",
-  "weeks/2026-12-10_to_2026-12-17.md": "64b294f5a8f5cb52d34432aa07e27ad5a60d0787cf7734d910be9a0ab225164a",
-  "weeks/providers.md": "a680a2501d7d53e9edb61782fdce7bc964abbd30d5581c1b3f0dd16827c55409"
+  "weeks/2026-12-10_to_2026-12-17.md": "130817899d18a1a7bc93161eb47197e35d21463a7a6103c79dc34e371acaa467",
+  "weeks/providers.md": "d210544568039b0f108d6c3e81b8e5678c5be4268d14fb47efbaf498fbd0fafe"
  },
  "inventory": {
   "categories": [
@@ -48,13 +48,13 @@
    "providers",
    "web-app"
   ],
-  "https_urls": 541,
-  "nonempty_warnings": 204,
-  "providers": 142,
-  "share_tech": 399,
-  "total": 541,
-  "unique_ids": 541,
-  "unique_urls": 541
+  "https_urls": 551,
+  "nonempty_warnings": 214,
+  "providers": 143,
+  "share_tech": 408,
+  "total": 551,
+  "unique_ids": 551,
+  "unique_urls": 551
  },
  "ordered_ids": [
   "railway-changelog-0309-free-vms-without-an-account",
@@ -320,6 +320,16 @@
   "canada-quant-labs",
   "malibu",
   "sail-research",
+  "intel-texture-set-neural-compression-tsnc",
+  "lachesis",
+  "freefall",
+  "opensky",
+  "altitude",
+  "localdive",
+  "indra-ocr",
+  "tastelab",
+  "talos-engine",
+  "koi-compute",
   "annnimate",
   "hyperiux",
   "vanta-ui",

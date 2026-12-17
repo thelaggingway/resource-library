@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "id": "intel-texture-set-neural-compression-tsnc",
+  "title": "Intel Texture Set Neural Compression (TSNC)",
+  "canonical_url": "https://www.intel.com/content/www/us/en/developer/topic-technology/gamedev/tsnc.html",
+  "brief": "Intel's open-source Texture Set Neural Compression SDK compresses a whole PBR material set jointly instead of map by map: it encodes the correlated channels into a compact latent representation plus a small MLP that the application evaluates at runtime to reconstruct them, with a GUI editor, CLI encoder/decoder/dump tools, and C/C++ plus HLSL decompression APIs. Intel's example shrinks three 4096×4096 textures from 192 MB uncompressed (40 MB with BCn block compression) to 20 MB at the High preset or 10.63 MB at Low, and the decoder runs on any D3D12 GPU with Shader Model 6.2, with matrix-hardware acceleration via the DirectX 12 Linear Algebra API where available.",
+  "caveat": "The 18x figure is versus uncompressed textures in Intel's own single test case (about 3.8x versus standard BCn at the Low preset) and is vendor-reported and unverified; compression is lossy, build scripts currently target Windows/D3D12, and Intel lists a known issue with lower output quality when training on AMD GPUs.",
+  "details": "Intel Texture Set Neural Compression (TSNC) is an open-source SDK for real-time rendering that compresses an entire PBR material set jointly rather than each map separately, exploiting correlations across base color, normal, roughness, metalness and ambient-occlusion channels. A texture set is encoded into a compact latent representation stored in BC1 format plus a small multi-layer perceptron, which the application evaluates at runtime to reconstruct the required channels; the toolkit includes a GUI editor for building and inspecting bundles, tsnc_encoder/tsnc_decoder/tsnc_dump command-line tools, C/C++ compression and decompression APIs, and an HLSL library for decompressing directly in a shader. In Intel's published example (vendor-reported, one test case), three 4096x4096 textures shrink from 192 MB uncompressed and 40 MB with BC7+BC5+BC1 block compression to 20 MB at the High preset (9.6x) or 10.63 MB at Low (18.06x versus uncompressed, about 3.8x versus BCn), compressed on an Intel Core Ultra 9 285K. Decompression works on virtually any D3D12 device with Shader Model 6.2 via a fused-multiply-add fallback, with matrix-hardware acceleration through the DirectX 12 Linear Algebra API (Shader Model 6.10, Agility SDK 1.621) validated by Intel on Arc B-series, GeForce RTX 4000/5000 and Radeon RX 9000 GPUs. Compression is lossy and should be judged in the final lit scene; current build scripts target Windows 11/D3D12 despite cross-platform billing, and Intel lists a known issue where training on AMD GPUs produces lower-quality output. All size and quality figures are vendor-reported and unverified.",
+  "resource_type": "tool",
+  "topics": [
+    "developer-tools"
+  ],
+  "use_cases": [
+    "create-media"
+  ],
+  "interfaces": [
+    "cli",
+    "desktop"
+  ],
+  "technologies": [],
+  "license": null,
+  "open_source": true,
+  "display_period": "10–17 Dec 2026",
+  "legacy_categories": [
+    "dev-tool"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo"
+  },
+  "shared_on": "2026-12-16",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}
