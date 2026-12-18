@@ -1,14 +1,14 @@
 {
  "baseline_commit": "scripts/regen.py",
  "generated_sha256": {
-  "CHANGELOG.md": "a4e4094b0b5ef1df48c88eaf3a994901e1fd3b4ba406cd8efff91940ab524851",
-  "data.json": "eaa4dbf321c12a04fce0e318637f3a63da732596e81022b57bb709815780b78a",
-  "feed.xml": "58a70976b944656e2db0ff6768b8fd1ce1fac2e7dfb4ec7f4c50ee54df66b325",
-  "index.html": "767f5a3c3adfe25396678c9d6c580f37b57261a69f324b4f312daf9a91373559",
-  "llms.txt": "daaf27a5ca64a1c7fe6f7b3f50b518a1e4528d90a13eb804778096838319f636",
-  "og-image.png": "14029bae9d69452875bb4ff21ea35f436bf0ce652f87ce6d89fa7a9de9efb10f",
+  "CHANGELOG.md": "977f989a6d0ccfc67a72e2dd44c596110eb7cddbdd02b0ecb9d18fad5387781d",
+  "data.json": "9991ccbc3b060980db7e2c8401cb3a7abcc78d9b89248b8b8d4adc5431174ddc",
+  "feed.xml": "6287705fd72d948ddafc9c022d0d98a573f73fa3199c35ef13f0e8a0a7afb7ce",
+  "index.html": "95ed69515a036fca7dbaeb56dfe3adc48f0665a33f79927f6ddbc38298cf6a65",
+  "llms.txt": "e5730bc2855ffde709ce5d89092d4256decfc1e90bf58c60980669323ff3b310",
+  "og-image.png": "19edd67929d8524e734d34c03d88a2ed7bb08ad131b9da0e997ae49459d8ebfc",
   "robots.txt": "b2834e28a8a876d4adf4d27806f0ac783dc0f6617aaf32dd42e9f5453a0ac56e",
-  "sitemap.xml": "8c6e0387984a19b71bcb0cbaa5cd498917ab28511c847a5b35efe7fa66676aea",
+  "sitemap.xml": "1bf209db5e46ea5acf859f5eac3173c442846006f49c4e3b0ca45bc090fc578b",
   "weeks/2026-06-04_to_2026-06-10.md": "f17652a5eb159df59ced4eeb8cc4e1704e99ee37c8202da73c2c78fa8635de15",
   "weeks/2026-06-11_to_2026-06-17.md": "898c793b7587c0d89e3aa12d6f70a0b1c864f65016c3941a1f0183cf7aebbe99",
   "weeks/2026-06-18_to_2026-06-24.md": "7e9d9cd53a38a0fb7719b0df782b0914782d2fc505dfd1084fa99ae17f1d2b92",
@@ -37,6 +37,7 @@
   "weeks/2026-11-26_to_2026-12-03.md": "71eaa795f6f45791109bfbd21e710e0fe4593dbbbdddb26990dd7c8d17820251",
   "weeks/2026-12-03_to_2026-12-10.md": "f21e8755360623026ba69cca4ead7da614a3f5e52daaf639e3af75a84c72e393",
   "weeks/2026-12-10_to_2026-12-17.md": "130817899d18a1a7bc93161eb47197e35d21463a7a6103c79dc34e371acaa467",
+  "weeks/2026-12-17_to_2026-12-24.md": "82efed738b9e6a01d53b234655592a58ef61cd3dc29acbd57f51f99d85cd2a4d",
   "weeks/providers.md": "d210544568039b0f108d6c3e81b8e5678c5be4268d14fb47efbaf498fbd0fafe"
  },
  "inventory": {
@@ -48,13 +49,13 @@
    "providers",
    "web-app"
   ],
-  "https_urls": 551,
-  "nonempty_warnings": 214,
+  "https_urls": 558,
+  "nonempty_warnings": 221,
   "providers": 143,
-  "share_tech": 408,
-  "total": 551,
-  "unique_ids": 551,
-  "unique_urls": 551
+  "share_tech": 415,
+  "total": 558,
+  "unique_ids": 558,
+  "unique_urls": 558
  },
  "ordered_ids": [
   "railway-changelog-0309-free-vms-without-an-account",
@@ -330,6 +331,13 @@
   "tastelab",
   "talos-engine",
   "koi-compute",
+  "anthropic-sdk-for-rust",
+  "origami-studio",
+  "humanoit",
+  "cinetic",
+  "jevdrive",
+  "graphiti",
+  "elyx",
   "annnimate",
   "hyperiux",
   "vanta-ui",

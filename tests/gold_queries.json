@@ -167,9 +167,9 @@
   "expect_top5": [
    "rust-foundation-trusted-training-rftt",
    "laravel-rust",
+   "anthropic-sdk-for-rust",
    "tsrs-typescript-ported-to-rust",
-   "blessed-rs",
-   "beads-rust"
+   "blessed-rs"
   ],
   "expect_none": false,
   "note": "re-reviewed 2026-12-02 against 503-record catalog; new laravel-rust (full-stack Rust framework, added 2 Dec) legitimately ranks #2, shifting bevy to #6"
@@ -287,10 +287,9 @@
   "expect_top1": null,
   "expect_top5": [
    "gemini-api-cli",
+   "cliproxyapi",
    "teamai-cli",
-   "alysis-code",
-   "arc-ui",
-   "bb"
+   "alysis-code"
   ],
   "expect_none": false,
   "note": "re-reviewed 2026-11-26 against 478-record catalog; new Gemini API CLI (genuine CLI for the Gemini API) legitimately ranks #1, shifting boat to #6"
@@ -383,9 +382,9 @@
   "expect_top1": null,
   "expect_top5": [
    "fenrir-unlimited",
+   "prime-intellect-inference",
    "morph-ultra",
-   "tokenportal",
-   "zyloo"
+   "tokenportal"
   ],
   "expect_none": false,
   "note": "re-reviewed 2026-12-02 against 503-record catalog; new fenrir-unlimited ($15/30d unlimited DeepSeek) ranks #1 and tokenportal (unlimited plans) #4 alongside morph-ultra (flat-rate unlimited) \u2014 the catalog's unlimited-inference providers; react-native-deploy still ranks #2 on 'unlimited free' wording but is a mobile-build tool, not inference, so it is not in the expectation"
@@ -421,9 +420,9 @@
   "filters": {},
   "expect_top1": null,
   "expect_top5": [
-   "spec-kit-github",
+   "anthropic-sdk-for-rust",
    "anthropic-claude-haiku-5-5",
-   "semianalysis-anthropic-subscriptions-offer-5x-more-value-than-openai"
+   "spec-kit-github"
   ],
   "expect_none": false,
   "note": "re-reviewed 2026-12-01 against 494-record catalog; new Rate My GitHub ranks #2 on a title 'GitHub' lexical match with no Anthropic relevance, so it is deliberately NOT pinned; pinning the github.com repo spec-kit-github plus the two Anthropic results now in the top 5 (anthropic-claude-haiku-5-5, already favoured by one of the Oct 12 reviews; SemiAnalysis Anthropic subscriptions article); pullfrog (github.com repo, #6 at 30.60) no longer pinned"

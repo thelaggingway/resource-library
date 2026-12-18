@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "humanoit",
+  "title": "Humanoit",
+  "canonical_url": "https://github.com/azakhary/humanoit",
+  "brief": "Humanoit is an open-source (MIT) 3D character editor that runs in a desktop browser tab, bringing MetaHuman-style body/face sculpting (down to iris, teeth and hands), Ornatrix-style strand hair grooming, and Marvelous Designer-style 2D-pattern garment design with cloth simulation into one Three.js workspace. You shape, dress, pose and animate one character in one project, then export a rigged GLB, an animation-rig GLB, an OBJ, measurements CSV or a viewport PNG, with an MCP guide for connecting an AI assistant.",
+  "caveat": "The local Humanoit Companion helper is required even for the first character (Node.js 22.12+, first setup downloads up to about 186 MB), it runs only in desktop Chrome/Edge, and only Humanoit's own code/docs are MIT — bundled third-party assets and character files keep their own terms, so check them before sharing exports.",
+  "details": "Humanoit is an open-source 3D character editor by Avetis Zakharyan that runs in a desktop Chrome or Edge tab, combining three workflows that usually live in separate commercial tools: MetaHuman Creator-style body and face sculpting (proportions, face landmarks and expressions, iris, teeth and hands), Ornatrix-style strand-based hair grooming (choose a hairstyle, edit locks, tint strands), and Marvelous Designer-style garment design (draw 2D pattern panels, sew them together, simulate cloth drape, then change the character's proportions and check the fit again). It is built with Three.js, poses and animates characters (an animation library, hand posing, voice-to-face per the announcement), and exports an editable .humanoit project, a rigged GLB in the current pose, an animation-rig GLB with clips, an OBJ surface model, a measurements CSV, or a PNG viewport image; an MCP guide covers connecting an AI assistant, and there is a clothing skill in the repo. Running it locally needs Node.js 22.12 or newer (npm ci, npm run dev, open localhost:5848/editor) and the Humanoit Companion helper is required even for the first character: it prepares character files on your computer and runs optional tools such as cloth simulation, with first setup downloading up to about 186 MB of editor files plus installers. Humanoit's original code, documentation and three Soft Porcelain v1 texture maps are MIT-licensed, but third-party components and assets have their own terms, listed in the editor under About Humanoit, so check asset terms before sharing a project or export. No AI account is required.",
+  "resource_type": "repository",
+  "topics": [
+    "design",
+    "app-development"
+  ],
+  "use_cases": [
+    "create-media",
+    "build-interfaces"
+  ],
+  "interfaces": [
+    "web",
+    "mcp"
+  ],
+  "technologies": [
+    "node-js",
+    "mcp-protocol"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "17–24 Dec 2026",
+  "legacy_categories": [
+    "dev-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo"
+  },
+  "shared_on": "2026-12-18",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

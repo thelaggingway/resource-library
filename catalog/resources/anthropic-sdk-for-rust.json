@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "anthropic-sdk-for-rust",
+  "title": "Anthropic SDK for Rust",
+  "canonical_url": "https://github.com/anthropics/anthropic-sdk-rust",
+  "brief": "Anthropic's official Rust client library for the Claude API, now in public beta and installed with `cargo add anthropic`: typed requests and responses for the Messages API (and Claude Managed Agents, per the announcement), an async Tokio-based client that reads ANTHROPIC_API_KEY from the environment, and Cargo features per cloud platform. It replaces the community-built 0.0.x crate of the same name, which its author handed over and archived.",
+  "caveat": "Public beta pre-release software — Anthropic warns minor releases before 1.0 may include breaking changes (0.2.0 already reshaped parts of the API on day one); requires Rust 1.94.1+, a C compiler for the default TLS library, and a Tokio runtime.",
+  "details": "The Anthropic SDK for Rust is Anthropic's official client library for the Claude API, in public beta since 16 December 2026 and licensed Apache-2.0. Install it with cargo add anthropic (plus Tokio with the macros and rt-multi-thread features); Client::from_env reads ANTHROPIC_API_KEY, and requests are built from typed values such as MessageCreateParams, Model and MessageParam, then sent with client.messages().create(params).await, covering the full Messages API and, per Anthropic's announcement, Claude Managed Agents, with beta features behind a typed client.beta() surface and per-platform Cargo features for cloud providers such as Amazon Bedrock and Vertex AI. Requirements are Rust 1.94.1 or later, a C compiler for the default TLS library, and a Tokio runtime for the default HTTP client; full docs live at platform.claude.com/docs/en/api/sdks/rust with a docs.rs reference for every type, method and Cargo feature. The anthropic crate name previously belonged to a community SDK by Abdelhamid Bakhta, who handed it over and archived his version; 0.0.9 and below are that community API and 0.1.0 onward is Anthropic's with a different API, so old code and tutorials will not compile against it. Anthropic labels it pre-release software and warns that minor releases before 1.0 may include breaking changes, which 0.2.0 demonstrated on the first day, so pinning an exact version is prudent.",
+  "resource_type": "library-framework",
+  "topics": [
+    "ai-agents",
+    "developer-tools"
+  ],
+  "use_cases": [
+    "generate-code",
+    "run-inference"
+  ],
+  "interfaces": [
+    "api"
+  ],
+  "technologies": [
+    "anthropic-api",
+    "rust"
+  ],
+  "license": null,
+  "open_source": null,
+  "display_period": "17–24 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "asx"
+  },
+  "shared_on": "2026-12-18",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

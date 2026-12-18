@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "jevdrive",
+  "title": "jevdrive",
+  "canonical_url": "https://github.com/awesamarth/jevdrive",
+  "brief": "jevdrive is an open-source (MIT) computer-use layer for AI agents on macOS: your agent hands it a goal in words, TypeSafe's Jev model picks each step in about half a second for a fraction of a cent, and Cua Driver performs it in the background through the app's accessibility tree or the browser page, with the agent stepping back in only to supply text or when Jev is unsure. It works in native apps and in your own logged-in browser (in its own tab), installs with `npm install -g jevdrive`, and plugs into Claude Code, Codex and Pi over MCP, plus CLI and library interfaces.",
+  "caveat": "Alpha and macOS-only (its Cua build is Apple-silicon only), it clicks without asking so destructive actions still need your own confirmation, it needs a TypeSafe API key plus Accessibility/Screen Recording permissions, and the speed/cost comparisons are the author's small spot check, not a benchmark.",
+  "details": "jevdrive is an open-source (MIT), alpha-stage computer-use layer for AI agents on macOS, built on Cua Driver and powered by TypeSafe's Jev model. Instead of your agent paying a full model turn per click, it hands jevdrive a goal stated as an end state (for example, the Bluetooth page open in System Settings); each step, jevdrive reads the window through Cua Driver's accessibility tree or a semantic snapshot of the browser page, turns it into a list of candidate actions, and asks Jev which action comes next and whether the goal is already reached, performing the chosen action in the background and handing back to the agent only when text must be supplied or Jev is unsure. It works in native apps and in your own Chrome, Brave, Edge, Chromium, Vivaldi or Opera with your logins, opening its own tab and never touching your other tabs (browser tasks otherwise run in a fresh throwaway profile), and exposes MCP tools (run_task, run_tasks, resume, status, stop) registered with Claude Code, Codex/ChatGPT desktop and Pi during setup, plus a CLI that prints JSON and a library API. Install requires macOS, Node.js 22+ or Bun, and a TypeSafe API key: npm install -g jevdrive, then jevdrive setup installs or checks Cua Driver (offering jevdrive's Apple-silicon build, checksum-pinned), walks through Accessibility and Screen Recording permissions, and saves the key locally. Results are reported as done (an exact success check matched), unverified (Jev judged completion, with a final view to confirm), or handoff (needs text, unsure, or no progress), and runs are logged locally. The author-reported spot check (one Mac, median of five runs, not a benchmark) found click-heavy tasks finishing faster and cheaper than ChatGPT Computer Use or Cua Driver used directly; Jev clicks without asking, so destructive actions still need your own confirmation, and passwords should never be passed as inputs.",
+  "resource_type": "repository",
+  "topics": [
+    "ai-agents",
+    "developer-tools"
+  ],
+  "use_cases": [
+    "automate-workflows",
+    "manage-agents"
+  ],
+  "interfaces": [
+    "cli",
+    "mcp",
+    "desktop"
+  ],
+  "technologies": [
+    "mcp-protocol",
+    "node-js",
+    "claude-code"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "17–24 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo"
+  },
+  "shared_on": "2026-12-18",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

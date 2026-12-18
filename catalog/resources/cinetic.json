@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "cinetic",
+  "title": "Cinetic",
+  "canonical_url": "https://github.com/Leonxlnx/cinetic",
+  "brief": "Cinetic v3 is an open-source (MIT) motion-design skill for coding agents: give Codex or Claude Code a brief for a launch film, feature demo, product update or explainer, and Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export — you get the film and the code to change it. Install as a standalone skill (`npx skills add Leonxlnx/cinetic --skill cinetic-studio`) or as Codex/Claude Code plugins that also bundle the Cinetic 2 Remotion kit, with direction guides for launch, lettering/motion, eight compositing effects, sound matching and pace/export review.",
+  "caveat": "Rendering locally needs Python 3.10+ and FFmpeg with libx264/ffprobe (plus numpy/scipy/skia-python/uharfbuzz/opencv for the full toolset), results depend on your agent and renderer rather than being one-click, and the Studio sound catalog links recordings under their own terms — check each licence before shipping a film.",
+  "details": "Cinetic v3 is an MIT-licensed motion-design skill for coding agents by Leon Lin: you brief your agent on a launch film, feature demo, product update or explainer, and Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export, delivering both the finished film and the editable code behind it (the default landscape format is 1920 by 1080 at 60 fps, adjustable in the brief). Install the standalone skill with npx skills add Leonxlnx/cinetic --skill cinetic-studio, copy skills/cinetic-studio into your agent's skills directory, or add the Codex CLI and Claude Code plugins from the repo's marketplaces; both plugins also bundle the Cinetic 2 Remotion kit for existing React/Remotion projects. Inside v3, direction guides cover launch treatment and timed script rehearsal against reading time, lettering and motion with measured baselines and spacing, eight compositing effects with runnable examples, a local listening room for matching music levels and checking effects alone, and pace review with side-by-side playback and export checks; the direction guides are renderer-agnostic, while the bundled local tools use Python 3.10 or later with FFmpeg (libx264 and ffprobe) and optionally numpy, scipy, skia-python, uharfbuzz and opencv-python-headless. The launch film and its third-party assets are separate from the skill package, and the Studio sound catalog links recordings under their own terms, so check each recording's licence and credits before shipping a film that uses it.",
+  "resource_type": "repository",
+  "topics": [
+    "ai-agents",
+    "design"
+  ],
+  "use_cases": [
+    "create-media",
+    "generate-code"
+  ],
+  "interfaces": [
+    "cli"
+  ],
+  "technologies": [
+    "claude-code",
+    "python"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "17–24 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo"
+  },
+  "shared_on": "2026-12-18",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

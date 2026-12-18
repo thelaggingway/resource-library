@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "elyx",
+  "title": "Elyx",
+  "canonical_url": "https://elyx.design/",
+  "brief": "Elyx is a design editor for the agentic era that keeps design files as human-readable plain text in your repo next to your code: a full canvas editor (layers, inspector, stack/grid layouts, components with unlimited instance overrides, tokens, variants) for macOS, Windows and Linux, plus a free CLI and Claude Code/Codex plugins so any agent or model can edit designs without a capped MCP server. Real React components import straight onto the canvas and stay in sync, every change lives in Git, and its in-editor agents (Jets) can explore layouts and variants side by side on the canvas.",
+  "caveat": "Just out of beta; the editor, CLI and bring-your-own-agent use are free, but multi-Jet collaboration, share links, commenting and Git worktrees are Pro at €20 per seat/month (EUR, taxes may apply), real-time collaboration/scheduling/extensions are still coming soon, and agent provider costs and limits still apply.",
+  "details": "Elyx is a design editor built for working with AI agents, out of beta in December 2026, with the editor free for macOS, Windows and Linux and a free CLI that works with any agent, model or harness (plugins for Claude Code and Codex included, using your existing subscriptions). Designs live as human-readable, documented plain-text .elyx files in your repo beside your code rather than in a vendor cloud, so agents get the canvas as context, teammates can diff design against implementation, and drift between the two can be caught automatically; real React components import directly onto the canvas and stay in sync when the code changes, and tokens can be shared between Elyx and React in either direction. The editor itself has layers, an inspector, stack and grid layouts that reflow like CSS, code components, and components whose instances can be overridden without detaching; its in-editor agents, called Jets, work on the canvas from first ideas to finishing touches, exploring layouts or variants side by side, and an agent can also edit a design from anywhere via the CLI, share a preview, or sync code. Sharing freezes a design in the moment with pinned comments and no sign-up for viewers. The editor, CLI and bring-your-own-agent use are always free; Pro, at a vendor-reported €20 per seat per month in euros with taxes possibly applying, adds collaborating with multiple Jets on one canvas, share links, commenting and Git worktrees, with real-time collaboration, scheduling and extensions listed as coming soon.",
+  "resource_type": "tool",
+  "topics": [
+    "design",
+    "ai-agents",
+    "frontend"
+  ],
+  "use_cases": [
+    "build-interfaces",
+    "manage-agents"
+  ],
+  "interfaces": [
+    "desktop",
+    "cli"
+  ],
+  "technologies": [
+    "react",
+    "claude-code"
+  ],
+  "license": null,
+  "open_source": null,
+  "display_period": "17–24 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "dev-tool"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo"
+  },
+  "shared_on": "2026-12-18",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}
