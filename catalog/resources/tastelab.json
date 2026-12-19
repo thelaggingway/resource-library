@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "tastelab",
+  "title": "TasteLab",
+  "canonical_url": "https://github.com/PostHog/tastelab",
+  "brief": "TasteLab is PostHog's local web interface and MCP server for UI, motion and copy calibration with coding agents: the agent sends HTML sketches, animation variants, copy options or calibration questions, you review them in your browser — rating, editing copy inline, or drawing on a sketch canvas — and TasteLab returns structured feedback before the agent writes production code. It connects to Claude Code, Codex, OpenCode, Pi and Cursor over stdio or a persistent local HTTP daemon, supports side-by-side pairs and localhost previews, and can adopt your project's design tokens via a `.tastelab/tastelab.toml` file.",
+  "caveat": "It binds to 127.0.0.1 only and sandboxes sketch iframes, but it is a brand-new v0.1-era tool (created 9 Dec 2026) installed via a curl-piped installer or Cargo, so expect rough edges.",
+  "details": "TasteLab is PostHog's local UI, motion and copy calibration server for humans and AI coding agents: a single binary (installed by a checksum-verifying shell script on macOS/Linux, a Windows zip, or cargo install) that runs a local web interface plus an MCP server over stdio or a persistent Streamable HTTP daemon on 127.0.0.1:4179. A coding agent calls create_round with 1-12 items — self-contained HTML/CSS/JS UI or animation sketches rendered in sandboxed iframes, side-by-side pairs, copy variants with click-to-edit slots, localhost URL previews, calibration questions, or a sketch canvas whose drawings return as PNGs — and the human rates, edits, answers or draws in the browser, then submits structured feedback the agent reads with get_feedback before writing production code. It documents setup for Claude Code, Codex, OpenCode, Pi and Cursor, and a .tastelab/tastelab.toml file can inject your project's design tokens, CSS files and fonts into sketches. The security model binds localhost only, sandboxes sketches without same-origin access, and restricts URL items to localhost; it is a new v0.1-era project (created 9 Dec 2026), so expect rough edges.",
+  "resource_type": "repository",
+  "topics": [
+    "ai-agents",
+    "design",
+    "frontend"
+  ],
+  "use_cases": [
+    "build-interfaces",
+    "manage-agents"
+  ],
+  "interfaces": [
+    "mcp",
+    "web",
+    "cli"
+  ],
+  "technologies": [
+    "mcp-protocol",
+    "rust"
+  ],
+  "license": null,
+  "open_source": null,
+  "display_period": "10–17 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo"
+  },
+  "shared_on": "2026-12-16",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

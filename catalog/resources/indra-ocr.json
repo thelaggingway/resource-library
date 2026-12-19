@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "indra-ocr",
+  "title": "Indra OCR",
+  "canonical_url": "https://github.com/datalab-to/indra",
+  "brief": "Indra OCR is Datalab's compact CPU OCR pipeline (open-source Apache-2.0 code) that turns PDFs and images into markdown, text or JSON with a box, label and reading order for every line and layout block, reading handwriting, 80+ languages and pages at any angle via ONNX Runtime with no PyTorch or GPU. The newly announced Tiny variant squeezes OCR, layout, reading order and table reconstruction into six ONNX models totalling 975 KB for printed Latin-script documents — small enough to run in a web page — selectable with `indra-ocr paper.pdf --variant tiny`.",
+  "caveat": "The default model weights are under a modified OpenRAIL-M licence (free for research, personal use and startups under $5M, not for competing with the Datalab API; the Tiny weights are Apache-2.0), Tiny covers printed Latin script only with no handwriting, math or non-Latin OCR, and the benchmark scores are vendor-reported and unverified.",
+  "details": "Indra OCR is Datalab's CPU-first document OCR pipeline, installed as the indra-ocr Python package (Python 3.10-3.13, ONNX Runtime, OpenCV and pypdfium2, no PyTorch or GPU), converting PDFs and images to markdown, text or JSON with bounding boxes, layout labels and reading order for every line and block. The default variant (about 114 MB of models downloaded from Hugging Face) reads handwriting, 80+ languages, math as LaTeX, and skewed or rotated pages, reads digital PDF text layers directly, and parallelizes across cores; a local viewer compares output against Tesseract. The Tiny variant announced in the shared post uses six ONNX models totalling 975 KB (detection, recognition, orientation, layout/order, and two table-structure models, some INT4, requiring onnxruntime 1.19+) for printed Latin-script OCR with layout and HTML tables, small enough to run in a browser via WebAssembly, at vendor-reported OmniParseBench scores of 66.91 overall and 66.22 English on an older scorer. The code and Tiny weights are Apache-2.0, but the default model weights use a modified OpenRAIL-M licence (free for research, personal use and startups under $5M funding/revenue, not for competing with the Datalab API); all accuracy and speed figures are vendor-reported and unverified.",
+  "resource_type": "repository",
+  "topics": [
+    "ai-agents",
+    "developer-tools"
+  ],
+  "use_cases": [
+    "automate-workflows"
+  ],
+  "interfaces": [
+    "cli",
+    "api"
+  ],
+  "technologies": [
+    "python"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "10–17 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo"
+  },
+  "shared_on": "2026-12-16",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "boundless-inference",
+  "title": "Boundless Inference",
+  "canonical_url": "https://inference.boundless.network/plans",
+  "brief": "Boundless Inference serves open-weight models (including GLM-5.3 Flash, DeepSeek V4.1 Flash 1017 and Kimi K3.1 Pro) over OpenAI Chat Completions, the Codex-compatible Responses subset and the Anthropic Messages API, sold as monthly plans that include more usage than they cost: Starter $19/mo for $25 of usage, Pro $49 for $100, Max $199 for $500 and Mega $499 for $1,250, with endpoints in the US, EU and Asia and zero data retention. New Unlimited tiers (Max Unlimited $199/mo, Mega Unlimited $499/mo) remove the monthly cap on eligible hosted models for a personal key, paced by sustained-usage and concurrency limits rather than capped.",
+  "caveat": "Prices, multipliers and the zero-data-retention claim are vendor-reported and unverified; Unlimited excludes Team keys, background requests and Claude/GPT models, bursts can return Retry-After waits, and pay-per-use overage is off unless an admin enables it.",
+  "details": "Boundless Inference is an inference provider serving open-weight models — including GLM-5.3 Flash, DeepSeek V4.1 Flash 1017 and Kimi K3.1 Pro — over OpenAI Chat Completions, the Codex-compatible Responses subset and the Anthropic Messages API, with exact token counts on every response so charges can be recomputed from the published rate card. Fixed monthly plans include more usage than they cost (vendor-reported): Starter $19/mo for $25 of usage, Pro $49 for $100, Max $199 for $500 with priority routing, and Mega $499 for $1,250, all with endpoints in the US, EU and Asia and zero data retention claimed. The newer Unlimited tiers, Max Unlimited at $199/mo and Mega Unlimited at $499/mo (Mega with at least 3x the sustained usage and concurrency of Max), remove the monthly cap on eligible Boundless-hosted open models for a personal key, pacing sustained usage and concurrency instead of capping; Unlimited excludes Team keys, background requests and Claude/GPT models, bursts may return Retry-After waits, and pay-per-use overage stays off unless an admin enables it. All prices, multipliers and retention claims are vendor-reported in USD and unverified; an account is required to check out.",
+  "resource_type": "provider",
+  "topics": [
+    "inference"
+  ],
+  "use_cases": [
+    "run-inference"
+  ],
+  "interfaces": [
+    "api",
+    "web"
+  ],
+  "technologies": [
+    "openai-api",
+    "anthropic-api"
+  ],
+  "license": null,
+  "open_source": null,
+  "display_period": "providers",
+  "legacy_categories": [
+    "providers"
+  ],
+  "source": {
+    "channel": "providers",
+    "sharer": "thelaggingway"
+  },
+  "shared_on": "2026-12-19",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

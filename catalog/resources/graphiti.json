@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "graphiti",
+  "title": "Graphiti",
+  "canonical_url": "https://github.com/getzep/graphiti",
+  "brief": "Graphiti is Zep's open-source (Apache-2.0) Python framework for building temporal knowledge graphs for AI agents: it continuously integrates interactions and structured/unstructured data into a context graph where every fact has a validity window and traces back to its source episode, queried with hybrid semantic, keyword and graph-traversal retrieval. The 1.0 release commits to a stable public API with type hierarchies for entities and edges, concurrent ingestion, and embedded database options alongside Neo4j, FalkorDB and Amazon Neptune backends, plus reference MCP and REST servers.",
+  "caveat": "Self-hosted only — you supply and operate the graph database, LLM and embedder (it works best with structured-output models), the reference servers ship with no authentication or prompt-injection protection, and anonymous telemetry is opt-out rather than off by default.",
+  "details": "Graphiti is Zep's open-source (Apache-2.0) Python framework for building and querying temporal context graphs for AI agents, the graph-construction layer inside Zep's enterprise context platform. Unlike static knowledge graphs or batch RAG, it continuously integrates user interactions and structured and unstructured data into a graph of entities with evolving summaries, facts and relationships that each carry a validity window (when they became true and when they were superseded), and episodes, the raw ingested data every derived fact traces back to; retrieval combines semantic embeddings, BM25 keyword search and graph traversal, with prescribed ontology via Pydantic entity and edge types or structure learned from the data. The 1.0 release (December 2026) commits to a stable public API under semantic versioning, adds entity and edge type hierarchies (an Employee can also be a Person), concurrent ingestion of several episodes into one graph, cleaned-up search and graph operations, and a migration prompt you can paste into a coding agent to upgrade. It is self-hosted: pip install graphiti-core on Python 3.11 or later, bring your own graph database (Neo4j 5.26, FalkorDB 1.1.2, Amazon Neptune, or embedded options such as Relate and FalkorDB Lite that need no separate server), LLM and embedder, working best with structured-output models from OpenAI, Anthropic, Gemini or OpenAI-compatible providers; reference MCP and REST servers are included but ship with no authentication, authorization or prompt-injection protection, and anonymous usage telemetry is opt-out. Zep's managed layer adds users, threads, governance and serving at scale on top; Graphiti itself is the framework you operate inside your own application.",
+  "resource_type": "library-framework",
+  "topics": [
+    "ai-agents",
+    "databases"
+  ],
+  "use_cases": [
+    "manage-agents",
+    "operate-databases"
+  ],
+  "interfaces": [
+    "api",
+    "mcp"
+  ],
+  "technologies": [
+    "python",
+    "mcp-protocol"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "17–24 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo"
+  },
+  "shared_on": "2026-12-18",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

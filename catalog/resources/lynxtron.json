@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "lynxtron",
+  "title": "Lynxtron",
+  "canonical_url": "https://github.com/lynx-family/lynxtron",
+  "brief": "Lynxtron is an open-source (Apache-2.0) framework for building desktop apps with Lynx and Node.js — think Electron with the Chromium rendering layer replaced by Lynx: you keep the Electron main-process APIs (app lifecycle, menus, trays, dialogs, clipboard, shell) and npm native modules, write the UI with ReactLynx/VueLynx instead of HTML, and ship without bundling a browser engine. Douyin's Windows desktop app already runs on it in production, and the announcement reports its cold start falling from 19.0s to 10.8s, with a hello-world app downloading 82% smaller and using 57% less RAM than Electron.",
+  "caveat": "Young and fast-moving (0.0.x releases; Linux x64 support is newer than macOS/Windows), the UI is Lynx elements rather than HTML so existing Electron renderer code does not carry over, and the size/memory figures are vendor-reported from the announcement and unverified.",
+  "details": "Lynxtron is an open-source (Apache-2.0) desktop-app framework from the Lynx family that fuses Node.js with the Lynx runtime instead of Chromium: the main process keeps Electron's APIs and behaviour (app lifecycle, menus, trays, dialogs, clipboard, shell, preload scripts, npm native modules rebuilt with @lynx-js/lynxtron-rebuild), while windows are LynxWindow instances loading a compiled Lynx bundle whose UI is built with ReactLynx or VueLynx elements rather than HTML. Because no browser engine ships with the app, the vendor-reported announcement figures are much smaller downloads and memory use — a hello-world app 82% smaller and using 57% less RAM than Electron, and Douyin's production Windows desktop app cutting cold start from 19.0s to 10.8s after moving to Lynxtron; these numbers are vendor-reported and unverified. Start with npm create @lynx-js/lynxtron@latest, package with @lynx-js/lynxtron-builder (which reuses electron-builder.yml), and share Lynx UI code across desktop, mobile and web. It is young (0.0.x releases in December 2026), recommends macOS and Windows for development, and existing Electron renderer code needs rewriting as Lynx UI even though main-process code largely carries over.",
+  "resource_type": "repository",
+  "topics": [
+    "app-development",
+    "frontend",
+    "developer-tools"
+  ],
+  "use_cases": [
+    "build-interfaces"
+  ],
+  "interfaces": [
+    "desktop"
+  ],
+  "technologies": [
+    "electron",
+    "node-js"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "17–24 Dec 2026",
+  "legacy_categories": [
+    "dev-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo"
+  },
+  "shared_on": "2026-12-18",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

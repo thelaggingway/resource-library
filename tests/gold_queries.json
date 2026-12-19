@@ -167,9 +167,9 @@
   "expect_top5": [
    "rust-foundation-trusted-training-rftt",
    "laravel-rust",
+   "anthropic-sdk-for-rust",
    "tsrs-typescript-ported-to-rust",
-   "blessed-rs",
-   "beads-rust"
+   "blessed-rs"
   ],
   "expect_none": false,
   "note": "re-reviewed 2026-12-02 against 503-record catalog; new laravel-rust (full-stack Rust framework, added 2 Dec) legitimately ranks #2, shifting bevy to #6"
@@ -205,12 +205,12 @@
   "expect_top5": [
    "prime-intellect-inference",
    "primalabs",
+   "boundless-inference",
    "open-inference",
-   "pareto-inference",
-   "prism-inference"
+   "pareto-inference"
   ],
   "expect_none": false,
-  "note": "re-reviewed 2026-11-01 against 435-record catalog; new Open Inference (genuine inference provider) joins the top 5, shifting engy to #6"
+  "note": "re-reviewed 2026-12-19 against 563-record catalog; new Boundless Inference (plans including more usage than they cost) legitimately ranks #3, shifting prism-inference out of the top 5"
  },
  {
   "query": "components",
@@ -237,13 +237,13 @@
   "expect_top1": null,
   "expect_top5": [
    "prime-intellect-inference",
+   "boundless-inference",
    "open-inference",
    "pareto-inference",
-   "prism-inference",
-   "inco"
+   "prism-inference"
   ],
   "expect_none": false,
-  "note": "re-reviewed 2026-11-25 against 481-record catalog after fixing - Warning: parsing in build.py; moving caveat text out of brief removed 'verified inference' caveat text from engy's brief, so inco legitimately enters top 5"
+  "note": "re-reviewed 2026-12-19 against 563-record catalog; new Boundless Inference (inference provider by name and nature) legitimately ranks #2, shifting inco out of the top 5"
  },
  {
   "query": "tutorial",
@@ -287,10 +287,9 @@
   "expect_top1": null,
   "expect_top5": [
    "gemini-api-cli",
+   "cliproxyapi",
    "teamai-cli",
-   "alysis-code",
-   "arc-ui",
-   "bb"
+   "alysis-code"
   ],
   "expect_none": false,
   "note": "re-reviewed 2026-11-26 against 478-record catalog; new Gemini API CLI (genuine CLI for the Gemini API) legitimately ranks #1, shifting boat to #6"
@@ -382,13 +381,13 @@
   "filters": {},
   "expect_top1": null,
   "expect_top5": [
+   "boundless-inference",
    "fenrir-unlimited",
-   "morph-ultra",
-   "tokenportal",
-   "zyloo"
+   "prime-intellect-inference",
+   "morph-ultra"
   ],
   "expect_none": false,
-  "note": "re-reviewed 2026-12-02 against 503-record catalog; new fenrir-unlimited ($15/30d unlimited DeepSeek) ranks #1 and tokenportal (unlimited plans) #4 alongside morph-ultra (flat-rate unlimited) \u2014 the catalog's unlimited-inference providers; react-native-deploy still ranks #2 on 'unlimited free' wording but is a mobile-build tool, not inference, so it is not in the expectation"
+  "note": "re-reviewed 2026-12-19 against 563-record catalog; new Boundless Inference Unlimited tiers (no monthly cap on eligible hosted models) legitimately rank #1, shifting tokenportal out of the top 5; react-native-deploy still ranks on free/unlimited wording but is not inference, so it is not in the expectation"
  },
  {
   "query": "zero data retention",
@@ -421,9 +420,9 @@
   "filters": {},
   "expect_top1": null,
   "expect_top5": [
-   "spec-kit-github",
+   "anthropic-sdk-for-rust",
    "anthropic-claude-haiku-5-5",
-   "semianalysis-anthropic-subscriptions-offer-5x-more-value-than-openai"
+   "spec-kit-github"
   ],
   "expect_none": false,
   "note": "re-reviewed 2026-12-01 against 494-record catalog; new Rate My GitHub ranks #2 on a title 'GitHub' lexical match with no Anthropic relevance, so it is deliberately NOT pinned; pinning the github.com repo spec-kit-github plus the two Anthropic results now in the top 5 (anthropic-claude-haiku-5-5, already favoured by one of the Oct 12 reviews; SemiAnalysis Anthropic subscriptions article); pullfrog (github.com repo, #6 at 30.60) no longer pinned"

@@ -3830,6 +3830,332 @@
     "details": "Sail Research is a serverless, self-serve inference provider for open models, priced per token with three service tiers that trade latency for cost: Default (vendor-reported 50–100 tokens/sec), Balanced (30–50 TPS) and Flex (10–20 TPS) for background and proactive agent work. The pricing page lists DeepSeek V4.1 Flash 1214/1017 at $0.09/$0.30 per 1M input/output tokens on Default down to $0.05/$0.15 on Flex with free Flex cache reads, Kimi K3/K3.1 Pro at $1.50/$10.00 Default down to $0.70/$6.00 Flex, plus GLM-5.3, GLM-5.3-Flash, Gemma 4 31B, Inkling 2 Mini and Qwen3.6 35B, all in USD with automatic prompt caching on a 1-hour TTL included at no extra cost. Beyond the model APIs, Sail offers bring-your-own-LoRA serving (including sampling rollouts from Tinker checkpoints), Reserved TPM for guaranteed throughput at pay-per-token prices, and Sailboxes — usage-billed sandboxes charged only for vCPU, RAM and disk actually consumed. Starter and Pro run on prepaid credits (expiring one year after purchase) shared across all Sail products, with Enterprise invoiced monthly. Tier speed bands and the up-to-10x cost-saving claims are vendor-reported and unverified."
   },
   {
+    "title": "Intel Texture Set Neural Compression (TSNC)",
+    "week": "10–17 Dec 2026",
+    "url": "https://www.intel.com/content/www/us/en/developer/topic-technology/gamedev/tsnc.html",
+    "sharer": "simply_roo",
+    "date": "16 Dec",
+    "categories": [
+      "dev-tool"
+    ],
+    "brief": "Intel's open-source Texture Set Neural Compression SDK compresses a whole PBR material set jointly instead of map by map: it encodes the correlated channels into a compact latent representation plus a small MLP that the application evaluates at runtime to reconstruct them, with a GUI editor, CLI encoder/decoder/dump tools, and C/C++ plus HLSL decompression APIs. Intel's example shrinks three 4096×4096 textures from 192 MB uncompressed (40 MB with BCn block compression) to 20 MB at the High preset or 10.63 MB at Low, and the decoder runs on any D3D12 GPU with Shader Model 6.2, with matrix-hardware acceleration via the DirectX 12 Linear Algebra API where available.",
+    "id": "intel-texture-set-neural-compression-tsnc",
+    "warning": "The 18x figure is versus uncompressed textures in Intel's own single test case (about 3.8x versus standard BCn at the Low preset) and is vendor-reported and unverified; compression is lossy, build scripts currently target Windows/D3D12, and Intel lists a known issue with lower output quality when training on AMD GPUs.",
+    "details": "Intel Texture Set Neural Compression (TSNC) is an open-source SDK for real-time rendering that compresses an entire PBR material set jointly rather than each map separately, exploiting correlations across base color, normal, roughness, metalness and ambient-occlusion channels. A texture set is encoded into a compact latent representation stored in BC1 format plus a small multi-layer perceptron, which the application evaluates at runtime to reconstruct the required channels; the toolkit includes a GUI editor for building and inspecting bundles, tsnc_encoder/tsnc_decoder/tsnc_dump command-line tools, C/C++ compression and decompression APIs, and an HLSL library for decompressing directly in a shader. In Intel's published example (vendor-reported, one test case), three 4096x4096 textures shrink from 192 MB uncompressed and 40 MB with BC7+BC5+BC1 block compression to 20 MB at the High preset (9.6x) or 10.63 MB at Low (18.06x versus uncompressed, about 3.8x versus BCn), compressed on an Intel Core Ultra 9 285K. Decompression works on virtually any D3D12 device with Shader Model 6.2 via a fused-multiply-add fallback, with matrix-hardware acceleration through the DirectX 12 Linear Algebra API (Shader Model 6.10, Agility SDK 1.621) validated by Intel on Arc B-series, GeForce RTX 4000/5000 and Radeon RX 9000 GPUs. Compression is lossy and should be judged in the final lit scene; current build scripts target Windows 11/D3D12 despite cross-platform billing, and Intel lists a known issue where training on AMD GPUs produces lower-quality output. All size and quality figures are vendor-reported and unverified."
+  },
+  {
+    "title": "Lachesis",
+    "week": "10–17 Dec 2026",
+    "url": "https://github.com/builtin-pb/Lachesis",
+    "sharer": "simply_roo",
+    "date": "16 Dec",
+    "categories": [
+      "dev-tool",
+      "github"
+    ],
+    "brief": "Lachesis is an open-source (Apache-2.0) formal model of NVIDIA's PTX — the language every NVIDIA GPU kernel compiles to — written in Lean 4, against which kernels can be proved race-free, fault-free, deadlock-free and correct within an explicit floating-point error bound for every launch their theorem allows. The repo carries proofs for five production kernels (including FlashAttention-4's Blackwell forward pass), validates the model against more than 1,600 hardware litmus tests run on A100, H200 and B300 GPUs, and the team reports finding 26 bugs in kernels and libraries such as FBGEMM and CUTLASS along the way.",
+    "id": "lachesis",
+    "warning": "Proofs hold only inside the PTX model and its parser (plus Lean's compiler), some kernels needed small edits such as added fences, and the bug counts and proof claims are author-reported; building re-checks every proof but takes about half an hour on a many-core machine with 64 GB of memory.",
+    "details": "Lachesis is a formal model of NVIDIA PTX written in Lean 4 (Apache-2.0, except production kernels and some hardware-test sources), defining exactly what PTX instructions may do so kernels can be proved safe for every launch their theorem allows: no data races, no undefined behaviour such as out-of-bounds accesses, no hangs under fair scheduling, and for several kernels every output within a proven floating-point error bound. The repository proves the compiler-emitted PTX for one build each of five production kernels — FlashAttention-4's Blackwell forward pass (also deterministic and batch-invariant), its causal persistent-blocks variant, TransformerEngine's FusedAdam, SealKV's split-attention merge, and FlashInfer's DeepSeek-V3 expert router — with some kernels needing small edits such as added fences, documented per kernel. To ground the model, the team ran more than 1,600 small litmus programs on A100, H200 and B300 GPUs and checked the model never rules out observed behaviour (with two documented exceptions: compiler multiply-add fusion, which it flags, and one load-buffering fault gap); the model itself is about 1,900 lines of Lean. Building with elan re-checks every proof in about half an hour on a many-core machine with 64 GB of memory. The reported 26 kernel/library bugs and 13 NVIDIA reports are author-reported and unverified."
+  },
+  {
+    "title": "freefall",
+    "week": "10–17 Dec 2026",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "sharer": "simply_roo",
+    "date": "16 Dec",
+    "categories": [
+      "ai-tool",
+      "github"
+    ],
+    "brief": "freefall is an open-source (MIT) voice-and-screen computer-use agent for macOS (Windows and Linux in preview) that works with any model — OpenAI, Anthropic, Gemini, OpenRouter, a local server, or your ChatGPT plan via the Codex CLI — streaming your screen and voice, acting while you are still talking, and handing quick judgments to a fast decision model so the big model only plans. It ships a native menu-bar app with push-to-talk, dry-run/background/drive/guide modes, a safety gate that asks before sending, deleting, paying or entering passwords, and an MCP server so other agents can watch the screen and send commands through the same gate.",
+    "id": "freefall",
+    "warning": "It needs Screen Recording, Accessibility and Input Monitoring permissions and streams screen frames and voice to whichever model provider you pick (a local Whisper option keeps speech on-device); the macOS build is not signed with an Apple Developer ID yet, and the \"#1 Skydive alternative\" framing is the author's own.",
+    "details": "freefall is an open-source (MIT) voice-and-screen computer-use agent, primarily a native macOS 14+ menu-bar app for Apple silicon with Windows MSI and Linux AppImage previews, that works with any model: OpenAI, Anthropic, Gemini, OpenRouter, Ollama/LM Studio/vLLM or any OpenAI-compatible server, realtime and computer-use models, or a ChatGPT plan through the Codex CLI with no API key. It streams change-gated screen frames and voice, starts acting while you are still talking, routes quick judgments to a fast decision model while the big model plans one command per line (click, type, scroll, drag, open app), and passes every command through a safety gate — dry-run by default from the CLI, asking before sending, deleting, paying or entering passwords, pausing when you touch mouse or keyboard, and stopping on Esc twice. Input modes include push-to-talk, background operation inside another app, full drive, and guide-only pointing; instant commands like scroll and click run with no model call, a scripted demo needs no key, and an MCP server lets Claude Code, Codex or Cursor watch the screen and send commands through the same gate. Voice can stay on-device with a local Whisper server, but screen frames and text go to whichever provider you configure; the macOS build is not yet signed with an Apple Developer ID, and capability and speed claims are author-reported and unverified."
+  },
+  {
+    "title": "Opensky",
+    "week": "10–17 Dec 2026",
+    "url": "https://github.com/saadkamal/opensky",
+    "sharer": "simply_roo",
+    "date": "16 Dec",
+    "categories": [
+      "ai-tool",
+      "github"
+    ],
+    "brief": "Opensky is a free, open-source (MIT) AI desktop agent for macOS, Windows and Linux: tell it what to do by voice or text and it opens apps, points at buttons, clicks, scrolls and types across windows, using ChatGPT through Codex, Gemini Live screen streaming, your own OpenAI-compatible model server, or fully offline with Ollama and Whisper. Downloads are signed (and notarized on Mac), built-in local commands need no account or API key, and it includes saved workflows, review prompts before proposed actions, and a stop control in the bar or tray.",
+    "id": "opensky",
+    "warning": "Live voice modes share your microphone and primary screen with the chosen provider even while you are silent, Linux Wayland support varies by compositor (Hyprland guide, experimental niri/Sway mode), and hosted-model costs are on top of the free app.",
+    "details": "Opensky is a free, open-source (MIT) AI desktop agent for macOS, Windows and Linux, distributed as signed downloads (Mac also notarized) with in-app update checks. You drive it by voice or text from a compact bar (Ctrl+Space) and it opens apps, points at controls, clicks, scrolls and types across windows, choosing per connection between ChatGPT through Codex, Gemini Live live screen/audio streaming, a custom OpenAI-compatible model server, or fully offline operation with a local Ollama vision model plus Whisper. Built-in local commands (label, open, click by number) work with no account or API key, saved workflows repeat local command sequences, review prompts let you approve proposed actions, and a Stop control in the bar or tray ends a session; onboarding walks through Accessibility, Screen Recording and Microphone permissions, with dedicated guides for Hyprland/Omarchy, GNOME Wayland, and an experimental niri/Sway mode. Interface and command languages are broad (74 README languages). Live modes share microphone and primary screen with the provider even while silent, hosted models can cost extra, and the comparison and latency claims against Skydive are author-reported and unverified."
+  },
+  {
+    "title": "Altitude",
+    "week": "10–17 Dec 2026",
+    "url": "https://github.com/carbongotfound/altitude",
+    "sharer": "simply_roo",
+    "date": "16 Dec",
+    "categories": [
+      "ai-tool",
+      "github"
+    ],
+    "brief": "Altitude is an open-source (Apache-2.0), local-first computer-use assistant for macOS: press a shortcut, say or type what you want, and it sees your screen, moves its own cursor, clicks, types, and draws arrows and checklists over your apps, with Whisper speech recognition and Kokoro spoken replies running on your Mac. It works with your Claude Code or Codex subscription (no API key), local models via Ollama/LM Studio/llama.cpp/MLX, or any OpenAI-compatible API, remembers preferences rather than conversation history, and never types into password fields.",
+    "id": "altitude",
+    "warning": "It is not notarized by Apple, so first launch needs the Privacy & Security \"Open Anyway\" step, and it needs Screen Recording plus Accessibility permissions to act; it is a very young project (created 15 Dec 2026) and its demo claims are author-reported.",
+    "details": "Altitude is an open-source (Apache-2.0), local-first computer-use assistant for macOS 14+ (universal binary), installed via DMG or a Homebrew tap. Press Option-Space and say or type a request; Altitude screenshots the display your pointer is on, moves its own cursor, clicks, types, arranges windows, draws arrows and checklists, and can steer or loop on long tasks, checking the screen after each action. Speech recognition (Whisper, several model sizes) and optional Kokoro spoken replies run on your Mac, only the newest 1024px screenshot is sent to the model, and sessions are forgotten on close — only remembered preferences persist, listed in Settings where you can delete them. The model can be your Claude Code CLI (default) or Codex CLI subscription with the CLI's own tools disabled, a local vision model via Ollama/LM Studio/llama.cpp/MLX, or a hosted OpenAI-compatible/Anthropic/Gemini/OpenRouter/Groq API with keys in the Keychain; it never types into password fields. It is not notarized by Apple (first launch needs Open Anyway), needs Screen Recording and Accessibility permissions to act, and is a very young project whose demo and efficiency claims are author-reported and unverified."
+  },
+  {
+    "title": "localdive",
+    "week": "10–17 Dec 2026",
+    "url": "https://github.com/EschatiaLabs/localdive",
+    "sharer": "simply_roo",
+    "date": "16 Dec",
+    "categories": [
+      "ai-tool",
+      "github"
+    ],
+    "brief": "localdive is a fully local, free and open-source (Apache-2.0) voice computer-use assistant for Mac, Windows and Linux: it stays ready in the background listening, answers on screen or aloud, and carries out tasks by clicking, typing, scrolling and opening apps, with a local decision model picking each action in one forward pass and a grounding model pointing and clicking. The four parts (voice, clicker, decision model, language model) are swappable and usable separately — including just the clicker from the CLI or an MCP client — and installs run through npm, Homebrew, Scoop or uv with Ollama-served local model profiles.",
+    "id": "localdive",
+    "warning": "Screen and audio stay local only with local endpoints, model downloads are sizable depending on profile (tiny CPU/8 GB up to max 24 GB GPU), Linux needs an X11 session in this release, and an always-listening microphone needs muting when you do not want it hearing you.",
+    "details": "localdive is a fully local, free and open-source (Apache-2.0) voice computer-use assistant for macOS, Windows and Linux, installed via npx/npm, Homebrew, Scoop or uv and paired with Ollama 0.12.11+ for the default local model profiles. It stays resident in the tray/menu bar listening (mutable, with optional start-at-login), keeps listening while it thinks and works, can be interrupted mid-task, and offers Do mode (click, type, scroll, drag, open apps), Show-me mode (point and explain, never click), and typed input. Architecturally it splits into four swappable local parts — voice (VoxCPM or sherpa-onnx Kokoro/Piper/Moonshine), the Deixis clicker/pointer, a decision model that picks each action in one forward pass from first-token logprobs (with an optional LLM planner loop), and an optional language model for replies — and any subset can run alone, including only the clicker from the CLI, an MCP server, or a Hermes Agent plugin. Model profiles range from tiny (CPU, 8 GB RAM) to max (24 GB GPU or 32 GB Apple Silicon); Linux currently needs X11 for input and capture. Screen and audio stay on your machine with local endpoints, but always-listening operation and model downloads are real costs, and performance claims are author-reported and unverified."
+  },
+  {
+    "title": "Indra OCR",
+    "week": "10–17 Dec 2026",
+    "url": "https://github.com/datalab-to/indra",
+    "sharer": "simply_roo",
+    "date": "16 Dec",
+    "categories": [
+      "ai-tool",
+      "github"
+    ],
+    "brief": "Indra OCR is Datalab's compact CPU OCR pipeline (open-source Apache-2.0 code) that turns PDFs and images into markdown, text or JSON with a box, label and reading order for every line and layout block, reading handwriting, 80+ languages and pages at any angle via ONNX Runtime with no PyTorch or GPU. The newly announced Tiny variant squeezes OCR, layout, reading order and table reconstruction into six ONNX models totalling 975 KB for printed Latin-script documents — small enough to run in a web page — selectable with `indra-ocr paper.pdf --variant tiny`.",
+    "id": "indra-ocr",
+    "warning": "The default model weights are under a modified OpenRAIL-M licence (free for research, personal use and startups under $5M, not for competing with the Datalab API; the Tiny weights are Apache-2.0), Tiny covers printed Latin script only with no handwriting, math or non-Latin OCR, and the benchmark scores are vendor-reported and unverified.",
+    "details": "Indra OCR is Datalab's CPU-first document OCR pipeline, installed as the indra-ocr Python package (Python 3.10-3.13, ONNX Runtime, OpenCV and pypdfium2, no PyTorch or GPU), converting PDFs and images to markdown, text or JSON with bounding boxes, layout labels and reading order for every line and block. The default variant (about 114 MB of models downloaded from Hugging Face) reads handwriting, 80+ languages, math as LaTeX, and skewed or rotated pages, reads digital PDF text layers directly, and parallelizes across cores; a local viewer compares output against Tesseract. The Tiny variant announced in the shared post uses six ONNX models totalling 975 KB (detection, recognition, orientation, layout/order, and two table-structure models, some INT4, requiring onnxruntime 1.19+) for printed Latin-script OCR with layout and HTML tables, small enough to run in a browser via WebAssembly, at vendor-reported OmniParseBench scores of 66.91 overall and 66.22 English on an older scorer. The code and Tiny weights are Apache-2.0, but the default model weights use a modified OpenRAIL-M licence (free for research, personal use and startups under $5M funding/revenue, not for competing with the Datalab API); all accuracy and speed figures are vendor-reported and unverified."
+  },
+  {
+    "title": "TasteLab",
+    "week": "10–17 Dec 2026",
+    "url": "https://github.com/PostHog/tastelab",
+    "sharer": "simply_roo",
+    "date": "16 Dec",
+    "categories": [
+      "ai-tool",
+      "github"
+    ],
+    "brief": "TasteLab is PostHog's local web interface and MCP server for UI, motion and copy calibration with coding agents: the agent sends HTML sketches, animation variants, copy options or calibration questions, you review them in your browser — rating, editing copy inline, or drawing on a sketch canvas — and TasteLab returns structured feedback before the agent writes production code. It connects to Claude Code, Codex, OpenCode, Pi and Cursor over stdio or a persistent local HTTP daemon, supports side-by-side pairs and localhost previews, and can adopt your project's design tokens via a `.tastelab/tastelab.toml` file.",
+    "id": "tastelab",
+    "warning": "It binds to 127.0.0.1 only and sandboxes sketch iframes, but it is a brand-new v0.1-era tool (created 9 Dec 2026) installed via a curl-piped installer or Cargo, so expect rough edges.",
+    "details": "TasteLab is PostHog's local UI, motion and copy calibration server for humans and AI coding agents: a single binary (installed by a checksum-verifying shell script on macOS/Linux, a Windows zip, or cargo install) that runs a local web interface plus an MCP server over stdio or a persistent Streamable HTTP daemon on 127.0.0.1:4179. A coding agent calls create_round with 1-12 items — self-contained HTML/CSS/JS UI or animation sketches rendered in sandboxed iframes, side-by-side pairs, copy variants with click-to-edit slots, localhost URL previews, calibration questions, or a sketch canvas whose drawings return as PNGs — and the human rates, edits, answers or draws in the browser, then submits structured feedback the agent reads with get_feedback before writing production code. It documents setup for Claude Code, Codex, OpenCode, Pi and Cursor, and a .tastelab/tastelab.toml file can inject your project's design tokens, CSS files and fonts into sketches. The security model binds localhost only, sandboxes sketches without same-origin access, and restricts URL items to localhost; it is a new v0.1-era project (created 9 Dec 2026), so expect rough edges."
+  },
+  {
+    "title": "Talos Engine",
+    "week": "10–17 Dec 2026",
+    "url": "https://talosengine.ai/",
+    "sharer": "simply_roo",
+    "date": "17 Dec",
+    "categories": [
+      "ai-tool",
+      "dev-tool"
+    ],
+    "brief": "Talos Engine is a Rust game engine built specifically for vibe-coding games with an AI assistant: Claude Code, Codex, Cursor or another MCP agent gets the same tools the editor uses, builds scenes, scripts and screens, play-tests the game toward its goals with a built-in playtester and critic, and lands every change as a diff you approve or revert in one click. The simulation is deterministic for replayable bug verification, it can run many headless instances in parallel for agent testing, and it exports to Windows and Linux today with WebGPU web builds in preview.",
+    "id": "talos-engine",
+    "warning": "Early access is invite-only beta (editor Windows-only, Mac/mobile/console later), the 0.8 s launch, 174 MB install and 2–3x faster / fewer-token agent figures are vendor-reported and unverified, and beta licensing terms are still settling ahead of planned paid plans in March 2027.",
+    "details": "Talos Engine is a Rust game engine from Cadarn Inc. built for AI coding assistants such as Claude Code, Codex and Cursor to build, play-test and fix games and training simulations through the engine's own MCP server, with a visual editor for humans where every agent change appears in an activity feed with a diff and one-click revert. A critic checks each write before it runs and a built-in playtester (the Argus visibility layer) plays toward goals and reports where it got stuck; the deterministic simulation replays exact inputs for bug verification, many headless instances can run in parallel on CPU for multi-agent testing, rendering is wgpu/Vulkan with real-time global illumination and ray-traced effects, and rollback multiplayer is in preview. Vendor-reported figures include a 174 MB Windows install, 0.8 seconds from editor launch to playing, and agents completing tasks 2-3x faster on a third to half the tokens versus legacy engines in the team's own head-to-head tests — all unverified. Early access is invite-only beta with a Windows editor, Windows/Linux exports and WebGPU web export in preview (Mac, mobile and consoles later); the beta is free including commercial use, with paid plans targeted for 1 March 2027 and a planned free Community tier under revenue/funding thresholds."
+  },
+  {
+    "title": "Koi Compute",
+    "week": "providers",
+    "url": "https://koicompute.co/stream",
+    "sharer": "Febryan | フェブリアン",
+    "date": "16 Dec",
+    "categories": [
+      "providers"
+    ],
+    "brief": "Koi Compute's Stream is an OpenAI-compatible API for open models paid per token from the same prepaid credit as its GPUs: point any OpenAI or Anthropic SDK (or Claude Code/Cursor) at api.koicompute.co/v1, with streaming, tool calls and JSON output on the models marked for them. The live price list (also at GET /v1/models with no key) runs from DeepSeek V4.1 Flash at $0.02/$0.12 per 1M input/output tokens with $0.001 cached reads up to Kimi K3.1 Pro at $0.40/$2.00, and Koi says it records only model, token counts and cost, never prompts or replies.",
+    "id": "koi-compute",
+    "warning": "Prices and tokens-per-second figures are vendor-reported and unverified, access runs on prepaid credit shared with GPU rental, and the no-prompt-retention claim is the vendor's own.",
+    "details": "Koi Compute's Stream is an OpenAI-compatible inference API for open models, paid per token from the same prepaid credit as Koi's GPU rentals: create a key in the console, add credit, and point an OpenAI or Anthropic SDK — or Claude Code, Cursor and similar tools — at https://api.koicompute.co/v1, with streaming, tool calls and JSON output supported on the models marked for them. The public price list, also served live at GET /v1/models with no API key, is vendor-reported in USD per 1M tokens: DeepSeek V4.1 Flash 1214 at $0.02 input / $0.001 cached / $0.12 output (vendor-reported 251 tokens/sec, 1M context), GLM-5.3-Flash at $0.04/$0.008/$0.15, GLM-5.3 at $0.13/$0.03/$0.48, GLM-5.4 at $0.30/$0.06/$1.00, and Kimi K3.1 Pro at $0.40/$0.08/$2.00. The console shows per-request cost, Koi says it records only which model, how many tokens and what it cost — never prompts or replies — and if you outgrow per-token serving, a vLLM template serves a model on your own rented GPU behind the same API, billed per second. All prices, speeds and privacy claims are vendor-reported and unverified."
+  },
+  {
+    "title": "Anthropic SDK for Rust",
+    "week": "17–24 Dec 2026",
+    "url": "https://github.com/anthropics/anthropic-sdk-rust",
+    "sharer": "asx",
+    "date": "18 Dec",
+    "categories": [
+      "ai-tool",
+      "github"
+    ],
+    "brief": "Anthropic's official Rust client library for the Claude API, now in public beta and installed with `cargo add anthropic`: typed requests and responses for the Messages API (and Claude Managed Agents, per the announcement), an async Tokio-based client that reads ANTHROPIC_API_KEY from the environment, and Cargo features per cloud platform. It replaces the community-built 0.0.x crate of the same name, which its author handed over and archived.",
+    "id": "anthropic-sdk-for-rust",
+    "warning": "Public beta pre-release software — Anthropic warns minor releases before 1.0 may include breaking changes (0.2.0 already reshaped parts of the API on day one); requires Rust 1.94.1+, a C compiler for the default TLS library, and a Tokio runtime.",
+    "details": "The Anthropic SDK for Rust is Anthropic's official client library for the Claude API, in public beta since 16 December 2026 and licensed Apache-2.0. Install it with cargo add anthropic (plus Tokio with the macros and rt-multi-thread features); Client::from_env reads ANTHROPIC_API_KEY, and requests are built from typed values such as MessageCreateParams, Model and MessageParam, then sent with client.messages().create(params).await, covering the full Messages API and, per Anthropic's announcement, Claude Managed Agents, with beta features behind a typed client.beta() surface and per-platform Cargo features for cloud providers such as Amazon Bedrock and Vertex AI. Requirements are Rust 1.94.1 or later, a C compiler for the default TLS library, and a Tokio runtime for the default HTTP client; full docs live at platform.claude.com/docs/en/api/sdks/rust with a docs.rs reference for every type, method and Cargo feature. The anthropic crate name previously belonged to a community SDK by Abdelhamid Bakhta, who handed it over and archived his version; 0.0.9 and below are that community API and 0.1.0 onward is Anthropic's with a different API, so old code and tutorials will not compile against it. Anthropic labels it pre-release software and warns that minor releases before 1.0 may include breaking changes, which 0.2.0 demonstrated on the first day, so pinning an exact version is prudent."
+  },
+  {
+    "title": "Origami Studio",
+    "week": "17–24 Dec 2026",
+    "url": "https://github.com/facebookincubator/origami-oss",
+    "sharer": "simply_roo",
+    "date": "18 Dec",
+    "categories": [
+      "dev-tool",
+      "github"
+    ],
+    "brief": "Meta's Origami Studio — the macOS design and prototyping tool used for over a decade to turn interface ideas into interactive on-device experiences — is now open-source (Apache-2.0): lay out an interface on the canvas, connect gestures, logic and animation in the patch editor, and the engine evaluates the graph every frame and renders live on screen or mirrored to a phone. The repo holds the macOS editor, the Core Animation renderer, the cross-platform C++ engine, and Origami Viewer, the iOS app that plays prototypes on iPhone/iPad; the free app itself downloads from origami.design.",
+    "id": "origami-studio",
+    "warning": "Building from source needs an Apple-silicon Mac and the latest Xcode, downloads about 1 GB of pinned dependencies, and takes roughly 15 minutes the first time; the repo is a single initial commit, so contribution flow and release cadence are unproven.",
+    "details": "Origami Studio is Meta's macOS design and prototyping tool, used internally and across the industry for over a decade, now open-sourced under Apache-2.0 in the facebookincubator/origami-oss repository. You lay out an interface on the canvas, connect gestures, logic and animation in the patch editor, and the engine evaluates the graph every frame and renders the result live, so an interaction can be tried on screen or mirrored to a phone and changed on the spot. The repository contains the macOS editor (Objective-C/Swift, AppKit), the Core Animation renderer, the cross-platform C++ engine (xplat/diamond: engine, foundation types, FlatBuffers schemas, networking, JavaScript and shader support, media), and Origami Viewer, a small iOS app that plays prototypes on iPhone or iPad and mirrors them live from Studio over USB or the local network. If you only want to use it, the free app downloads from origami.design with tutorials; building from source needs an Apple-silicon Mac with the latest Xcode, then ./build.sh --build downloads pinned third-party dependencies (about 1 GB) and build tools, generates the Xcode project, and builds the app in roughly 15 minutes the first time, ad-hoc signed with no Apple developer account needed. Contributions require signing Meta's Contributor License Agreement, and third-party code keeps its own licenses."
+  },
+  {
+    "title": "Humanoit",
+    "week": "17–24 Dec 2026",
+    "url": "https://github.com/azakhary/humanoit",
+    "sharer": "simply_roo",
+    "date": "18 Dec",
+    "categories": [
+      "dev-tool",
+      "github"
+    ],
+    "brief": "Humanoit is an open-source (MIT) 3D character editor that runs in a desktop browser tab, bringing MetaHuman-style body/face sculpting (down to iris, teeth and hands), Ornatrix-style strand hair grooming, and Marvelous Designer-style 2D-pattern garment design with cloth simulation into one Three.js workspace. You shape, dress, pose and animate one character in one project, then export a rigged GLB, an animation-rig GLB, an OBJ, measurements CSV or a viewport PNG, with an MCP guide for connecting an AI assistant.",
+    "id": "humanoit",
+    "warning": "The local Humanoit Companion helper is required even for the first character (Node.js 22.12+, first setup downloads up to about 186 MB), it runs only in desktop Chrome/Edge, and only Humanoit's own code/docs are MIT — bundled third-party assets and character files keep their own terms, so check them before sharing exports.",
+    "details": "Humanoit is an open-source 3D character editor by Avetis Zakharyan that runs in a desktop Chrome or Edge tab, combining three workflows that usually live in separate commercial tools: MetaHuman Creator-style body and face sculpting (proportions, face landmarks and expressions, iris, teeth and hands), Ornatrix-style strand-based hair grooming (choose a hairstyle, edit locks, tint strands), and Marvelous Designer-style garment design (draw 2D pattern panels, sew them together, simulate cloth drape, then change the character's proportions and check the fit again). It is built with Three.js, poses and animates characters (an animation library, hand posing, voice-to-face per the announcement), and exports an editable .humanoit project, a rigged GLB in the current pose, an animation-rig GLB with clips, an OBJ surface model, a measurements CSV, or a PNG viewport image; an MCP guide covers connecting an AI assistant, and there is a clothing skill in the repo. Running it locally needs Node.js 22.12 or newer (npm ci, npm run dev, open localhost:5848/editor) and the Humanoit Companion helper is required even for the first character: it prepares character files on your computer and runs optional tools such as cloth simulation, with first setup downloading up to about 186 MB of editor files plus installers. Humanoit's original code, documentation and three Soft Porcelain v1 texture maps are MIT-licensed, but third-party components and assets have their own terms, listed in the editor under About Humanoit, so check asset terms before sharing a project or export. No AI account is required."
+  },
+  {
+    "title": "Cinetic",
+    "week": "17–24 Dec 2026",
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "sharer": "simply_roo",
+    "date": "18 Dec",
+    "categories": [
+      "ai-tool",
+      "github"
+    ],
+    "brief": "Cinetic v3 is an open-source (MIT) motion-design skill for coding agents: give Codex or Claude Code a brief for a launch film, feature demo, product update or explainer, and Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export — you get the film and the code to change it. Install as a standalone skill (`npx skills add Leonxlnx/cinetic --skill cinetic-studio`) or as Codex/Claude Code plugins that also bundle the Cinetic 2 Remotion kit, with direction guides for launch, lettering/motion, eight compositing effects, sound matching and pace/export review.",
+    "id": "cinetic",
+    "warning": "Rendering locally needs Python 3.10+ and FFmpeg with libx264/ffprobe (plus numpy/scipy/skia-python/uharfbuzz/opencv for the full toolset), results depend on your agent and renderer rather than being one-click, and the Studio sound catalog links recordings under their own terms — check each licence before shipping a film.",
+    "details": "Cinetic v3 is an MIT-licensed motion-design skill for coding agents by Leon Lin: you brief your agent on a launch film, feature demo, product update or explainer, and Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export, delivering both the finished film and the editable code behind it (the default landscape format is 1920 by 1080 at 60 fps, adjustable in the brief). Install the standalone skill with npx skills add Leonxlnx/cinetic --skill cinetic-studio, copy skills/cinetic-studio into your agent's skills directory, or add the Codex CLI and Claude Code plugins from the repo's marketplaces; both plugins also bundle the Cinetic 2 Remotion kit for existing React/Remotion projects. Inside v3, direction guides cover launch treatment and timed script rehearsal against reading time, lettering and motion with measured baselines and spacing, eight compositing effects with runnable examples, a local listening room for matching music levels and checking effects alone, and pace review with side-by-side playback and export checks; the direction guides are renderer-agnostic, while the bundled local tools use Python 3.10 or later with FFmpeg (libx264 and ffprobe) and optionally numpy, scipy, skia-python, uharfbuzz and opencv-python-headless. The launch film and its third-party assets are separate from the skill package, and the Studio sound catalog links recordings under their own terms, so check each recording's licence and credits before shipping a film that uses it."
+  },
+  {
+    "title": "jevdrive",
+    "week": "17–24 Dec 2026",
+    "url": "https://github.com/awesamarth/jevdrive",
+    "sharer": "simply_roo",
+    "date": "18 Dec",
+    "categories": [
+      "ai-tool",
+      "github"
+    ],
+    "brief": "jevdrive is an open-source (MIT) computer-use layer for AI agents on macOS: your agent hands it a goal in words, TypeSafe's Jev model picks each step in about half a second for a fraction of a cent, and Cua Driver performs it in the background through the app's accessibility tree or the browser page, with the agent stepping back in only to supply text or when Jev is unsure. It works in native apps and in your own logged-in browser (in its own tab), installs with `npm install -g jevdrive`, and plugs into Claude Code, Codex and Pi over MCP, plus CLI and library interfaces.",
+    "id": "jevdrive",
+    "warning": "Alpha and macOS-only (its Cua build is Apple-silicon only), it clicks without asking so destructive actions still need your own confirmation, it needs a TypeSafe API key plus Accessibility/Screen Recording permissions, and the speed/cost comparisons are the author's small spot check, not a benchmark.",
+    "details": "jevdrive is an open-source (MIT), alpha-stage computer-use layer for AI agents on macOS, built on Cua Driver and powered by TypeSafe's Jev model. Instead of your agent paying a full model turn per click, it hands jevdrive a goal stated as an end state (for example, the Bluetooth page open in System Settings); each step, jevdrive reads the window through Cua Driver's accessibility tree or a semantic snapshot of the browser page, turns it into a list of candidate actions, and asks Jev which action comes next and whether the goal is already reached, performing the chosen action in the background and handing back to the agent only when text must be supplied or Jev is unsure. It works in native apps and in your own Chrome, Brave, Edge, Chromium, Vivaldi or Opera with your logins, opening its own tab and never touching your other tabs (browser tasks otherwise run in a fresh throwaway profile), and exposes MCP tools (run_task, run_tasks, resume, status, stop) registered with Claude Code, Codex/ChatGPT desktop and Pi during setup, plus a CLI that prints JSON and a library API. Install requires macOS, Node.js 22+ or Bun, and a TypeSafe API key: npm install -g jevdrive, then jevdrive setup installs or checks Cua Driver (offering jevdrive's Apple-silicon build, checksum-pinned), walks through Accessibility and Screen Recording permissions, and saves the key locally. Results are reported as done (an exact success check matched), unverified (Jev judged completion, with a final view to confirm), or handoff (needs text, unsure, or no progress), and runs are logged locally. The author-reported spot check (one Mac, median of five runs, not a benchmark) found click-heavy tasks finishing faster and cheaper than ChatGPT Computer Use or Cua Driver used directly; Jev clicks without asking, so destructive actions still need your own confirmation, and passwords should never be passed as inputs."
+  },
+  {
+    "title": "Graphiti",
+    "week": "17–24 Dec 2026",
+    "url": "https://github.com/getzep/graphiti",
+    "sharer": "simply_roo",
+    "date": "18 Dec",
+    "categories": [
+      "ai-tool",
+      "github"
+    ],
+    "brief": "Graphiti is Zep's open-source (Apache-2.0) Python framework for building temporal knowledge graphs for AI agents: it continuously integrates interactions and structured/unstructured data into a context graph where every fact has a validity window and traces back to its source episode, queried with hybrid semantic, keyword and graph-traversal retrieval. The 1.0 release commits to a stable public API with type hierarchies for entities and edges, concurrent ingestion, and embedded database options alongside Neo4j, FalkorDB and Amazon Neptune backends, plus reference MCP and REST servers.",
+    "id": "graphiti",
+    "warning": "Self-hosted only — you supply and operate the graph database, LLM and embedder (it works best with structured-output models), the reference servers ship with no authentication or prompt-injection protection, and anonymous telemetry is opt-out rather than off by default.",
+    "details": "Graphiti is Zep's open-source (Apache-2.0) Python framework for building and querying temporal context graphs for AI agents, the graph-construction layer inside Zep's enterprise context platform. Unlike static knowledge graphs or batch RAG, it continuously integrates user interactions and structured and unstructured data into a graph of entities with evolving summaries, facts and relationships that each carry a validity window (when they became true and when they were superseded), and episodes, the raw ingested data every derived fact traces back to; retrieval combines semantic embeddings, BM25 keyword search and graph traversal, with prescribed ontology via Pydantic entity and edge types or structure learned from the data. The 1.0 release (December 2026) commits to a stable public API under semantic versioning, adds entity and edge type hierarchies (an Employee can also be a Person), concurrent ingestion of several episodes into one graph, cleaned-up search and graph operations, and a migration prompt you can paste into a coding agent to upgrade. It is self-hosted: pip install graphiti-core on Python 3.11 or later, bring your own graph database (Neo4j 5.26, FalkorDB 1.1.2, Amazon Neptune, or embedded options such as Relate and FalkorDB Lite that need no separate server), LLM and embedder, working best with structured-output models from OpenAI, Anthropic, Gemini or OpenAI-compatible providers; reference MCP and REST servers are included but ship with no authentication, authorization or prompt-injection protection, and anonymous usage telemetry is opt-out. Zep's managed layer adds users, threads, governance and serving at scale on top; Graphiti itself is the framework you operate inside your own application."
+  },
+  {
+    "title": "Elyx",
+    "week": "17–24 Dec 2026",
+    "url": "https://elyx.design/",
+    "sharer": "simply_roo",
+    "date": "18 Dec",
+    "categories": [
+      "ai-tool",
+      "dev-tool"
+    ],
+    "brief": "Elyx is a design editor for the agentic era that keeps design files as human-readable plain text in your repo next to your code: a full canvas editor (layers, inspector, stack/grid layouts, components with unlimited instance overrides, tokens, variants) for macOS, Windows and Linux, plus a free CLI and Claude Code/Codex plugins so any agent or model can edit designs without a capped MCP server. Real React components import straight onto the canvas and stay in sync, every change lives in Git, and its in-editor agents (Jets) can explore layouts and variants side by side on the canvas.",
+    "id": "elyx",
+    "warning": "Just out of beta; the editor, CLI and bring-your-own-agent use are free, but multi-Jet collaboration, share links, commenting and Git worktrees are Pro at €20 per seat/month (EUR, taxes may apply), real-time collaboration/scheduling/extensions are still coming soon, and agent provider costs and limits still apply.",
+    "details": "Elyx is a design editor built for working with AI agents, out of beta in December 2026, with the editor free for macOS, Windows and Linux and a free CLI that works with any agent, model or harness (plugins for Claude Code and Codex included, using your existing subscriptions). Designs live as human-readable, documented plain-text .elyx files in your repo beside your code rather than in a vendor cloud, so agents get the canvas as context, teammates can diff design against implementation, and drift between the two can be caught automatically; real React components import directly onto the canvas and stay in sync when the code changes, and tokens can be shared between Elyx and React in either direction. The editor itself has layers, an inspector, stack and grid layouts that reflow like CSS, code components, and components whose instances can be overridden without detaching; its in-editor agents, called Jets, work on the canvas from first ideas to finishing touches, exploring layouts or variants side by side, and an agent can also edit a design from anywhere via the CLI, share a preview, or sync code. Sharing freezes a design in the moment with pinned comments and no sign-up for viewers. The editor, CLI and bring-your-own-agent use are always free; Pro, at a vendor-reported €20 per seat per month in euros with taxes possibly applying, adds collaborating with multiple Jets on one canvas, share links, commenting and Git worktrees, with real-time collaboration, scheduling and extensions listed as coming soon."
+  },
+  {
+    "title": "Lynxtron",
+    "week": "17–24 Dec 2026",
+    "url": "https://github.com/lynx-family/lynxtron",
+    "sharer": "simply_roo",
+    "date": "18 Dec",
+    "categories": [
+      "dev-tool",
+      "github"
+    ],
+    "brief": "Lynxtron is an open-source (Apache-2.0) framework for building desktop apps with Lynx and Node.js — think Electron with the Chromium rendering layer replaced by Lynx: you keep the Electron main-process APIs (app lifecycle, menus, trays, dialogs, clipboard, shell) and npm native modules, write the UI with ReactLynx/VueLynx instead of HTML, and ship without bundling a browser engine. Douyin's Windows desktop app already runs on it in production, and the announcement reports its cold start falling from 19.0s to 10.8s, with a hello-world app downloading 82% smaller and using 57% less RAM than Electron.",
+    "id": "lynxtron",
+    "warning": "Young and fast-moving (0.0.x releases; Linux x64 support is newer than macOS/Windows), the UI is Lynx elements rather than HTML so existing Electron renderer code does not carry over, and the size/memory figures are vendor-reported from the announcement and unverified.",
+    "details": "Lynxtron is an open-source (Apache-2.0) desktop-app framework from the Lynx family that fuses Node.js with the Lynx runtime instead of Chromium: the main process keeps Electron's APIs and behaviour (app lifecycle, menus, trays, dialogs, clipboard, shell, preload scripts, npm native modules rebuilt with @lynx-js/lynxtron-rebuild), while windows are LynxWindow instances loading a compiled Lynx bundle whose UI is built with ReactLynx or VueLynx elements rather than HTML. Because no browser engine ships with the app, the vendor-reported announcement figures are much smaller downloads and memory use — a hello-world app 82% smaller and using 57% less RAM than Electron, and Douyin's production Windows desktop app cutting cold start from 19.0s to 10.8s after moving to Lynxtron; these numbers are vendor-reported and unverified. Start with npm create @lynx-js/lynxtron@latest, package with @lynx-js/lynxtron-builder (which reuses electron-builder.yml), and share Lynx UI code across desktop, mobile and web. It is young (0.0.x releases in December 2026), recommends macOS and Windows for development, and existing Electron renderer code needs rewriting as Lynx UI even though main-process code largely carries over."
+  },
+  {
+    "title": "Agensh",
+    "week": "17–24 Dec 2026",
+    "url": "https://github.com/microsoft/agensh",
+    "sharer": "asx",
+    "date": "18 Dec",
+    "categories": [
+      "ai-tool",
+      "github"
+    ],
+    "brief": "Agensh is Microsoft's open-source (MIT) decentralized multi-agent harness that scales to 1,024 agents with no central orchestrator: agents discover and claim sub-tasks, share findings, verify results and merge progress asynchronously through a shared Gitea workspace, Mattermost messaging and shared context, with Copilot, Codex, Claude Code and Pi supported as single-agent backends. On the five hardest ProgramBench tasks the team reports mean test-pass rates rising from 19.31% with 1 agent to 28.78% with 128, and the 1.5 release shows 16-agent teams beating a single agent on cost- and time-performance Pareto frontiers at equal agent-hours.",
+    "id": "agensh",
+    "warning": "A research harness, not a turnkey product — reproducing the experiments needs the Gitea/Mattermost infrastructure and large model budgets (the headline runs used six-hour budgets at high reasoning effort), and all benchmark figures are author-reported and unverified.",
+    "details": "Agensh is Microsoft's open-source (MIT) decentralized multi-agent harness, designed to scale a team of coding agents to 1,024 workers without a central orchestrator: agents discover and claim sub-tasks, share findings, verify each other's results and merge progress asynchronously, coordinated through a shared Gitea workspace, Mattermost messaging and a shared-context mechanism adapted from DeLM, with Copilot, Codex, Claude Code and Pi as the underlying single-agent harnesses. The repository holds the core infrastructure, custom skills/plugins, task-specific experiment scripts, a reproduction guide and the arXiv preprint (2609.26781). Author-reported results on the five hardest ProgramBench tasks (GPT-5.6-sol, high reasoning, six-hour budget, no internet) show mean test-pass rate rising from 19.31% with 1 agent to 28.78% with 128 agents, and on Pandoc from 33.89% (1 agent) to 55.06% (1,024 agents); Agensh 1.5 reports 16-agent teams improving both cost- and time-performance Pareto frontiers over a single agent at equal agent-hours. All figures are author-reported and unverified, and running it means operating the Gitea/Mattermost stack and paying for very large model budgets, so it is best read as research infrastructure and a coordination pattern rather than a turnkey product."
+  },
+  {
+    "title": "Rattle",
+    "week": "17–24 Dec 2026",
+    "url": "https://github.com/anthropics/rattle",
+    "sharer": "asx",
+    "date": "18 Dec",
+    "categories": [
+      "dev-tool",
+      "github"
+    ],
+    "brief": "Rattle is Anthropic's open-source (Apache-2.0) research-preview language: a Rust-like, dependently-typed systems language where functions carry `requires`/`ensures` contracts written in its AnTT proof assistant, aiming at end-to-end verification from source down to the executable's bytes on the target processor, with a fully verified self-hosted O3 backend and a formal x86/Linux processor model (in Lean and AnTT) that boots Linux and runs GCC, Python, nginx and Doom. The repo bundles the compiler, AnTT (which has checked nearly all of Lean's Mathlib, 230,000+ theorems), the processor model, verified demos (a compiler, zlib, a ray tracer) and agent skills for working with a model.",
+    "id": "rattle",
+    "warning": "Research preview, explicitly not maintained and not accepting contributions; it is not security audited, both Rattle and AnTT have known holes, proofs end at a model of x86/Linux whose match with real hardware is tested rather than proved, and it currently targets x86-64 Linux only with no package registry.",
+    "details": "Rattle is Anthropic's open-source (Apache-2.0) research-preview programming language: Rust-like syntax and borrow checking (following Polonius), but dependently typed, with functions annotated by requires/ensures contracts expressed in AnTT, its companion dependent type theory and proof assistant, so callers prove obligations such as index bounds instead of paying for runtime checks. Contracts lift into proof obligations over Rattle's MIR, the verified self-hosted O3 backend must prove it preserves semantics down to x86 Linux executable bytes, and a formal model of x86 processors and Linux processes (in both Lean and AnTT) boots Linux to a shell and runs GCC, Python, Java, nginx and Doom. Demos include a verified compiler from a small expression language, a verified zlib the authors report decompressing about 1.5x as fast as libdeflate in a preliminary benchmark, and a verified ray tracer; AnTT has checked nearly all of Lean's Mathlib (over 230,000 theorems). Anthropic states plainly that Rattle is a research preview, not maintained, not accepting contributions and not security audited: Rattle and AnTT have known holes, the frontend to MIR is trusted, proofs end at a processor model tested rather than proved against real hardware, and only x86-64 Linux (no glibc) is supported, with Bazel monorepo builds and no package registry. Agent Skills are included for working on Rattle or AnTT with an AI model."
+  },
+  {
+    "title": "omp pass",
+    "week": "providers",
+    "url": "https://pass.omp.sh/",
+    "sharer": "thelaggingway",
+    "date": "18 Dec",
+    "categories": [
+      "providers"
+    ],
+    "brief": "omp pass is a flat-priced subscription that puts four frontier models — Gemini 4 Neon, DeepSeek V4.1 Flash, Opus 5.5 and Astra 6.3 — inside the omp coding-agent CLI on one sign-in (`omp login`), with Spotlight tool-output ranking (vendor-reported 41% fewer tool-result tokens), Jev and web search included in every plan. Plans run Core $9.89/mo ($60 of starting usage), Pro $49.89/mo ($350) and Max $98.99/mo ($1,000, plus `/fast` and `/ultrafast` on supported models) when billed quarterly, with higher monthly-billing prices and no extra charges beyond the flat price.",
+    "id": "omp-pass",
+    "warning": "Access is through the omp CLI rather than a general API key, usage allowances and the Spotlight/speed figures are vendor-reported and unverified, and DeepSeek runs on omp's own infra with zero data retention claimed — check what retention applies to the other models before sending sensitive code.",
+    "details": "omp pass is the subscription layer for omp, the coding-agent CLI from Stencil Labs (whose acquisition by fal was announced the same day): install with curl -fsSL https://omp.sh/install | sh, sign in once with omp login, and one flat-priced pass covers four frontier models inside omp — Gemini 4 Neon, DeepSeek V4.1 Flash, Opus 5.5 and Astra 6.3 — plus Spotlight, Jev and web search on every plan. Spotlight ranks and trims tool output by attention and compacts old context, which the vendor reports as 41% fewer tool-result tokens in live omp sessions (vendor-reported, unverified), and DeepSeek V4.1 Flash runs on omp's own infrastructure at a vendor-reported 400+ tokens a second with zero data retention claimed. Quarterly-billed plans are Core $9.89/mo starting with $60 of usage, Pro $49.89/mo with $350, and Max $98.99/mo with $1,000 plus /fast and /ultrafast on supported models; monthly billing costs more ($14.99/$64.99/$124.99), upgrades are prorated, downgrades apply next period, cancellation is one click keeping access through the paid period, and a Billing Delegate can pay without seeing sessions. It is access inside the omp CLI rather than a general-purpose API key, and all prices, allowances and performance figures are vendor-reported in USD and should be verified on the plans page."
+  },
+  {
+    "title": "Boundless Inference",
+    "week": "providers",
+    "url": "https://inference.boundless.network/plans",
+    "sharer": "thelaggingway",
+    "date": "19 Dec",
+    "categories": [
+      "providers"
+    ],
+    "brief": "Boundless Inference serves open-weight models (including GLM-5.3 Flash, DeepSeek V4.1 Flash 1017 and Kimi K3.1 Pro) over OpenAI Chat Completions, the Codex-compatible Responses subset and the Anthropic Messages API, sold as monthly plans that include more usage than they cost: Starter $19/mo for $25 of usage, Pro $49 for $100, Max $199 for $500 and Mega $499 for $1,250, with endpoints in the US, EU and Asia and zero data retention. New Unlimited tiers (Max Unlimited $199/mo, Mega Unlimited $499/mo) remove the monthly cap on eligible hosted models for a personal key, paced by sustained-usage and concurrency limits rather than capped.",
+    "id": "boundless-inference",
+    "warning": "Prices, multipliers and the zero-data-retention claim are vendor-reported and unverified; Unlimited excludes Team keys, background requests and Claude/GPT models, bursts can return Retry-After waits, and pay-per-use overage is off unless an admin enables it.",
+    "details": "Boundless Inference is an inference provider serving open-weight models — including GLM-5.3 Flash, DeepSeek V4.1 Flash 1017 and Kimi K3.1 Pro — over OpenAI Chat Completions, the Codex-compatible Responses subset and the Anthropic Messages API, with exact token counts on every response so charges can be recomputed from the published rate card. Fixed monthly plans include more usage than they cost (vendor-reported): Starter $19/mo for $25 of usage, Pro $49 for $100, Max $199 for $500 with priority routing, and Mega $499 for $1,250, all with endpoints in the US, EU and Asia and zero data retention claimed. The newer Unlimited tiers, Max Unlimited at $199/mo and Mega Unlimited at $499/mo (Mega with at least 3x the sustained usage and concurrency of Max), remove the monthly cap on eligible Boundless-hosted open models for a personal key, pacing sustained usage and concurrency instead of capping; Unlimited excludes Team keys, background requests and Claude/GPT models, bursts may return Retry-After waits, and pay-per-use overage stays off unless an admin enables it. All prices, multipliers and retention claims are vendor-reported in USD and unverified; an account is required to check out."
+  },
+  {
     "title": "Annnimate",
     "week": "1–8 Oct 2026",
     "url": "https://annnimate.com",

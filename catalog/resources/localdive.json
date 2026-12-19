@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "localdive",
+  "title": "localdive",
+  "canonical_url": "https://github.com/EschatiaLabs/localdive",
+  "brief": "localdive is a fully local, free and open-source (Apache-2.0) voice computer-use assistant for Mac, Windows and Linux: it stays ready in the background listening, answers on screen or aloud, and carries out tasks by clicking, typing, scrolling and opening apps, with a local decision model picking each action in one forward pass and a grounding model pointing and clicking. The four parts (voice, clicker, decision model, language model) are swappable and usable separately — including just the clicker from the CLI or an MCP client — and installs run through npm, Homebrew, Scoop or uv with Ollama-served local model profiles.",
+  "caveat": "Screen and audio stay local only with local endpoints, model downloads are sizable depending on profile (tiny CPU/8 GB up to max 24 GB GPU), Linux needs an X11 session in this release, and an always-listening microphone needs muting when you do not want it hearing you.",
+  "details": "localdive is a fully local, free and open-source (Apache-2.0) voice computer-use assistant for macOS, Windows and Linux, installed via npx/npm, Homebrew, Scoop or uv and paired with Ollama 0.12.11+ for the default local model profiles. It stays resident in the tray/menu bar listening (mutable, with optional start-at-login), keeps listening while it thinks and works, can be interrupted mid-task, and offers Do mode (click, type, scroll, drag, open apps), Show-me mode (point and explain, never click), and typed input. Architecturally it splits into four swappable local parts — voice (VoxCPM or sherpa-onnx Kokoro/Piper/Moonshine), the Deixis clicker/pointer, a decision model that picks each action in one forward pass from first-token logprobs (with an optional LLM planner loop), and an optional language model for replies — and any subset can run alone, including only the clicker from the CLI, an MCP server, or a Hermes Agent plugin. Model profiles range from tiny (CPU, 8 GB RAM) to max (24 GB GPU or 32 GB Apple Silicon); Linux currently needs X11 for input and capture. Screen and audio stay on your machine with local endpoints, but always-listening operation and model downloads are real costs, and performance claims are author-reported and unverified.",
+  "resource_type": "repository",
+  "topics": [
+    "ai-agents",
+    "app-development"
+  ],
+  "use_cases": [
+    "automate-workflows"
+  ],
+  "interfaces": [
+    "desktop",
+    "cli",
+    "mcp"
+  ],
+  "technologies": [
+    "ollama",
+    "mcp-protocol",
+    "python"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "10–17 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo"
+  },
+  "shared_on": "2026-12-16",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "agensh",
+  "title": "Agensh",
+  "canonical_url": "https://github.com/microsoft/agensh",
+  "brief": "Agensh is Microsoft's open-source (MIT) decentralized multi-agent harness that scales to 1,024 agents with no central orchestrator: agents discover and claim sub-tasks, share findings, verify results and merge progress asynchronously through a shared Gitea workspace, Mattermost messaging and shared context, with Copilot, Codex, Claude Code and Pi supported as single-agent backends. On the five hardest ProgramBench tasks the team reports mean test-pass rates rising from 19.31% with 1 agent to 28.78% with 128, and the 1.5 release shows 16-agent teams beating a single agent on cost- and time-performance Pareto frontiers at equal agent-hours.",
+  "caveat": "A research harness, not a turnkey product — reproducing the experiments needs the Gitea/Mattermost infrastructure and large model budgets (the headline runs used six-hour budgets at high reasoning effort), and all benchmark figures are author-reported and unverified.",
+  "details": "Agensh is Microsoft's open-source (MIT) decentralized multi-agent harness, designed to scale a team of coding agents to 1,024 workers without a central orchestrator: agents discover and claim sub-tasks, share findings, verify each other's results and merge progress asynchronously, coordinated through a shared Gitea workspace, Mattermost messaging and a shared-context mechanism adapted from DeLM, with Copilot, Codex, Claude Code and Pi as the underlying single-agent harnesses. The repository holds the core infrastructure, custom skills/plugins, task-specific experiment scripts, a reproduction guide and the arXiv preprint (2609.26781). Author-reported results on the five hardest ProgramBench tasks (GPT-5.6-sol, high reasoning, six-hour budget, no internet) show mean test-pass rate rising from 19.31% with 1 agent to 28.78% with 128 agents, and on Pandoc from 33.89% (1 agent) to 55.06% (1,024 agents); Agensh 1.5 reports 16-agent teams improving both cost- and time-performance Pareto frontiers over a single agent at equal agent-hours. All figures are author-reported and unverified, and running it means operating the Gitea/Mattermost stack and paying for very large model budgets, so it is best read as research infrastructure and a coordination pattern rather than a turnkey product.",
+  "resource_type": "repository",
+  "topics": [
+    "ai-agents",
+    "developer-tools"
+  ],
+  "use_cases": [
+    "manage-agents",
+    "generate-code"
+  ],
+  "interfaces": [
+    "cli"
+  ],
+  "technologies": [
+    "claude-code"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "17–24 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "asx"
+  },
+  "shared_on": "2026-12-18",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

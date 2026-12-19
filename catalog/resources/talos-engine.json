@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "talos-engine",
+  "title": "Talos Engine",
+  "canonical_url": "https://talosengine.ai/",
+  "brief": "Talos Engine is a Rust game engine built specifically for vibe-coding games with an AI assistant: Claude Code, Codex, Cursor or another MCP agent gets the same tools the editor uses, builds scenes, scripts and screens, play-tests the game toward its goals with a built-in playtester and critic, and lands every change as a diff you approve or revert in one click. The simulation is deterministic for replayable bug verification, it can run many headless instances in parallel for agent testing, and it exports to Windows and Linux today with WebGPU web builds in preview.",
+  "caveat": "Early access is invite-only beta (editor Windows-only, Mac/mobile/console later), the 0.8 s launch, 174 MB install and 2–3x faster / fewer-token agent figures are vendor-reported and unverified, and beta licensing terms are still settling ahead of planned paid plans in March 2027.",
+  "details": "Talos Engine is a Rust game engine from Cadarn Inc. built for AI coding assistants such as Claude Code, Codex and Cursor to build, play-test and fix games and training simulations through the engine's own MCP server, with a visual editor for humans where every agent change appears in an activity feed with a diff and one-click revert. A critic checks each write before it runs and a built-in playtester (the Argus visibility layer) plays toward goals and reports where it got stuck; the deterministic simulation replays exact inputs for bug verification, many headless instances can run in parallel on CPU for multi-agent testing, rendering is wgpu/Vulkan with real-time global illumination and ray-traced effects, and rollback multiplayer is in preview. Vendor-reported figures include a 174 MB Windows install, 0.8 seconds from editor launch to playing, and agents completing tasks 2-3x faster on a third to half the tokens versus legacy engines in the team's own head-to-head tests — all unverified. Early access is invite-only beta with a Windows editor, Windows/Linux exports and WebGPU web export in preview (Mac, mobile and consoles later); the beta is free including commercial use, with paid plans targeted for 1 March 2027 and a planned free Community tier under revenue/funding thresholds.",
+  "resource_type": "tool",
+  "topics": [
+    "ai-agents",
+    "app-development"
+  ],
+  "use_cases": [
+    "generate-code",
+    "create-media"
+  ],
+  "interfaces": [
+    "desktop",
+    "mcp"
+  ],
+  "technologies": [
+    "rust",
+    "mcp-protocol",
+    "typescript"
+  ],
+  "license": null,
+  "open_source": null,
+  "display_period": "10–17 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "dev-tool"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo"
+  },
+  "shared_on": "2026-12-17",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

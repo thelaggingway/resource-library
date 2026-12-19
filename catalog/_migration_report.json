@@ -1,6 +1,6 @@
 {
-  "migrated": 541,
-  "source_rows": 541,
+  "migrated": 563,
+  "source_rows": 563,
   "order_preserved": true,
   "all_fields_equal": true,
   "rows": [
@@ -4211,6 +4211,358 @@
       "all_equal": true,
       "shared_on": "2026-12-16",
       "date_evidence": "posted '16 Dec' within documented #providers lifetime 2026-07-20..2026-09-25 (raw/providers_2026-07-20_to_2026-09-25.md)"
+    },
+    {
+      "id": "intel-texture-set-neural-compression-tsnc",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-16",
+      "date_evidence": "posted '16 Dec' inside week label '10–17 Dec 2026'"
+    },
+    {
+      "id": "lachesis",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-16",
+      "date_evidence": "posted '16 Dec' inside week label '10–17 Dec 2026'"
+    },
+    {
+      "id": "freefall",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-16",
+      "date_evidence": "posted '16 Dec' inside week label '10–17 Dec 2026'"
+    },
+    {
+      "id": "opensky",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-16",
+      "date_evidence": "posted '16 Dec' inside week label '10–17 Dec 2026'"
+    },
+    {
+      "id": "altitude",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-16",
+      "date_evidence": "posted '16 Dec' inside week label '10–17 Dec 2026'"
+    },
+    {
+      "id": "localdive",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-16",
+      "date_evidence": "posted '16 Dec' inside week label '10–17 Dec 2026'"
+    },
+    {
+      "id": "indra-ocr",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-16",
+      "date_evidence": "posted '16 Dec' inside week label '10–17 Dec 2026'"
+    },
+    {
+      "id": "tastelab",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-16",
+      "date_evidence": "posted '16 Dec' inside week label '10–17 Dec 2026'"
+    },
+    {
+      "id": "talos-engine",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-17",
+      "date_evidence": "posted '17 Dec' inside week label '10–17 Dec 2026'"
+    },
+    {
+      "id": "koi-compute",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-16",
+      "date_evidence": "posted '16 Dec' within documented #providers lifetime 2026-07-20..2026-09-25 (raw/providers_2026-07-20_to_2026-09-25.md)"
+    },
+    {
+      "id": "anthropic-sdk-for-rust",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-18",
+      "date_evidence": "posted '18 Dec' inside week label '17–24 Dec 2026'"
+    },
+    {
+      "id": "origami-studio",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-18",
+      "date_evidence": "posted '18 Dec' inside week label '17–24 Dec 2026'"
+    },
+    {
+      "id": "humanoit",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-18",
+      "date_evidence": "posted '18 Dec' inside week label '17–24 Dec 2026'"
+    },
+    {
+      "id": "cinetic",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-18",
+      "date_evidence": "posted '18 Dec' inside week label '17–24 Dec 2026'"
+    },
+    {
+      "id": "jevdrive",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-18",
+      "date_evidence": "posted '18 Dec' inside week label '17–24 Dec 2026'"
+    },
+    {
+      "id": "graphiti",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-18",
+      "date_evidence": "posted '18 Dec' inside week label '17–24 Dec 2026'"
+    },
+    {
+      "id": "elyx",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-18",
+      "date_evidence": "posted '18 Dec' inside week label '17–24 Dec 2026'"
+    },
+    {
+      "id": "lynxtron",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-18",
+      "date_evidence": "posted '18 Dec' inside week label '17–24 Dec 2026'"
+    },
+    {
+      "id": "agensh",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-18",
+      "date_evidence": "posted '18 Dec' inside week label '17–24 Dec 2026'"
+    },
+    {
+      "id": "rattle",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-18",
+      "date_evidence": "posted '18 Dec' inside week label '17–24 Dec 2026'"
+    },
+    {
+      "id": "omp-pass",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-18",
+      "date_evidence": "posted '18 Dec' within documented #providers lifetime 2026-07-20..2026-09-25 (raw/providers_2026-07-20_to_2026-09-25.md)"
+    },
+    {
+      "id": "boundless-inference",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-19",
+      "date_evidence": "posted '19 Dec' within documented #providers lifetime 2026-07-20..2026-09-25 (raw/providers_2026-07-20_to_2026-09-25.md)"
     },
     {
       "id": "annnimate",

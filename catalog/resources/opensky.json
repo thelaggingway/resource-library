@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "opensky",
+  "title": "Opensky",
+  "canonical_url": "https://github.com/saadkamal/opensky",
+  "brief": "Opensky is a free, open-source (MIT) AI desktop agent for macOS, Windows and Linux: tell it what to do by voice or text and it opens apps, points at buttons, clicks, scrolls and types across windows, using ChatGPT through Codex, Gemini Live screen streaming, your own OpenAI-compatible model server, or fully offline with Ollama and Whisper. Downloads are signed (and notarized on Mac), built-in local commands need no account or API key, and it includes saved workflows, review prompts before proposed actions, and a stop control in the bar or tray.",
+  "caveat": "Live voice modes share your microphone and primary screen with the chosen provider even while you are silent, Linux Wayland support varies by compositor (Hyprland guide, experimental niri/Sway mode), and hosted-model costs are on top of the free app.",
+  "details": "Opensky is a free, open-source (MIT) AI desktop agent for macOS, Windows and Linux, distributed as signed downloads (Mac also notarized) with in-app update checks. You drive it by voice or text from a compact bar (Ctrl+Space) and it opens apps, points at controls, clicks, scrolls and types across windows, choosing per connection between ChatGPT through Codex, Gemini Live live screen/audio streaming, a custom OpenAI-compatible model server, or fully offline operation with a local Ollama vision model plus Whisper. Built-in local commands (label, open, click by number) work with no account or API key, saved workflows repeat local command sequences, review prompts let you approve proposed actions, and a Stop control in the bar or tray ends a session; onboarding walks through Accessibility, Screen Recording and Microphone permissions, with dedicated guides for Hyprland/Omarchy, GNOME Wayland, and an experimental niri/Sway mode. Interface and command languages are broad (74 README languages). Live modes share microphone and primary screen with the provider even while silent, hosted models can cost extra, and the comparison and latency claims against Skydive are author-reported and unverified.",
+  "resource_type": "repository",
+  "topics": [
+    "ai-agents",
+    "app-development"
+  ],
+  "use_cases": [
+    "automate-workflows"
+  ],
+  "interfaces": [
+    "desktop"
+  ],
+  "technologies": [
+    "ollama"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "10–17 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo"
+  },
+  "shared_on": "2026-12-16",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}
