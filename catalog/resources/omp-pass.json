@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "id": "omp-pass",
+  "title": "omp pass",
+  "canonical_url": "https://pass.omp.sh/",
+  "brief": "omp pass is a flat-priced subscription that puts four frontier models — Gemini 4 Neon, DeepSeek V4.1 Flash, Opus 5.5 and Astra 6.3 — inside the omp coding-agent CLI on one sign-in (`omp login`), with Spotlight tool-output ranking (vendor-reported 41% fewer tool-result tokens), Jev and web search included in every plan. Plans run Core $9.89/mo ($60 of starting usage), Pro $49.89/mo ($350) and Max $98.99/mo ($1,000, plus `/fast` and `/ultrafast` on supported models) when billed quarterly, with higher monthly-billing prices and no extra charges beyond the flat price.",
+  "caveat": "Access is through the omp CLI rather than a general API key, usage allowances and the Spotlight/speed figures are vendor-reported and unverified, and DeepSeek runs on omp's own infra with zero data retention claimed — check what retention applies to the other models before sending sensitive code.",
+  "details": "omp pass is the subscription layer for omp, the coding-agent CLI from Stencil Labs (whose acquisition by fal was announced the same day): install with curl -fsSL https://omp.sh/install | sh, sign in once with omp login, and one flat-priced pass covers four frontier models inside omp — Gemini 4 Neon, DeepSeek V4.1 Flash, Opus 5.5 and Astra 6.3 — plus Spotlight, Jev and web search on every plan. Spotlight ranks and trims tool output by attention and compacts old context, which the vendor reports as 41% fewer tool-result tokens in live omp sessions (vendor-reported, unverified), and DeepSeek V4.1 Flash runs on omp's own infrastructure at a vendor-reported 400+ tokens a second with zero data retention claimed. Quarterly-billed plans are Core $9.89/mo starting with $60 of usage, Pro $49.89/mo with $350, and Max $98.99/mo with $1,000 plus /fast and /ultrafast on supported models; monthly billing costs more ($14.99/$64.99/$124.99), upgrades are prorated, downgrades apply next period, cancellation is one click keeping access through the paid period, and a Billing Delegate can pay without seeing sessions. It is access inside the omp CLI rather than a general-purpose API key, and all prices, allowances and performance figures are vendor-reported in USD and should be verified on the plans page.",
+  "resource_type": "provider",
+  "topics": [
+    "inference",
+    "ai-agents"
+  ],
+  "use_cases": [
+    "run-inference",
+    "generate-code"
+  ],
+  "interfaces": [
+    "cli",
+    "web"
+  ],
+  "technologies": [],
+  "license": null,
+  "open_source": null,
+  "display_period": "providers",
+  "legacy_categories": [
+    "providers"
+  ],
+  "source": {
+    "channel": "providers",
+    "sharer": "thelaggingway"
+  },
+  "shared_on": "2026-12-18",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

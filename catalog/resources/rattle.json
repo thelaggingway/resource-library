@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "rattle",
+  "title": "Rattle",
+  "canonical_url": "https://github.com/anthropics/rattle",
+  "brief": "Rattle is Anthropic's open-source (Apache-2.0) research-preview language: a Rust-like, dependently-typed systems language where functions carry `requires`/`ensures` contracts written in its AnTT proof assistant, aiming at end-to-end verification from source down to the executable's bytes on the target processor, with a fully verified self-hosted O3 backend and a formal x86/Linux processor model (in Lean and AnTT) that boots Linux and runs GCC, Python, nginx and Doom. The repo bundles the compiler, AnTT (which has checked nearly all of Lean's Mathlib, 230,000+ theorems), the processor model, verified demos (a compiler, zlib, a ray tracer) and agent skills for working with a model.",
+  "caveat": "Research preview, explicitly not maintained and not accepting contributions; it is not security audited, both Rattle and AnTT have known holes, proofs end at a model of x86/Linux whose match with real hardware is tested rather than proved, and it currently targets x86-64 Linux only with no package registry.",
+  "details": "Rattle is Anthropic's open-source (Apache-2.0) research-preview programming language: Rust-like syntax and borrow checking (following Polonius), but dependently typed, with functions annotated by requires/ensures contracts expressed in AnTT, its companion dependent type theory and proof assistant, so callers prove obligations such as index bounds instead of paying for runtime checks. Contracts lift into proof obligations over Rattle's MIR, the verified self-hosted O3 backend must prove it preserves semantics down to x86 Linux executable bytes, and a formal model of x86 processors and Linux processes (in both Lean and AnTT) boots Linux to a shell and runs GCC, Python, Java, nginx and Doom. Demos include a verified compiler from a small expression language, a verified zlib the authors report decompressing about 1.5x as fast as libdeflate in a preliminary benchmark, and a verified ray tracer; AnTT has checked nearly all of Lean's Mathlib (over 230,000 theorems). Anthropic states plainly that Rattle is a research preview, not maintained, not accepting contributions and not security audited: Rattle and AnTT have known holes, the frontend to MIR is trusted, proofs end at a processor model tested rather than proved against real hardware, and only x86-64 Linux (no glibc) is supported, with Bazel monorepo builds and no package registry. Agent Skills are included for working on Rattle or AnTT with an AI model.",
+  "resource_type": "repository",
+  "topics": [
+    "developer-tools",
+    "security",
+    "testing"
+  ],
+  "use_cases": [
+    "test-software"
+  ],
+  "interfaces": [
+    "cli"
+  ],
+  "technologies": [
+    "rust"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "17–24 Dec 2026",
+  "legacy_categories": [
+    "dev-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "asx"
+  },
+  "shared_on": "2026-12-18",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

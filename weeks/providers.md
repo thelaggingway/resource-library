@@ -1,6 +1,6 @@
 # Inference providers — curated from CheapInfra #providers
 
-143 curated providers, with briefs.
+145 curated providers, with briefs.
 
 ## Isoquant
 - URL: https://isoquant.ai/
@@ -403,6 +403,18 @@
 - Shared by: Febryan | フェブリアン (16 Dec)
 - Categories: providers
 - Brief: Koi Compute's Stream is an OpenAI-compatible API for open models paid per token from the same prepaid credit as its GPUs: point any OpenAI or Anthropic SDK (or Claude Code/Cursor) at api.koicompute.co/v1, with streaming, tool calls and JSON output on the models marked for them. The live price list (also at GET /v1/models with no key) runs from DeepSeek V4.1 Flash at $0.02/$0.12 per 1M input/output tokens with $0.001 cached reads up to Kimi K3.1 Pro at $0.40/$2.00, and Koi says it records only model, token counts and cost, never prompts or replies.
+
+## omp pass
+- URL: https://pass.omp.sh/
+- Shared by: thelaggingway (18 Dec)
+- Categories: providers
+- Brief: omp pass is a flat-priced subscription that puts four frontier models — Gemini 4 Neon, DeepSeek V4.1 Flash, Opus 5.5 and Astra 6.3 — inside the omp coding-agent CLI on one sign-in (`omp login`), with Spotlight tool-output ranking (vendor-reported 41% fewer tool-result tokens), Jev and web search included in every plan. Plans run Core $9.89/mo ($60 of starting usage), Pro $49.89/mo ($350) and Max $98.99/mo ($1,000, plus `/fast` and `/ultrafast` on supported models) when billed quarterly, with higher monthly-billing prices and no extra charges beyond the flat price.
+
+## Boundless Inference
+- URL: https://inference.boundless.network/plans
+- Shared by: thelaggingway (19 Dec)
+- Categories: providers
+- Brief: Boundless Inference serves open-weight models (including GLM-5.3 Flash, DeepSeek V4.1 Flash 1017 and Kimi K3.1 Pro) over OpenAI Chat Completions, the Codex-compatible Responses subset and the Anthropic Messages API, sold as monthly plans that include more usage than they cost: Starter $19/mo for $25 of usage, Pro $49 for $100, Max $199 for $500 and Mega $499 for $1,250, with endpoints in the US, EU and Asia and zero data retention. New Unlimited tiers (Max Unlimited $199/mo, Mega Unlimited $499/mo) remove the monthly cap on eligible hosted models for a personal key, paced by sustained-usage and concurrency limits rather than capped.
 
 ## Prism Inference
 - URL: https://prisminference.com/pricing

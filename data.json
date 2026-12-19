@@ -4083,6 +4083,79 @@
     "details": "Elyx is a design editor built for working with AI agents, out of beta in December 2026, with the editor free for macOS, Windows and Linux and a free CLI that works with any agent, model or harness (plugins for Claude Code and Codex included, using your existing subscriptions). Designs live as human-readable, documented plain-text .elyx files in your repo beside your code rather than in a vendor cloud, so agents get the canvas as context, teammates can diff design against implementation, and drift between the two can be caught automatically; real React components import directly onto the canvas and stay in sync when the code changes, and tokens can be shared between Elyx and React in either direction. The editor itself has layers, an inspector, stack and grid layouts that reflow like CSS, code components, and components whose instances can be overridden without detaching; its in-editor agents, called Jets, work on the canvas from first ideas to finishing touches, exploring layouts or variants side by side, and an agent can also edit a design from anywhere via the CLI, share a preview, or sync code. Sharing freezes a design in the moment with pinned comments and no sign-up for viewers. The editor, CLI and bring-your-own-agent use are always free; Pro, at a vendor-reported €20 per seat per month in euros with taxes possibly applying, adds collaborating with multiple Jets on one canvas, share links, commenting and Git worktrees, with real-time collaboration, scheduling and extensions listed as coming soon."
   },
   {
+    "title": "Lynxtron",
+    "week": "17–24 Dec 2026",
+    "url": "https://github.com/lynx-family/lynxtron",
+    "sharer": "simply_roo",
+    "date": "18 Dec",
+    "categories": [
+      "dev-tool",
+      "github"
+    ],
+    "brief": "Lynxtron is an open-source (Apache-2.0) framework for building desktop apps with Lynx and Node.js — think Electron with the Chromium rendering layer replaced by Lynx: you keep the Electron main-process APIs (app lifecycle, menus, trays, dialogs, clipboard, shell) and npm native modules, write the UI with ReactLynx/VueLynx instead of HTML, and ship without bundling a browser engine. Douyin's Windows desktop app already runs on it in production, and the announcement reports its cold start falling from 19.0s to 10.8s, with a hello-world app downloading 82% smaller and using 57% less RAM than Electron.",
+    "id": "lynxtron",
+    "warning": "Young and fast-moving (0.0.x releases; Linux x64 support is newer than macOS/Windows), the UI is Lynx elements rather than HTML so existing Electron renderer code does not carry over, and the size/memory figures are vendor-reported from the announcement and unverified.",
+    "details": "Lynxtron is an open-source (Apache-2.0) desktop-app framework from the Lynx family that fuses Node.js with the Lynx runtime instead of Chromium: the main process keeps Electron's APIs and behaviour (app lifecycle, menus, trays, dialogs, clipboard, shell, preload scripts, npm native modules rebuilt with @lynx-js/lynxtron-rebuild), while windows are LynxWindow instances loading a compiled Lynx bundle whose UI is built with ReactLynx or VueLynx elements rather than HTML. Because no browser engine ships with the app, the vendor-reported announcement figures are much smaller downloads and memory use — a hello-world app 82% smaller and using 57% less RAM than Electron, and Douyin's production Windows desktop app cutting cold start from 19.0s to 10.8s after moving to Lynxtron; these numbers are vendor-reported and unverified. Start with npm create @lynx-js/lynxtron@latest, package with @lynx-js/lynxtron-builder (which reuses electron-builder.yml), and share Lynx UI code across desktop, mobile and web. It is young (0.0.x releases in December 2026), recommends macOS and Windows for development, and existing Electron renderer code needs rewriting as Lynx UI even though main-process code largely carries over."
+  },
+  {
+    "title": "Agensh",
+    "week": "17–24 Dec 2026",
+    "url": "https://github.com/microsoft/agensh",
+    "sharer": "asx",
+    "date": "18 Dec",
+    "categories": [
+      "ai-tool",
+      "github"
+    ],
+    "brief": "Agensh is Microsoft's open-source (MIT) decentralized multi-agent harness that scales to 1,024 agents with no central orchestrator: agents discover and claim sub-tasks, share findings, verify results and merge progress asynchronously through a shared Gitea workspace, Mattermost messaging and shared context, with Copilot, Codex, Claude Code and Pi supported as single-agent backends. On the five hardest ProgramBench tasks the team reports mean test-pass rates rising from 19.31% with 1 agent to 28.78% with 128, and the 1.5 release shows 16-agent teams beating a single agent on cost- and time-performance Pareto frontiers at equal agent-hours.",
+    "id": "agensh",
+    "warning": "A research harness, not a turnkey product — reproducing the experiments needs the Gitea/Mattermost infrastructure and large model budgets (the headline runs used six-hour budgets at high reasoning effort), and all benchmark figures are author-reported and unverified.",
+    "details": "Agensh is Microsoft's open-source (MIT) decentralized multi-agent harness, designed to scale a team of coding agents to 1,024 workers without a central orchestrator: agents discover and claim sub-tasks, share findings, verify each other's results and merge progress asynchronously, coordinated through a shared Gitea workspace, Mattermost messaging and a shared-context mechanism adapted from DeLM, with Copilot, Codex, Claude Code and Pi as the underlying single-agent harnesses. The repository holds the core infrastructure, custom skills/plugins, task-specific experiment scripts, a reproduction guide and the arXiv preprint (2609.26781). Author-reported results on the five hardest ProgramBench tasks (GPT-5.6-sol, high reasoning, six-hour budget, no internet) show mean test-pass rate rising from 19.31% with 1 agent to 28.78% with 128 agents, and on Pandoc from 33.89% (1 agent) to 55.06% (1,024 agents); Agensh 1.5 reports 16-agent teams improving both cost- and time-performance Pareto frontiers over a single agent at equal agent-hours. All figures are author-reported and unverified, and running it means operating the Gitea/Mattermost stack and paying for very large model budgets, so it is best read as research infrastructure and a coordination pattern rather than a turnkey product."
+  },
+  {
+    "title": "Rattle",
+    "week": "17–24 Dec 2026",
+    "url": "https://github.com/anthropics/rattle",
+    "sharer": "asx",
+    "date": "18 Dec",
+    "categories": [
+      "dev-tool",
+      "github"
+    ],
+    "brief": "Rattle is Anthropic's open-source (Apache-2.0) research-preview language: a Rust-like, dependently-typed systems language where functions carry `requires`/`ensures` contracts written in its AnTT proof assistant, aiming at end-to-end verification from source down to the executable's bytes on the target processor, with a fully verified self-hosted O3 backend and a formal x86/Linux processor model (in Lean and AnTT) that boots Linux and runs GCC, Python, nginx and Doom. The repo bundles the compiler, AnTT (which has checked nearly all of Lean's Mathlib, 230,000+ theorems), the processor model, verified demos (a compiler, zlib, a ray tracer) and agent skills for working with a model.",
+    "id": "rattle",
+    "warning": "Research preview, explicitly not maintained and not accepting contributions; it is not security audited, both Rattle and AnTT have known holes, proofs end at a model of x86/Linux whose match with real hardware is tested rather than proved, and it currently targets x86-64 Linux only with no package registry.",
+    "details": "Rattle is Anthropic's open-source (Apache-2.0) research-preview programming language: Rust-like syntax and borrow checking (following Polonius), but dependently typed, with functions annotated by requires/ensures contracts expressed in AnTT, its companion dependent type theory and proof assistant, so callers prove obligations such as index bounds instead of paying for runtime checks. Contracts lift into proof obligations over Rattle's MIR, the verified self-hosted O3 backend must prove it preserves semantics down to x86 Linux executable bytes, and a formal model of x86 processors and Linux processes (in both Lean and AnTT) boots Linux to a shell and runs GCC, Python, Java, nginx and Doom. Demos include a verified compiler from a small expression language, a verified zlib the authors report decompressing about 1.5x as fast as libdeflate in a preliminary benchmark, and a verified ray tracer; AnTT has checked nearly all of Lean's Mathlib (over 230,000 theorems). Anthropic states plainly that Rattle is a research preview, not maintained, not accepting contributions and not security audited: Rattle and AnTT have known holes, the frontend to MIR is trusted, proofs end at a processor model tested rather than proved against real hardware, and only x86-64 Linux (no glibc) is supported, with Bazel monorepo builds and no package registry. Agent Skills are included for working on Rattle or AnTT with an AI model."
+  },
+  {
+    "title": "omp pass",
+    "week": "providers",
+    "url": "https://pass.omp.sh/",
+    "sharer": "thelaggingway",
+    "date": "18 Dec",
+    "categories": [
+      "providers"
+    ],
+    "brief": "omp pass is a flat-priced subscription that puts four frontier models — Gemini 4 Neon, DeepSeek V4.1 Flash, Opus 5.5 and Astra 6.3 — inside the omp coding-agent CLI on one sign-in (`omp login`), with Spotlight tool-output ranking (vendor-reported 41% fewer tool-result tokens), Jev and web search included in every plan. Plans run Core $9.89/mo ($60 of starting usage), Pro $49.89/mo ($350) and Max $98.99/mo ($1,000, plus `/fast` and `/ultrafast` on supported models) when billed quarterly, with higher monthly-billing prices and no extra charges beyond the flat price.",
+    "id": "omp-pass",
+    "warning": "Access is through the omp CLI rather than a general API key, usage allowances and the Spotlight/speed figures are vendor-reported and unverified, and DeepSeek runs on omp's own infra with zero data retention claimed — check what retention applies to the other models before sending sensitive code.",
+    "details": "omp pass is the subscription layer for omp, the coding-agent CLI from Stencil Labs (whose acquisition by fal was announced the same day): install with curl -fsSL https://omp.sh/install | sh, sign in once with omp login, and one flat-priced pass covers four frontier models inside omp — Gemini 4 Neon, DeepSeek V4.1 Flash, Opus 5.5 and Astra 6.3 — plus Spotlight, Jev and web search on every plan. Spotlight ranks and trims tool output by attention and compacts old context, which the vendor reports as 41% fewer tool-result tokens in live omp sessions (vendor-reported, unverified), and DeepSeek V4.1 Flash runs on omp's own infrastructure at a vendor-reported 400+ tokens a second with zero data retention claimed. Quarterly-billed plans are Core $9.89/mo starting with $60 of usage, Pro $49.89/mo with $350, and Max $98.99/mo with $1,000 plus /fast and /ultrafast on supported models; monthly billing costs more ($14.99/$64.99/$124.99), upgrades are prorated, downgrades apply next period, cancellation is one click keeping access through the paid period, and a Billing Delegate can pay without seeing sessions. It is access inside the omp CLI rather than a general-purpose API key, and all prices, allowances and performance figures are vendor-reported in USD and should be verified on the plans page."
+  },
+  {
+    "title": "Boundless Inference",
+    "week": "providers",
+    "url": "https://inference.boundless.network/plans",
+    "sharer": "thelaggingway",
+    "date": "19 Dec",
+    "categories": [
+      "providers"
+    ],
+    "brief": "Boundless Inference serves open-weight models (including GLM-5.3 Flash, DeepSeek V4.1 Flash 1017 and Kimi K3.1 Pro) over OpenAI Chat Completions, the Codex-compatible Responses subset and the Anthropic Messages API, sold as monthly plans that include more usage than they cost: Starter $19/mo for $25 of usage, Pro $49 for $100, Max $199 for $500 and Mega $499 for $1,250, with endpoints in the US, EU and Asia and zero data retention. New Unlimited tiers (Max Unlimited $199/mo, Mega Unlimited $499/mo) remove the monthly cap on eligible hosted models for a personal key, paced by sustained-usage and concurrency limits rather than capped.",
+    "id": "boundless-inference",
+    "warning": "Prices, multipliers and the zero-data-retention claim are vendor-reported and unverified; Unlimited excludes Team keys, background requests and Claude/GPT models, bursts can return Retry-After waits, and pay-per-use overage is off unless an admin enables it.",
+    "details": "Boundless Inference is an inference provider serving open-weight models — including GLM-5.3 Flash, DeepSeek V4.1 Flash 1017 and Kimi K3.1 Pro — over OpenAI Chat Completions, the Codex-compatible Responses subset and the Anthropic Messages API, with exact token counts on every response so charges can be recomputed from the published rate card. Fixed monthly plans include more usage than they cost (vendor-reported): Starter $19/mo for $25 of usage, Pro $49 for $100, Max $199 for $500 with priority routing, and Mega $499 for $1,250, all with endpoints in the US, EU and Asia and zero data retention claimed. The newer Unlimited tiers, Max Unlimited at $199/mo and Mega Unlimited at $499/mo (Mega with at least 3x the sustained usage and concurrency of Max), remove the monthly cap on eligible Boundless-hosted open models for a personal key, pacing sustained usage and concurrency instead of capping; Unlimited excludes Team keys, background requests and Claude/GPT models, bursts may return Retry-After waits, and pay-per-use overage stays off unless an admin enables it. All prices, multipliers and retention claims are vendor-reported in USD and unverified; an account is required to check out."
+  },
+  {
     "title": "Annnimate",
     "week": "1–8 Oct 2026",
     "url": "https://annnimate.com",

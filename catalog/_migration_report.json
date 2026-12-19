@@ -1,6 +1,6 @@
 {
-  "migrated": 558,
-  "source_rows": 558,
+  "migrated": 563,
+  "source_rows": 563,
   "order_preserved": true,
   "all_fields_equal": true,
   "rows": [
@@ -4483,6 +4483,86 @@
       "all_equal": true,
       "shared_on": "2026-12-18",
       "date_evidence": "posted '18 Dec' inside week label '17–24 Dec 2026'"
+    },
+    {
+      "id": "lynxtron",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-18",
+      "date_evidence": "posted '18 Dec' inside week label '17–24 Dec 2026'"
+    },
+    {
+      "id": "agensh",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-18",
+      "date_evidence": "posted '18 Dec' inside week label '17–24 Dec 2026'"
+    },
+    {
+      "id": "rattle",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-18",
+      "date_evidence": "posted '18 Dec' inside week label '17–24 Dec 2026'"
+    },
+    {
+      "id": "omp-pass",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-18",
+      "date_evidence": "posted '18 Dec' within documented #providers lifetime 2026-07-20..2026-09-25 (raw/providers_2026-07-20_to_2026-09-25.md)"
+    },
+    {
+      "id": "boundless-inference",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-19",
+      "date_evidence": "posted '19 Dec' within documented #providers lifetime 2026-07-20..2026-09-25 (raw/providers_2026-07-20_to_2026-09-25.md)"
     },
     {
       "id": "annnimate",
