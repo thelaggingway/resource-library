@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "id": "openhack",
+  "title": "OpenHack",
+  "canonical_url": "https://github.com/openhackai/OpenHack",
+  "brief": "OpenHack is an open-source (AGPL-3.0) local AI security scanner that does two things from one dashboard (127.0.0.1:6969) and CLI: source scans that map a codebase, assign focused reviews, challenge each candidate finding and hand you a proof of concept to run yourself, and — new in v2.1 — pentests of a running web app inside a Docker sandbox whose only exit is an egress proxy limited to in-scope hosts, where each finding must be reproduced by a separate agent with a working proof-of-concept script before it counts. It runs on your own provider (OpenAI, Anthropic or Morph API keys, any OpenAI-compatible endpoint, or an existing Claude Code / Codex login for source scans) with per-scan time and spend limits, and scan history, findings and configuration stay in a local workspace with no account needed.",
+  "caveat": "Only test systems you are authorized to test; pentests need Docker plus OpenAI, Morph or an OpenAI-compatible endpoint — a Claude Code / Codex subscription cannot run a pentest yet, despite the announcement's framing — and the \"#1\" ranking and PentestBench figures are vendor-reported on OpenHack's own benchmark and unverified. macOS/Linux only (Windows deferred until publisher signing is ready; Linux builds target glibc, not Alpine/musl), and the selected AI provider processes the source excerpts or requests each review needs.",
+  "details": "OpenHack (v2.1.1 at collection) is a single standalone executable for macOS and Linux that combines a local source-code security scanner with a pentester for running web apps, driven from a browser dashboard on 127.0.0.1:6969 or the terminal. Source scans map the codebase, split it into focused reviews, challenge candidate findings and produce a proof of concept to run yourself; pentests map a target's pages and API routes, attack them from a Docker sandbox that can only reach in-scope hosts through an egress proxy, and only count a finding once a separate agent reproduces it with a working proof-of-concept script, with every request carrying an X-OpenHack-Engagement header so target owners can recognise the traffic. You bring the model: OpenAI, Anthropic or Morph API keys, any OpenAI-compatible endpoint, or an existing Claude Code / Codex login — though subscriptions currently work for source scans only, while pentests need OpenAI, Morph or an OpenAI-compatible endpoint plus Docker — and each scan runs under time and spend limits you set (a $50 default cap where prices are known), with history and findings kept in a local workspace. The \"#1 open source pentest harness\" claim and PentestBench detection figures are vendor-reported on OpenHack's own benchmark and unverified, and automatic fixes, business-impact assessment and Slack integration are reserved for the enterprise OpenHack Pro tier.",
+  "resource_type": "repository",
+  "topics": [
+    "security",
+    "ai-agents",
+    "developer-tools"
+  ],
+  "use_cases": [
+    "test-software",
+    "search-code"
+  ],
+  "interfaces": [
+    "cli",
+    "web"
+  ],
+  "technologies": [
+    "docker",
+    "openai-api",
+    "anthropic-api",
+    "claude-code",
+    "typescript"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "17–24 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo"
+  },
+  "shared_on": "2026-12-19",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

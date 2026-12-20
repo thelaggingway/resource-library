@@ -288,11 +288,11 @@
   "expect_top5": [
    "gemini-api-cli",
    "cliproxyapi",
-   "teamai-cli",
-   "alysis-code"
+   "noca",
+   "teamai-cli"
   ],
   "expect_none": false,
-  "note": "re-reviewed 2026-11-26 against 478-record catalog; new Gemini API CLI (genuine CLI for the Gemini API) legitimately ranks #1, shifting boat to #6"
+  "note": "re-reviewed 2026-12-20 against 565-record catalog: NOCA's Go CLI is the product's primary interface and legitimately ties cliproxyapi/teamai-cli at #3, shifting alysis-code out of the top 5 (previously re-reviewed 2026-11-26, Gemini API CLI #1)"
  },
  {
   "query": "browser extension",
