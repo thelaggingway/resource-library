@@ -89,7 +89,7 @@
    "artificial-analysis-deepseek-v4-1-flash-providers",
    "artificial-analysis-glm-5-3-flash-providers",
    "prime-intellect-inference",
-   "fast-inference"
+   "llm24"
   ],
   "expect_none": false,
   "note": "re-reviewed 2026-11-25 against 475-record catalog after PR B cleanup; fast-inference (genuine inference provider) legitimately enters #5, pushing pi-coralbricks-provider (an npm plugin) to #6"

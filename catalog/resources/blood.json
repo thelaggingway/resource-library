@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "id": "blood",
+  "title": "Blood",
+  "canonical_url": "https://github.com/anomalyco/blood",
+  "brief": "Blood is a safe systems programming language with zero `unsafe`, typed effects and capabilities (functions declare the services they need and the errors they can fail with), ownership and value semantics with no garbage collector, and an incremental, definition-addressed compiler designed to re-type-check and re-run affected tests in milliseconds. Five pure-Blood CLI replacements are already live for macOS and Linux — bgrep (ripgrep), bfd (fd), bdu (du/dua/dust), bjq (jq/jaq) and bawk (gawk/mawk), installable individually or via Homebrew — while the full compiler and standard-library source is still to drop.",
+  "caveat": "At collection the repo contained only the README, license (MIT) and issue templates — the compiler/stdlib source had not landed yet, so the language itself cannot be built or evaluated from source today; the CLI tools' speed/memory figures are vendor-reported benchmarks and unverified.",
+  "details": "Blood is a new systems programming language from anomalyco built around safety without an escape hatch: the compiler, standard library and its tools are written in safe Blood with zero unsafe blocks. Functions declare typed effects and capabilities — the services they need (filesystem, network, tasks, arena) and the errors they can fail with — and the language uses ownership with value semantics and no garbage collector for fast native binaries with predictable memory use. Its compiler is incremental and definition-addressed, storing the program by definition so type-checking, ownership verification and affected tests can rerun in milliseconds. What you can use today is five pure-Blood CLI replacements for macOS and Linux (Windows via the project site): bgrep for ripgrep, bfd for fd, bdu for du/dua/dust, bjq for jq/jaq and bawk for gawk/mawk, installable individually or together via Homebrew; the README's speed and memory comparisons against the originals are vendor-reported and unverified. The full compiler and standard-library source had not yet been released at collection — the repo held the README, MIT license and issue templates — so Blood is currently a set of tools to try and a language to watch rather than one you can build with from source.",
+  "resource_type": "repository",
+  "topics": [
+    "developer-tools"
+  ],
+  "use_cases": [
+    "search-code"
+  ],
+  "interfaces": [
+    "cli"
+  ],
+  "technologies": [],
+  "license": null,
+  "open_source": null,
+  "display_period": "17–24 Dec 2026",
+  "legacy_categories": [
+    "dev-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "Thoor"
+  },
+  "shared_on": "2026-12-21",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "leaseweb-vps",
+  "title": "Leaseweb VPS",
+  "canonical_url": "https://www.leaseweb.com/en/products-services/cloud/virtual-private-server",
+  "brief": "Leaseweb's VPS hosting runs on AMD EPYC processors with NVMe storage and a 10 Gbps uplink, managed through a customer portal and API for configuration, monitoring, snapshots, reboot/reinstall and power control, with root SSH access, a KVM console, DDoS protection and a free basic firewall included. It is a mainstream, sovereignty-focused hosting option (data stays in the chosen location, optional Acronis backups and Plesk/cPanel control panels) for developers who want a conventional VPS rather than a budget or AI-specific provider.",
+  "caveat": "Vendor-reported delivery is within 10 minutes, but a first order may take longer due to KYC verification; each VPS gets one public IPv4 address and additional IPv4 addresses cannot be added, and downgrades are not possible (upgrades only).",
+  "details": "Leaseweb is a long-running infrastructure-as-a-service and cloud provider, and this page covers its virtual private server line: VPS instances on AMD EPYC processors with fast NVMe storage and a 10 Gbps uplink, positioned on flexibility, scalability and local data sovereignty. Instances are managed through the Leaseweb customer portal and an API that can list, power on/off, reboot and reinstall servers, with root access over encrypted SSH, a KVM console for when networking is broken, included DDoS protection and a free basic firewall, and optional Acronis backups and Plesk or cPanel control panels (the page listed panel pricing starting at €8.25 and €17.50 respectively, in euros). Vendor-reported delivery is within 10 minutes of ordering, though a first order with a Leaseweb sales entity may take longer due to KYC verification; each VPS includes one public IPv4 and one IPv6 address, additional IPv4 addresses cannot be added, storage can be upgraded through the portal but downgrades are not possible, and a basic SLA is included with higher tiers available. It suits developers who want a conventional, compliance-friendly VPS from an established host rather than a budget or AI-specific provider.",
+  "resource_type": "service-platform",
+  "topics": [
+    "cloud-infrastructure"
+  ],
+  "use_cases": [
+    "provision-infrastructure",
+    "deploy-applications"
+  ],
+  "interfaces": [
+    "web",
+    "api"
+  ],
+  "technologies": [],
+  "license": null,
+  "open_source": null,
+  "display_period": "17–24 Dec 2026",
+  "legacy_categories": [
+    "web-app"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "ROman"
+  },
+  "shared_on": "2026-12-21",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

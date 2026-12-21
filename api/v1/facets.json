@@ -1,12 +1,12 @@
 {
   "resource_type": {
-    "repository": 171,
+    "repository": 172,
     "provider": 145,
     "tool": 87,
     "article-guide": 51,
     "library-framework": 44,
-    "directory-gallery": 33,
-    "service-platform": 28,
+    "directory-gallery": 34,
+    "service-platform": 29,
     "documentation": 3,
     "dataset": 2,
     "template-starter": 1,
@@ -14,11 +14,11 @@
   },
   "topic": {
     "ai-agents": 240,
-    "inference": 206,
-    "developer-tools": 150,
+    "inference": 207,
+    "developer-tools": 152,
     "design": 56,
     "frontend": 55,
-    "cloud-infrastructure": 35,
+    "cloud-infrastructure": 36,
     "productivity": 24,
     "app-development": 21,
     "security": 21,
@@ -31,7 +31,7 @@
     "observability": 6
   },
   "use_case": {
-    "run-inference": 175,
+    "run-inference": 176,
     "manage-agents": 142,
     "learn-technique": 90,
     "generate-code": 55,
@@ -39,18 +39,18 @@
     "automate-workflows": 42,
     "create-media": 34,
     "test-software": 28,
+    "provision-infrastructure": 22,
     "discover-design-references": 21,
-    "provision-infrastructure": 21,
+    "deploy-applications": 14,
     "host-models": 14,
-    "deploy-applications": 13,
+    "search-code": 11,
     "monitor-systems": 10,
-    "search-code": 10,
     "operate-databases": 7
   },
   "interface": {
-    "web": 242,
-    "api": 178,
-    "cli": 112,
+    "web": 244,
+    "api": 179,
+    "cli": 113,
     "desktop": 55,
     "mcp": 33,
     "extension": 13
@@ -83,7 +83,7 @@
     "zed": 0
   },
   "channel": {
-    "share-tech": 420,
+    "share-tech": 423,
     "providers": 145
   },
   "open_source": {

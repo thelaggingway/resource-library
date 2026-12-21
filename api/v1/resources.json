@@ -11222,6 +11222,119 @@
   },
   {
     "schema_version": "1.0",
+    "id": "llm24",
+    "title": "LLM24",
+    "canonical_url": "https://llm24.net/",
+    "brief": "LLM24 is an AI model price-comparison and leaderboard site: a ranked table of top models, input/output price comparison across providers, and performance metrics such as GPQA, AIME, HLE and SWE-Bench scores. Its providers directory (the page shared in #providers) lists hundreds of AI model providers and API hosting services with model counts and types (chat, code, P2P), which makes it a quick way to discover inference providers beyond the usual names and sanity-check what a model costs where.",
+    "caveat": "The site's own counts are inconsistent between pages at collection (the homepage claimed 1,734+ models from 510 providers while the providers directory listed 373 providers) and are vendor-reported/unverified — verify prices and availability at the provider before relying on them.",
+    "details": "LLM24 is a comparison and discovery site for AI models and the providers that host them. The homepage ranks top-rated models by a comprehensive scoring system and links into per-model pages, a price comparison of input/output token prices across providers, and performance metrics drawn from benchmarks such as GPQA, AIME, HLE and SWE-Bench. The providers directory shared in #providers lists AI model providers and API hosting services with their model counts and types (chat, code, P2P), running from large aggregators with hundreds of models down to single-purpose endpoints — useful for finding inference providers beyond the well-known names and checking what a given model costs where. Treat the numbers cautiously: at collection the homepage claimed 1,734+ models from 510 providers while the providers directory listed 373 providers, and all counts, prices and benchmark figures are site-reported and unverified, so confirm pricing and availability at the provider itself before committing.",
+    "resource_type": "directory-gallery",
+    "topics": [
+      "inference",
+      "developer-tools"
+    ],
+    "use_cases": [
+      "run-inference"
+    ],
+    "interfaces": [
+      "web"
+    ],
+    "technologies": [],
+    "license": null,
+    "open_source": null,
+    "display_period": "17–24 Dec 2026",
+    "legacy_categories": [
+      "ai-tool",
+      "web-app"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "Felix"
+    },
+    "shared_on": "2026-12-20",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "blood",
+    "title": "Blood",
+    "canonical_url": "https://github.com/anomalyco/blood",
+    "brief": "Blood is a safe systems programming language with zero `unsafe`, typed effects and capabilities (functions declare the services they need and the errors they can fail with), ownership and value semantics with no garbage collector, and an incremental, definition-addressed compiler designed to re-type-check and re-run affected tests in milliseconds. Five pure-Blood CLI replacements are already live for macOS and Linux — bgrep (ripgrep), bfd (fd), bdu (du/dua/dust), bjq (jq/jaq) and bawk (gawk/mawk), installable individually or via Homebrew — while the full compiler and standard-library source is still to drop.",
+    "caveat": "At collection the repo contained only the README, license (MIT) and issue templates — the compiler/stdlib source had not landed yet, so the language itself cannot be built or evaluated from source today; the CLI tools' speed/memory figures are vendor-reported benchmarks and unverified.",
+    "details": "Blood is a new systems programming language from anomalyco built around safety without an escape hatch: the compiler, standard library and its tools are written in safe Blood with zero unsafe blocks. Functions declare typed effects and capabilities — the services they need (filesystem, network, tasks, arena) and the errors they can fail with — and the language uses ownership with value semantics and no garbage collector for fast native binaries with predictable memory use. Its compiler is incremental and definition-addressed, storing the program by definition so type-checking, ownership verification and affected tests can rerun in milliseconds. What you can use today is five pure-Blood CLI replacements for macOS and Linux (Windows via the project site): bgrep for ripgrep, bfd for fd, bdu for du/dua/dust, bjq for jq/jaq and bawk for gawk/mawk, installable individually or together via Homebrew; the README's speed and memory comparisons against the originals are vendor-reported and unverified. The full compiler and standard-library source had not yet been released at collection — the repo held the README, MIT license and issue templates — so Blood is currently a set of tools to try and a language to watch rather than one you can build with from source.",
+    "resource_type": "repository",
+    "topics": [
+      "developer-tools"
+    ],
+    "use_cases": [
+      "search-code"
+    ],
+    "interfaces": [
+      "cli"
+    ],
+    "technologies": [],
+    "license": null,
+    "open_source": null,
+    "display_period": "17–24 Dec 2026",
+    "legacy_categories": [
+      "dev-tool",
+      "github"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "Thoor"
+    },
+    "shared_on": "2026-12-21",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "leaseweb-vps",
+    "title": "Leaseweb VPS",
+    "canonical_url": "https://www.leaseweb.com/en/products-services/cloud/virtual-private-server",
+    "brief": "Leaseweb's VPS hosting runs on AMD EPYC processors with NVMe storage and a 10 Gbps uplink, managed through a customer portal and API for configuration, monitoring, snapshots, reboot/reinstall and power control, with root SSH access, a KVM console, DDoS protection and a free basic firewall included. It is a mainstream, sovereignty-focused hosting option (data stays in the chosen location, optional Acronis backups and Plesk/cPanel control panels) for developers who want a conventional VPS rather than a budget or AI-specific provider.",
+    "caveat": "Vendor-reported delivery is within 10 minutes, but a first order may take longer due to KYC verification; each VPS gets one public IPv4 address and additional IPv4 addresses cannot be added, and downgrades are not possible (upgrades only).",
+    "details": "Leaseweb is a long-running infrastructure-as-a-service and cloud provider, and this page covers its virtual private server line: VPS instances on AMD EPYC processors with fast NVMe storage and a 10 Gbps uplink, positioned on flexibility, scalability and local data sovereignty. Instances are managed through the Leaseweb customer portal and an API that can list, power on/off, reboot and reinstall servers, with root access over encrypted SSH, a KVM console for when networking is broken, included DDoS protection and a free basic firewall, and optional Acronis backups and Plesk or cPanel control panels (the page listed panel pricing starting at €8.25 and €17.50 respectively, in euros). Vendor-reported delivery is within 10 minutes of ordering, though a first order with a Leaseweb sales entity may take longer due to KYC verification; each VPS includes one public IPv4 and one IPv6 address, additional IPv4 addresses cannot be added, storage can be upgraded through the portal but downgrades are not possible, and a basic SLA is included with higher tiers available. It suits developers who want a conventional, compliance-friendly VPS from an established host rather than a budget or AI-specific provider.",
+    "resource_type": "service-platform",
+    "topics": [
+      "cloud-infrastructure"
+    ],
+    "use_cases": [
+      "provision-infrastructure",
+      "deploy-applications"
+    ],
+    "interfaces": [
+      "web",
+      "api"
+    ],
+    "technologies": [],
+    "license": null,
+    "open_source": null,
+    "display_period": "17–24 Dec 2026",
+    "legacy_categories": [
+      "web-app"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "ROman"
+    },
+    "shared_on": "2026-12-21",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
     "id": "annnimate",
     "title": "Annnimate",
     "canonical_url": "https://annnimate.com",
