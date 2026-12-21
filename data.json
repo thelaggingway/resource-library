@@ -4156,6 +4156,80 @@
     "details": "Boundless Inference is an inference provider serving open-weight models — including GLM-5.3 Flash, DeepSeek V4.1 Flash 1017 and Kimi K3.1 Pro — over OpenAI Chat Completions, the Codex-compatible Responses subset and the Anthropic Messages API, with exact token counts on every response so charges can be recomputed from the published rate card. Fixed monthly plans include more usage than they cost (vendor-reported): Starter $19/mo for $25 of usage, Pro $49 for $100, Max $199 for $500 with priority routing, and Mega $499 for $1,250, all with endpoints in the US, EU and Asia and zero data retention claimed. The newer Unlimited tiers, Max Unlimited at $199/mo and Mega Unlimited at $499/mo (Mega with at least 3x the sustained usage and concurrency of Max), remove the monthly cap on eligible Boundless-hosted open models for a personal key, pacing sustained usage and concurrency instead of capping; Unlimited excludes Team keys, background requests and Claude/GPT models, bursts may return Retry-After waits, and pay-per-use overage stays off unless an admin enables it. All prices, multipliers and retention claims are vendor-reported in USD and unverified; an account is required to check out."
   },
   {
+    "title": "OpenHack",
+    "week": "17–24 Dec 2026",
+    "url": "https://github.com/openhackai/OpenHack",
+    "sharer": "simply_roo",
+    "date": "19 Dec",
+    "categories": [
+      "ai-tool",
+      "github"
+    ],
+    "brief": "OpenHack is an open-source (AGPL-3.0) local AI security scanner that does two things from one dashboard (127.0.0.1:6969) and CLI: source scans that map a codebase, assign focused reviews, challenge each candidate finding and hand you a proof of concept to run yourself, and — new in v2.1 — pentests of a running web app inside a Docker sandbox whose only exit is an egress proxy limited to in-scope hosts, where each finding must be reproduced by a separate agent with a working proof-of-concept script before it counts. It runs on your own provider (OpenAI, Anthropic or Morph API keys, any OpenAI-compatible endpoint, or an existing Claude Code / Codex login for source scans) with per-scan time and spend limits, and scan history, findings and configuration stay in a local workspace with no account needed.",
+    "id": "openhack",
+    "warning": "Only test systems you are authorized to test; pentests need Docker plus OpenAI, Morph or an OpenAI-compatible endpoint — a Claude Code / Codex subscription cannot run a pentest yet, despite the announcement's framing — and the \"#1\" ranking and PentestBench figures are vendor-reported on OpenHack's own benchmark and unverified. macOS/Linux only (Windows deferred until publisher signing is ready; Linux builds target glibc, not Alpine/musl), and the selected AI provider processes the source excerpts or requests each review needs.",
+    "details": "OpenHack (v2.1.1 at collection) is a single standalone executable for macOS and Linux that combines a local source-code security scanner with a pentester for running web apps, driven from a browser dashboard on 127.0.0.1:6969 or the terminal. Source scans map the codebase, split it into focused reviews, challenge candidate findings and produce a proof of concept to run yourself; pentests map a target's pages and API routes, attack them from a Docker sandbox that can only reach in-scope hosts through an egress proxy, and only count a finding once a separate agent reproduces it with a working proof-of-concept script, with every request carrying an X-OpenHack-Engagement header so target owners can recognise the traffic. You bring the model: OpenAI, Anthropic or Morph API keys, any OpenAI-compatible endpoint, or an existing Claude Code / Codex login — though subscriptions currently work for source scans only, while pentests need OpenAI, Morph or an OpenAI-compatible endpoint plus Docker — and each scan runs under time and spend limits you set (a $50 default cap where prices are known), with history and findings kept in a local workspace. The \"#1 open source pentest harness\" claim and PentestBench detection figures are vendor-reported on OpenHack's own benchmark and unverified, and automatic fixes, business-impact assessment and Slack integration are reserved for the enterprise OpenHack Pro tier."
+  },
+  {
+    "title": "NOCA",
+    "week": "17–24 Dec 2026",
+    "url": "https://github.com/NVIDIA/NOCA",
+    "sharer": "asx",
+    "date": "20 Dec",
+    "categories": [
+      "ai-tool",
+      "github"
+    ],
+    "brief": "NOCA (NVIDIA Open Computer Agent) is NVIDIA's open-source (Apache-2.0) experimental toolkit for studying secure computer use by AI agents across desktop apps, browsers and terminals: a Go CLI provisions an isolated target VM (Multipass, or your own machine over SSH) plus an OpenShell sandbox for the agent, routes model requests so provider credentials stay out of the sandbox, and lets you run many tasks in parallel from one terminal while inspecting tool approvals, recorded actions and outcomes. The Python agent (planner, executors, assessor, built on Pydantic AI) works through computer/browser/terminal tools and MCP servers against any OpenAI-compatible endpoints you configure for planning and execution, with repeatable example experiments and a CLI for inspecting recorded runs.",
+    "id": "noca",
+    "warning": "An experimental research toolkit, not a turnkey product — expect to provision VMs/sandboxes and supply your own model endpoints (no model weights are bundled), and the linked OSWorld 2.1 traces dataset is access-restricted; treat example-run scores as illustrative, not a benchmark claim.",
+    "details": "NOCA is NVIDIA's research toolkit for running computer-use agent experiments on isolated target machines and studying how sandbox policies, credential separation and tool approvals constrain what an agent can do. A Go CLI provisions the target VM (Multipass, or an existing machine over SSH) and an OpenShell sandbox for the agent, routes model requests so provider credentials never enter the sandbox, and can run many VM/sandbox/task triples in parallel from one terminal; the Python agent inside splits work across planner, executor and assessor roles using computer, browser and terminal tools, with optional MCP servers and a Lite mode for direct controller requests without a model. Planning and execution can use different OpenAI-compatible endpoints, task state and execution events are recorded for inspection, and the repo ships repeatable example experiments (inspecting a recorded OSWorld 2.1 run, photo colour grading, booking a train trip, rebuilding a 3D part) plus setup guides, architecture notes and a CLI reference. It is explicitly experimental — you supply the VMs, sandboxes and model endpoints, no model weights are bundled, and the linked traces dataset is access-restricted."
+  },
+  {
+    "title": "LLM24",
+    "week": "17–24 Dec 2026",
+    "url": "https://llm24.net/",
+    "sharer": "Felix",
+    "date": "20 Dec",
+    "categories": [
+      "ai-tool",
+      "web-app"
+    ],
+    "brief": "LLM24 is an AI model price-comparison and leaderboard site: a ranked table of top models, input/output price comparison across providers, and performance metrics such as GPQA, AIME, HLE and SWE-Bench scores. Its providers directory (the page shared in #providers) lists hundreds of AI model providers and API hosting services with model counts and types (chat, code, P2P), which makes it a quick way to discover inference providers beyond the usual names and sanity-check what a model costs where.",
+    "id": "llm24",
+    "warning": "The site's own counts are inconsistent between pages at collection (the homepage claimed 1,734+ models from 510 providers while the providers directory listed 373 providers) and are vendor-reported/unverified — verify prices and availability at the provider before relying on them.",
+    "details": "LLM24 is a comparison and discovery site for AI models and the providers that host them. The homepage ranks top-rated models by a comprehensive scoring system and links into per-model pages, a price comparison of input/output token prices across providers, and performance metrics drawn from benchmarks such as GPQA, AIME, HLE and SWE-Bench. The providers directory shared in #providers lists AI model providers and API hosting services with their model counts and types (chat, code, P2P), running from large aggregators with hundreds of models down to single-purpose endpoints — useful for finding inference providers beyond the well-known names and checking what a given model costs where. Treat the numbers cautiously: at collection the homepage claimed 1,734+ models from 510 providers while the providers directory listed 373 providers, and all counts, prices and benchmark figures are site-reported and unverified, so confirm pricing and availability at the provider itself before committing."
+  },
+  {
+    "title": "Blood",
+    "week": "17–24 Dec 2026",
+    "url": "https://github.com/anomalyco/blood",
+    "sharer": "Thoor",
+    "date": "21 Dec",
+    "categories": [
+      "dev-tool",
+      "github"
+    ],
+    "brief": "Blood is a safe systems programming language with zero `unsafe`, typed effects and capabilities (functions declare the services they need and the errors they can fail with), ownership and value semantics with no garbage collector, and an incremental, definition-addressed compiler designed to re-type-check and re-run affected tests in milliseconds. Five pure-Blood CLI replacements are already live for macOS and Linux — bgrep (ripgrep), bfd (fd), bdu (du/dua/dust), bjq (jq/jaq) and bawk (gawk/mawk), installable individually or via Homebrew — while the full compiler and standard-library source is still to drop.",
+    "id": "blood",
+    "warning": "At collection the repo contained only the README, license (MIT) and issue templates — the compiler/stdlib source had not landed yet, so the language itself cannot be built or evaluated from source today; the CLI tools' speed/memory figures are vendor-reported benchmarks and unverified.",
+    "details": "Blood is a new systems programming language from anomalyco built around safety without an escape hatch: the compiler, standard library and its tools are written in safe Blood with zero unsafe blocks. Functions declare typed effects and capabilities — the services they need (filesystem, network, tasks, arena) and the errors they can fail with — and the language uses ownership with value semantics and no garbage collector for fast native binaries with predictable memory use. Its compiler is incremental and definition-addressed, storing the program by definition so type-checking, ownership verification and affected tests can rerun in milliseconds. What you can use today is five pure-Blood CLI replacements for macOS and Linux (Windows via the project site): bgrep for ripgrep, bfd for fd, bdu for du/dua/dust, bjq for jq/jaq and bawk for gawk/mawk, installable individually or together via Homebrew; the README's speed and memory comparisons against the originals are vendor-reported and unverified. The full compiler and standard-library source had not yet been released at collection — the repo held the README, MIT license and issue templates — so Blood is currently a set of tools to try and a language to watch rather than one you can build with from source."
+  },
+  {
+    "title": "Leaseweb VPS",
+    "week": "17–24 Dec 2026",
+    "url": "https://www.leaseweb.com/en/products-services/cloud/virtual-private-server",
+    "sharer": "ROman",
+    "date": "21 Dec",
+    "categories": [
+      "web-app"
+    ],
+    "brief": "Leaseweb's VPS hosting runs on AMD EPYC processors with NVMe storage and a 10 Gbps uplink, managed through a customer portal and API for configuration, monitoring, snapshots, reboot/reinstall and power control, with root SSH access, a KVM console, DDoS protection and a free basic firewall included. It is a mainstream, sovereignty-focused hosting option (data stays in the chosen location, optional Acronis backups and Plesk/cPanel control panels) for developers who want a conventional VPS rather than a budget or AI-specific provider.",
+    "id": "leaseweb-vps",
+    "warning": "Vendor-reported delivery is within 10 minutes, but a first order may take longer due to KYC verification; each VPS gets one public IPv4 address and additional IPv4 addresses cannot be added, and downgrades are not possible (upgrades only).",
+    "details": "Leaseweb is a long-running infrastructure-as-a-service and cloud provider, and this page covers its virtual private server line: VPS instances on AMD EPYC processors with fast NVMe storage and a 10 Gbps uplink, positioned on flexibility, scalability and local data sovereignty. Instances are managed through the Leaseweb customer portal and an API that can list, power on/off, reboot and reinstall servers, with root access over encrypted SSH, a KVM console for when networking is broken, included DDoS protection and a free basic firewall, and optional Acronis backups and Plesk or cPanel control panels (the page listed panel pricing starting at €8.25 and €17.50 respectively, in euros). Vendor-reported delivery is within 10 minutes of ordering, though a first order with a Leaseweb sales entity may take longer due to KYC verification; each VPS includes one public IPv4 and one IPv6 address, additional IPv4 addresses cannot be added, storage can be upgraded through the portal but downgrades are not possible, and a basic SLA is included with higher tiers available. It suits developers who want a conventional, compliance-friendly VPS from an established host rather than a budget or AI-specific provider."
+  },
+  {
     "title": "Annnimate",
     "week": "1–8 Oct 2026",
     "url": "https://annnimate.com",

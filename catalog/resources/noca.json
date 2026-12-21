@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "noca",
+  "title": "NOCA",
+  "canonical_url": "https://github.com/NVIDIA/NOCA",
+  "brief": "NOCA (NVIDIA Open Computer Agent) is NVIDIA's open-source (Apache-2.0) experimental toolkit for studying secure computer use by AI agents across desktop apps, browsers and terminals: a Go CLI provisions an isolated target VM (Multipass, or your own machine over SSH) plus an OpenShell sandbox for the agent, routes model requests so provider credentials stay out of the sandbox, and lets you run many tasks in parallel from one terminal while inspecting tool approvals, recorded actions and outcomes. The Python agent (planner, executors, assessor, built on Pydantic AI) works through computer/browser/terminal tools and MCP servers against any OpenAI-compatible endpoints you configure for planning and execution, with repeatable example experiments and a CLI for inspecting recorded runs.",
+  "caveat": "An experimental research toolkit, not a turnkey product — expect to provision VMs/sandboxes and supply your own model endpoints (no model weights are bundled), and the linked OSWorld 2.1 traces dataset is access-restricted; treat example-run scores as illustrative, not a benchmark claim.",
+  "details": "NOCA is NVIDIA's research toolkit for running computer-use agent experiments on isolated target machines and studying how sandbox policies, credential separation and tool approvals constrain what an agent can do. A Go CLI provisions the target VM (Multipass, or an existing machine over SSH) and an OpenShell sandbox for the agent, routes model requests so provider credentials never enter the sandbox, and can run many VM/sandbox/task triples in parallel from one terminal; the Python agent inside splits work across planner, executor and assessor roles using computer, browser and terminal tools, with optional MCP servers and a Lite mode for direct controller requests without a model. Planning and execution can use different OpenAI-compatible endpoints, task state and execution events are recorded for inspection, and the repo ships repeatable example experiments (inspecting a recorded OSWorld 2.1 run, photo colour grading, booking a train trip, rebuilding a 3D part) plus setup guides, architecture notes and a CLI reference. It is explicitly experimental — you supply the VMs, sandboxes and model endpoints, no model weights are bundled, and the linked traces dataset is access-restricted.",
+  "resource_type": "repository",
+  "topics": [
+    "ai-agents",
+    "security",
+    "developer-tools"
+  ],
+  "use_cases": [
+    "manage-agents",
+    "automate-workflows",
+    "test-software"
+  ],
+  "interfaces": [
+    "cli"
+  ],
+  "technologies": [
+    "go",
+    "python",
+    "mcp-protocol"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "17–24 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "asx"
+  },
+  "shared_on": "2026-12-20",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}
