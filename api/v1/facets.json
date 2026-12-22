@@ -1,6 +1,6 @@
 {
   "resource_type": {
-    "repository": 172,
+    "repository": 175,
     "provider": 145,
     "tool": 87,
     "article-guide": 51,
@@ -13,60 +13,60 @@
     "other": 0
   },
   "topic": {
-    "ai-agents": 240,
+    "ai-agents": 241,
     "inference": 207,
-    "developer-tools": 152,
+    "developer-tools": 155,
     "design": 56,
-    "frontend": 55,
+    "frontend": 56,
     "cloud-infrastructure": 36,
     "productivity": 24,
     "app-development": 21,
     "security": 21,
     "self-hosting": 16,
-    "testing": 14,
-    "backend": 10,
+    "testing": 15,
+    "backend": 11,
     "databases": 8,
     "devops": 8,
-    "web-development": 7,
-    "observability": 6
+    "web-development": 8,
+    "observability": 7
   },
   "use_case": {
     "run-inference": 176,
-    "manage-agents": 142,
+    "manage-agents": 143,
     "learn-technique": 90,
     "generate-code": 55,
     "build-interfaces": 49,
     "automate-workflows": 42,
     "create-media": 34,
-    "test-software": 28,
+    "test-software": 29,
     "provision-infrastructure": 22,
     "discover-design-references": 21,
-    "deploy-applications": 14,
+    "deploy-applications": 15,
     "host-models": 14,
+    "monitor-systems": 11,
     "search-code": 11,
-    "monitor-systems": 10,
     "operate-databases": 7
   },
   "interface": {
     "web": 244,
-    "api": 179,
-    "cli": 113,
-    "desktop": 55,
-    "mcp": 33,
-    "extension": 13
+    "api": 180,
+    "cli": 115,
+    "desktop": 56,
+    "mcp": 34,
+    "extension": 14
   },
   "technology": {
     "rust": 35,
+    "typescript": 35,
+    "mcp-protocol": 34,
     "claude-code": 33,
-    "mcp-protocol": 33,
-    "typescript": 33,
     "python": 30,
     "openai-api": 28,
-    "react": 25,
+    "react": 26,
     "anthropic-api": 17,
-    "javascript": 13,
+    "javascript": 14,
     "go": 10,
-    "node-js": 9,
+    "node-js": 10,
     "docker": 8,
     "ollama": 6,
     "sqlite": 5,
@@ -83,11 +83,11 @@
     "zed": 0
   },
   "channel": {
-    "share-tech": 423,
+    "share-tech": 426,
     "providers": 145
   },
   "open_source": {
-    "true": 102,
+    "true": 105,
     "false": 24
   }
 }

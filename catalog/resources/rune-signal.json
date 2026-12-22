@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "rune-signal",
+  "title": "Rune Signal",
+  "canonical_url": "https://github.com/anak1n-twelf/rune-signal",
+  "brief": "Signal is an open-source (MIT) plugin for OpenCode Rune that adds a minimal Home layer — activity, rhythm and usage at a glance above the session list — plus a living dot-matrix field under the New session composer, drawn in the app's own type and colour tokens. It offers twenty-two widgets across six Home slots (models, spend, streaks, hour rhythm, Go limits and more), three themes, and a native Settings page with live preview, reading only the sessions and models the app already has: no new stored data and no network.",
+  "caveat": "Requires OpenCode Rune 1.22+ on Windows or Linux (no macOS) and installs by copying the `signal/` folder into Rune's plugins folder, with updates done by replacing that folder; the repo is young (created 3 Dec, 0.5.1 at collection) with no automated UI tests.",
+  "details": "Signal is a plugin for OpenCode Rune that turns the app's two most-opened screens into a quiet status layer. On Home, one block above the session list shows a greeting, the live session count, the date and time, and a hero number — today's tokens, sessions or spend — with a 14-day activity strip, a streak and the last session; on New session, a living dot-matrix field (aurora, swarm, contours, halftone and other patterns) sits under the composer, moving faster while sessions think and freezing under reduced-motion settings. Twenty-two widgets (models, week, spend bars, hour rhythm, projects, Go limits with 5-hour history and more) fill six Home slots and four New session slots, across Ink, Aurora and Lava lamp themes, configured from a native Settings page with a live preview. It reads only the sessions and models Rune already has plus Go limits from the local OpenCode server, stores preferences in Rune's plugin store, and makes no network calls. Installation is manual — copy the signal/ folder into Rune's plugins folder on Windows or Linux (OpenCode Rune 1.22+, no macOS) and enable it in Settings — and updates mean replacing that folder; the project is young (created 3 Dec 2026, 0.5.1 at collection) with offline preference checks but no automated UI tests.",
+  "resource_type": "repository",
+  "topics": [
+    "ai-agents",
+    "developer-tools",
+    "observability"
+  ],
+  "use_cases": [
+    "monitor-systems",
+    "manage-agents"
+  ],
+  "interfaces": [
+    "extension",
+    "desktop"
+  ],
+  "technologies": [
+    "javascript"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "17–24 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "ROman"
+  },
+  "shared_on": "2026-12-22",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

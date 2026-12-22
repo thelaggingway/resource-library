@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "react-tla",
+  "title": "react-tla",
+  "canonical_url": "https://github.com/kitten/react-tla",
+  "brief": "react-tla is an open-source (MIT) formal verification suite for React libraries, apps and state logic: bounded TLA+ models, public consumer contracts and a conformance harness of React behaviour, built around a trace-verified TLA+ spec of react@19.3.1 (714 models per the launch post). It ships as the `@0no-co/react-tla` npm package with a CLI (`react-tla find`, `react-tla explain useState --walk`, conformance runs) and an agent skill, runs in Node.js with no Java, and is aimed at catching the hook/state edge cases — render-phase side effects, stale `useSyncExternalStore` snapshots, temporal constraints — that TypeScript and ESLint cannot.",
+  "caveat": "Very young (repo created 2 Dec, npm 0.0.1 at collection) and tightly pinned — react/react-dom 19.3.1 peers and TypeScript ^6 — and bounded model checking only proves properties within the checked bounds, so a pass is not an unbounded proof; the launch claim of catching edge-case bugs in popular libraries in under 10 minutes is vendor-reported and unverified.",
+  "details": "react-tla is a formal verification suite for React and React libraries by phil (kitten), released after three weeks of work and installed from npm as @0no-co/react-tla. At its core is a bounded TLA+ model of React itself — the launch post describes a full, trace-verified spec of react@19.3.1 with 714 TLA models — paired with public consumer contracts, a conformance harness that replays observations against real React builds (including Flight and renderer hosts), and a rulings catalogue that records each finding with its category, status and evidence scope. Day to day you drive it through the CLI: react-tla find lists proof areas, react-tla explain <key> --walk walks from an API like useState or a library contract down to the model evidence, and conformance runs check a release build; an agent skill (skills/react-tla/SKILL.md) lets a coding agent pick the trickiest stateful hook in your codebase and prove it against React's contracts. It runs in Node.js with no Java, but it is tightly pinned at collection (react/react-dom 19.3.1 peers, TypeScript ^6, npm 0.0.1) and bounded checking proves properties only within the checked bounds, so treat a pass as strong evidence, not an unbounded proof; the claim that agents caught edge-case bugs in popular libraries in under 10 minutes is vendor-reported and unverified.",
+  "resource_type": "repository",
+  "topics": [
+    "developer-tools",
+    "testing",
+    "frontend"
+  ],
+  "use_cases": [
+    "test-software"
+  ],
+  "interfaces": [
+    "cli"
+  ],
+  "technologies": [
+    "react",
+    "typescript",
+    "node-js"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "17–24 Dec 2026",
+  "legacy_categories": [
+    "dev-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo"
+  },
+  "shared_on": "2026-12-22",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}
