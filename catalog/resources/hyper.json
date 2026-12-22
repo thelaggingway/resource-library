@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "hyper",
+  "title": "Hyper",
+  "canonical_url": "https://github.com/pontusab/hyper",
+  "brief": "Hyper is an open-source (MIT), Bun-native TypeScript API framework (v1.0.0, site at hyperjs.ai) distributed as source you own: `bun create hyper` scaffolds an app and `hyper add` copies components into `src/hyper/` instead of locking them in `node_modules`. One route declaration projects to the runtime, an OpenAPI 3.1/3.2 document, a typed RPC client and an MCP server, with secure-by-default HSTS, body limits, CSRF and auth rate-limiting, 38 registry packages (auth, sessions, rate limiting, OpenTelemetry, testing) and single-binary AOT builds.",
+  "caveat": "Bun-only and brand-new at 1.0.0, with a source-copy registry model that makes upgrades a diff/update workflow rather than a version bump; the headline throughput (504,360 req/s in the launch tweet, higher figures on the site) is vendor-reported on the author's own benchmark setup and unverified.",
+  "details": "Hyper is a Bun-native TypeScript API framework (v1.0.0 at collection, hyperjs.ai) built around owning the source: bun create hyper scaffolds an app, and components install as editable TypeScript into src/hyper/ via the hyper add registry CLI rather than arriving as a locked node_modules dependency, with hyper diff and hyper update keeping the upgrade path. A single route declaration — path, Standard Schema validation (Zod, Valibot, Arktype), handler — projects to the Bun.serve runtime, an OpenAPI 3.1/3.2 document with Swagger UI, a typed RPC client, OpenTelemetry and an MCP server, so agents and humans consume the same definition. The registry lists 38 packages including JWT auth, signed cookie sessions with CSRF protection, rate limiting, idempotency, logging and an in-process testing/fuzzing package, and security defaults (production HSTS, body limits, prototype-pollution guards, timeouts, auth rate-limiting) are auditable in CI via hyper security --check. It is MIT-licensed and Bun-only, and the headline throughput figures — 504,360 req/s in the launch tweet, with higher numbers on the site from an Apple M4 setup — are vendor-reported on the author's own benchmarks and unverified, so measure on your own workload before relying on them.",
+  "resource_type": "repository",
+  "topics": [
+    "backend",
+    "developer-tools",
+    "web-development"
+  ],
+  "use_cases": [
+    "deploy-applications"
+  ],
+  "interfaces": [
+    "cli",
+    "api",
+    "mcp"
+  ],
+  "technologies": [
+    "typescript",
+    "mcp-protocol"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "17–24 Dec 2026",
+  "legacy_categories": [
+    "dev-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo"
+  },
+  "shared_on": "2026-12-22",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}
