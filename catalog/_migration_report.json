@@ -1,6 +1,6 @@
 {
-  "migrated": 571,
-  "source_rows": 571,
+  "migrated": 574,
+  "source_rows": 574,
   "order_preserved": true,
   "all_fields_equal": true,
   "rows": [
@@ -4691,6 +4691,54 @@
       "all_equal": true,
       "shared_on": "2026-12-22",
       "date_evidence": "posted '22 Dec' inside week label '17–24 Dec 2026'"
+    },
+    {
+      "id": "forge",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-22",
+      "date_evidence": "posted '22 Dec' inside week label '17–24 Dec 2026'"
+    },
+    {
+      "id": "skyfall",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-23",
+      "date_evidence": "posted '23 Dec' inside week label '17–24 Dec 2026'"
+    },
+    {
+      "id": "umans-ai",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-23",
+      "date_evidence": "posted '23 Dec' within documented #providers lifetime 2026-07-20..2026-09-25 (raw/providers_2026-07-20_to_2026-09-25.md)"
     },
     {
       "id": "annnimate",
