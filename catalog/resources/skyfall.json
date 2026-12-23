@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "skyfall",
+  "title": "Skyfall",
+  "canonical_url": "https://github.com/PycKamil/skyfall",
+  "brief": "Skyfall is an open-source (MIT) local-first computer-use agent for macOS that reads the screen via the accessibility tree (with vision grounding as a fallback), plans on-device through LiteRT-LM and a Gemma 4 E2B fine-tune running on the Apple Neural Engine, and shows each proposed action for review before clicking or typing. It lives in the menu bar, accepts typed or spoken requests, keeps screen frames, prompts and logs on the Mac, and never calls a hosted model API.",
+  "caveat": "Alpha software on nightly LiteRT-LM builds, requiring an Apple silicon Mac on macOS 27 or later plus a ~3.2 GB model download, Accessibility and Screen Recording permissions; it clicks and types for real in allowed apps, so the preview mode matters, and the launch tweet's 82ms / speed claims are vendor-reported and unverified.",
+  "details": "Skyfall (github.com/PycKamil/skyfall) is a local-first computer-use agent for macOS, written in Swift and MIT-licensed. You type or speak a request from the menu bar; Skyfall reads the frontmost app through the accessibility tree, plans locally with a Gemma 4 E2B fine-tune running on the Apple Neural Engine through LiteRT-LM (vision grounding on the GPU covers controls the tree cannot expose, and optional Parakeet speech recognition stays on-device), then shows the next proposed action for review before clicking or typing. Screen frames, prompts, transcripts and logs stay on the Mac, hosted inference endpoints are rejected by design, irreversible actions always ask first, and a global stop shortcut is built in. It is alpha software on nightly LiteRT-LM builds: it needs an Apple silicon Mac on macOS 27 or later, a roughly 3.2 GB model download during setup, and Accessibility plus Screen Recording permissions. The launch post's latency and speed comparisons are vendor-reported and unverified.",
+  "resource_type": "repository",
+  "topics": [
+    "ai-agents",
+    "app-development"
+  ],
+  "use_cases": [
+    "automate-workflows",
+    "manage-agents"
+  ],
+  "interfaces": [
+    "desktop",
+    "cli"
+  ],
+  "technologies": [],
+  "license": null,
+  "open_source": true,
+  "display_period": "17–24 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "asx"
+  },
+  "shared_on": "2026-12-23",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

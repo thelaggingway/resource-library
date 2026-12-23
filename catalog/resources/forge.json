@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "id": "forge",
+  "title": "Forge",
+  "canonical_url": "https://forge.prismsdk.dev/",
+  "brief": "Forge is an open-source, drop-in Rust compiler backend and shared build cache that replaces LLVM with a native Rust codegen backend (AVX-512, NEON, Wasm SIMD128) while keeping `Cargo.toml`, `Cargo.lock` and workspaces unchanged — swap `cargo` for `forge`. Compiled crates are shared through a content-addressed local or S3 store so new worktrees reuse prior builds, and the single binary also bundles watch, test, size, audit, cross-compilation and Docker image tooling.",
+  "caveat": "Young (v0.2.2 at collection) and installed via a `curl | sh` script from the 0xtlt/forge repo; the headline build-speed, binary-size and runtime figures are vendor-reported on the author's own benchmark setup and unverified.",
+  "details": "Forge (forge.prismsdk.dev, source at github.com/0xtlt/forge) is a drop-in Rust compiler backend and shared build cache, at v0.2.2 when collected. The official rustc frontend still handles syntax, macros, borrow checking and types; Forge plugs in at MIR and replaces LLVM with its own native Rust backend emitting AVX-512, NEON and Wasm SIMD128 machine code, so Cargo.toml, Cargo.lock and workspaces stay unchanged and you swap cargo for forge. Compiled crates go into a content-addressed BLAKE3 store, local or S3-backed, so a fresh git worktree reuses earlier builds instead of recompiling dependencies, and the one binary also bundles watch, fast tests, size and audit tooling, cross-compilation to 18+ targets with a bundled rust-lld, and scratch Docker images. It installs on macOS and Linux (Windows via WSL2 or a native MSVC archive) through a curl install script that downloads signed releases. The site's speed, size and runtime comparisons against LLVM are vendor-reported on the author's own benchmark setup and unverified, and at v0.2.2 the backend is still young, so validate output on your own crates before relying on it.",
+  "resource_type": "tool",
+  "topics": [
+    "developer-tools"
+  ],
+  "use_cases": [
+    "deploy-applications"
+  ],
+  "interfaces": [
+    "cli"
+  ],
+  "technologies": [
+    "rust"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "17–24 Dec 2026",
+  "legacy_categories": [
+    "dev-tool",
+    "web-app"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "Tom"
+  },
+  "shared_on": "2026-12-22",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}
