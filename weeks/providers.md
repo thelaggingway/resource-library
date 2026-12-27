@@ -1,6 +1,6 @@
 # Inference providers — curated from CheapInfra #providers
 
-145 curated providers, with briefs.
+146 curated providers, with briefs.
 
 ## Isoquant
 - URL: https://isoquant.ai/
@@ -415,6 +415,12 @@
 - Shared by: thelaggingway (19 Dec)
 - Categories: providers
 - Brief: Boundless Inference serves open-weight models (including GLM-5.3 Flash, DeepSeek V4.1 Flash 1017 and Kimi K3.1 Pro) over OpenAI Chat Completions, the Codex-compatible Responses subset and the Anthropic Messages API, sold as monthly plans that include more usage than they cost: Starter $19/mo for $25 of usage, Pro $49 for $100, Max $199 for $500 and Mega $499 for $1,250, with endpoints in the US, EU and Asia and zero data retention. New Unlimited tiers (Max Unlimited $199/mo, Mega Unlimited $499/mo) remove the monthly cap on eligible hosted models for a personal key, paced by sustained-usage and concurrency limits rather than capped.
+
+## Umans AI
+- URL: https://app.umans.ai/landing
+- Shared by: one_phantomic (23 Dec)
+- Categories: providers
+- Brief: Umans AI is a Europe-based inference provider serving frontier open coding models (DeepSeek V4.1 Flash 1214, Kimi K3.1 Pro and GLM 5.3 at collection) from its own in-house inference stack behind an OpenAI-compatible endpoint, so existing coding tools need only a base URL and key change. Pricing is pay-per-token in USD with a prepaid wallet — for example DeepSeek V4.1 Flash at $0.15 input / $0.60 output per 1M tokens — with zero data retention by default and EU-only inference on request.
 
 ## Prism Inference
 - URL: https://prisminference.com/pricing

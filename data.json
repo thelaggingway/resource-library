@@ -4275,6 +4275,50 @@
     "details": "Hyper is a Bun-native TypeScript API framework (v1.0.0 at collection, hyperjs.ai) built around owning the source: bun create hyper scaffolds an app, and components install as editable TypeScript into src/hyper/ via the hyper add registry CLI rather than arriving as a locked node_modules dependency, with hyper diff and hyper update keeping the upgrade path. A single route declaration — path, Standard Schema validation (Zod, Valibot, Arktype), handler — projects to the Bun.serve runtime, an OpenAPI 3.1/3.2 document with Swagger UI, a typed RPC client, OpenTelemetry and an MCP server, so agents and humans consume the same definition. The registry lists 38 packages including JWT auth, signed cookie sessions with CSRF protection, rate limiting, idempotency, logging and an in-process testing/fuzzing package, and security defaults (production HSTS, body limits, prototype-pollution guards, timeouts, auth rate-limiting) are auditable in CI via hyper security --check. It is MIT-licensed and Bun-only, and the headline throughput figures — 504,360 req/s in the launch tweet, with higher numbers on the site from an Apple M4 setup — are vendor-reported on the author's own benchmarks and unverified, so measure on your own workload before relying on them."
   },
   {
+    "title": "Forge",
+    "week": "17–24 Dec 2026",
+    "url": "https://forge.prismsdk.dev/",
+    "sharer": "Tom",
+    "date": "22 Dec",
+    "categories": [
+      "dev-tool",
+      "web-app"
+    ],
+    "brief": "Forge is an open-source, drop-in Rust compiler backend and shared build cache that replaces LLVM with a native Rust codegen backend (AVX-512, NEON, Wasm SIMD128) while keeping `Cargo.toml`, `Cargo.lock` and workspaces unchanged — swap `cargo` for `forge`. Compiled crates are shared through a content-addressed local or S3 store so new worktrees reuse prior builds, and the single binary also bundles watch, test, size, audit, cross-compilation and Docker image tooling.",
+    "id": "forge",
+    "warning": "Young (v0.2.2 at collection) and installed via a `curl | sh` script from the 0xtlt/forge repo; the headline build-speed, binary-size and runtime figures are vendor-reported on the author's own benchmark setup and unverified.",
+    "details": "Forge (forge.prismsdk.dev, source at github.com/0xtlt/forge) is a drop-in Rust compiler backend and shared build cache, at v0.2.2 when collected. The official rustc frontend still handles syntax, macros, borrow checking and types; Forge plugs in at MIR and replaces LLVM with its own native Rust backend emitting AVX-512, NEON and Wasm SIMD128 machine code, so Cargo.toml, Cargo.lock and workspaces stay unchanged and you swap cargo for forge. Compiled crates go into a content-addressed BLAKE3 store, local or S3-backed, so a fresh git worktree reuses earlier builds instead of recompiling dependencies, and the one binary also bundles watch, fast tests, size and audit tooling, cross-compilation to 18+ targets with a bundled rust-lld, and scratch Docker images. It installs on macOS and Linux (Windows via WSL2 or a native MSVC archive) through a curl install script that downloads signed releases. The site's speed, size and runtime comparisons against LLVM are vendor-reported on the author's own benchmark setup and unverified, and at v0.2.2 the backend is still young, so validate output on your own crates before relying on it."
+  },
+  {
+    "title": "Skyfall",
+    "week": "17–24 Dec 2026",
+    "url": "https://github.com/PycKamil/skyfall",
+    "sharer": "asx",
+    "date": "23 Dec",
+    "categories": [
+      "ai-tool",
+      "github"
+    ],
+    "brief": "Skyfall is an open-source (MIT) local-first computer-use agent for macOS that reads the screen via the accessibility tree (with vision grounding as a fallback), plans on-device through LiteRT-LM and a Gemma 4 E2B fine-tune running on the Apple Neural Engine, and shows each proposed action for review before clicking or typing. It lives in the menu bar, accepts typed or spoken requests, keeps screen frames, prompts and logs on the Mac, and never calls a hosted model API.",
+    "id": "skyfall",
+    "warning": "Alpha software on nightly LiteRT-LM builds, requiring an Apple silicon Mac on macOS 27 or later plus a ~3.2 GB model download, Accessibility and Screen Recording permissions; it clicks and types for real in allowed apps, so the preview mode matters, and the launch tweet's 82ms / speed claims are vendor-reported and unverified.",
+    "details": "Skyfall (github.com/PycKamil/skyfall) is a local-first computer-use agent for macOS, written in Swift and MIT-licensed. You type or speak a request from the menu bar; Skyfall reads the frontmost app through the accessibility tree, plans locally with a Gemma 4 E2B fine-tune running on the Apple Neural Engine through LiteRT-LM (vision grounding on the GPU covers controls the tree cannot expose, and optional Parakeet speech recognition stays on-device), then shows the next proposed action for review before clicking or typing. Screen frames, prompts, transcripts and logs stay on the Mac, hosted inference endpoints are rejected by design, irreversible actions always ask first, and a global stop shortcut is built in. It is alpha software on nightly LiteRT-LM builds: it needs an Apple silicon Mac on macOS 27 or later, a roughly 3.2 GB model download during setup, and Accessibility plus Screen Recording permissions. The launch post's latency and speed comparisons are vendor-reported and unverified."
+  },
+  {
+    "title": "Umans AI",
+    "week": "providers",
+    "url": "https://app.umans.ai/landing",
+    "sharer": "one_phantomic",
+    "date": "23 Dec",
+    "categories": [
+      "providers"
+    ],
+    "brief": "Umans AI is a Europe-based inference provider serving frontier open coding models (DeepSeek V4.1 Flash 1214, Kimi K3.1 Pro and GLM 5.3 at collection) from its own in-house inference stack behind an OpenAI-compatible endpoint, so existing coding tools need only a base URL and key change. Pricing is pay-per-token in USD with a prepaid wallet — for example DeepSeek V4.1 Flash at $0.15 input / $0.60 output per 1M tokens — with zero data retention by default and EU-only inference on request.",
+    "id": "umans-ai",
+    "warning": "Speed and benchmark figures on the landing page are vendor-reported and unverified; ISO 27001 and SOC 2 are listed as in progress, not certified, and no free tier is stated — a funded wallet is required before calling the API.",
+    "details": "Umans AI (app.umans.ai) is a Europe-based inference provider for frontier open coding models, serving DeepSeek V4.1 Flash 1214, Kimi K3.1 Pro and GLM 5.3 when collected, with new open models added to the same endpoint as they release. It runs its own in-house inference stack and exposes an OpenAI-compatible API, so tools that accept a custom base URL need only an endpoint and key change, with zero data retention by default and EU-only inference available on request for teams that need it. Billing is pay-per-token in USD from a prepaid wallet with no stated free tier: the landing page lists DeepSeek V4.1 Flash at $0.15 input / $0.60 output per 1M tokens, GLM 5.3 at $1.40 / $4.40, and Kimi K3.1 Pro at $2.00 / $10.00, with cheaper cache reads; treat these as vendor-listed prices to re-check before committing volume. The speed and benchmark figures on the page are vendor-reported and unverified, and ISO 27001 and SOC 2 are listed as in progress rather than certified."
+  },
+  {
     "title": "Annnimate",
     "week": "1–8 Oct 2026",
     "url": "https://annnimate.com",
