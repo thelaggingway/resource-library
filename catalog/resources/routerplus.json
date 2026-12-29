@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "id": "routerplus",
+  "title": "RouterPlus",
+  "canonical_url": "https://routerplus.com/",
+  "brief": "RouterPlus is an LLM gateway and inference marketplace — one API key and prepaid balance across closed and open-weight models from many providers over OpenAI- and Anthropic-compatible APIs, with routing scored on your own evals and production traffic rather than global benchmarks. It also sells fixed-price DeepSeek Pass plans (vendor-reported $5/$10/$50 a month for $125/$260/$1,500 of DeepSeek V4.1 Flash usage, no 5-hour or weekly limit) and bring-your-own-key routing where your provider bills you directly.",
+  "caveat": "Pass usage is metered at DeepSeek's peak list price at every hour (DeepSeek's own off-peak is half), with concurrency/RPM caps and only 20% of the month usable in the first 24 hours; all pricing, routing-quality and zero-data-retention claims are vendor-reported and unverified.",
+  "details": "RouterPlus is an LLM gateway and inference marketplace: one API key and one prepaid balance give access to closed and open-weight models from many inference providers over OpenAI-compatible and Anthropic-compatible APIs, with routing scored on your own evals and production traffic instead of global benchmarks, and marketplace calls billed from prepaid credits at each provider's listed price with the cost stated in every billed response. Bring-your-own-key routing connects your existing OpenAI, Anthropic, Azure or AWS Bedrock accounts, which bill you directly with no RouterPlus inference fee. Its DeepSeek Pass plans are vendor-reported at $5, $10 or $50 a month for $125, $260 or $1,500 of DeepSeek V4.1 Flash usage with no 5-hour or weekly limit, but usage is metered at DeepSeek's peak list price at every hour (DeepSeek's own off-peak is half), with 5-20 concurrent requests, 60-300 requests a minute, and only 20% of the month usable in the first 24 hours; overflow continues on prepaid credit at vendor-reported $0.04 input, $0.0008 cached input and $0.16 output per 1M tokens. Zero-data-retention and no-prompt-storage claims are vendor-reported and unverified.",
+  "resource_type": "provider",
+  "topics": [
+    "inference"
+  ],
+  "use_cases": [
+    "run-inference"
+  ],
+  "interfaces": [
+    "api",
+    "web"
+  ],
+  "technologies": [
+    "openai-api"
+  ],
+  "license": null,
+  "open_source": null,
+  "display_period": "providers",
+  "legacy_categories": [
+    "providers"
+  ],
+  "source": {
+    "channel": "providers",
+    "sharer": "ROman"
+  },
+  "shared_on": "2026-12-26",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

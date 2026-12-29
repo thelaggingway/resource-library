@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "omadive",
+  "title": "Omadive",
+  "canonical_url": "https://github.com/ribeck18/omadive",
+  "brief": "Omadive is an open-source (Apache-2.0) voice-controlled computer-use agent built specifically for Omarchy Linux (Hyprland), a Skydive-style desktop agent that acts on spoken requests while you are still talking — launching apps, typing, clicking, dragging, scrolling, running shell commands and controlling Chromium. It reads your Hyprland keybindings and the `omarchy` commands catalog to fit the desktop, and runs on your own OpenAI or OpenRouter API key, with a bar widget, typed command bar and reply card.",
+  "caveat": "It starts listening as soon as it runs and can act without asking first, including submitting forms and sending messages, and background conversation can trigger it; with OpenAI, microphone audio is sent continuously while listening is on, and transcripts and screenshots leave the machine with either provider. Young project (created 18 Dec 2026) with no prebuilt package yet — you build it from source — and the speed claims are vendor-reported and unverified.",
+  "details": "Omadive (github.com/ribeck18/omadive) is an open-source (Apache-2.0) voice-controlled computer-use agent for Omarchy Linux on Hyprland 0.57+, written in Go and modelled on Skydive. You speak (or type) a request and it acts while you are still talking: launching apps, typing, clicking, dragging, scrolling, running shell commands and controlling Chromium, informed by your Hyprland keybindings and the omarchy commands catalog, with a bar widget, typed command bar, reply card and companion styles. It runs on your own API key — OpenAI (recommended; continuous transcription, checked clicks, close-up checks for irreversible controls) or OpenRouter (local Parakeet or Deepgram speech, full functionality still in progress). There is no prebuilt package yet: you clone the repo, build with make dist and install via makepkg, which sets up the user service, input permission rules and shell plugin. Read the privacy section before installing: it starts listening on launch and can act without asking, background conversation can trigger it, OpenAI mode streams microphone audio continuously while listening is on, and transcripts and screenshots leave the machine with either provider; spoken requests are also written to a local log. Super+Ctrl+Escape stops it. The launch post's speed claims are vendor-reported and unverified, and the project was created on 18 Dec 2026, so treat it as early software to supervise closely.",
+  "resource_type": "repository",
+  "topics": [
+    "ai-agents",
+    "productivity"
+  ],
+  "use_cases": [
+    "automate-workflows",
+    "manage-agents"
+  ],
+  "interfaces": [
+    "desktop",
+    "cli"
+  ],
+  "technologies": [
+    "go",
+    "openai-api"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "17–24 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "thelaggingway"
+  },
+  "shared_on": "2026-12-24",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

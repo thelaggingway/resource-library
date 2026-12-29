@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "id": "crypto-notes",
+  "title": "crypto-notes",
+  "canonical_url": "https://github.com/anthropics/crypto-notes",
+  "brief": "crypto-notes is Anthropic's open-source (dual-licensed MIT / CC0) public repository of rough notes and working ideas from its cryptography research, with a `notes/` collection and accompanying `tools/`. It is a read-and-learn reference rather than a maintained library — the ideas are shared as-is to advance discussion, and pull requests and issues are explicitly not accepted.",
+  "caveat": "The notes are unpolished working ideas presented without warranty, so treat any construction or claim as preliminary until independently checked; the repo is a single initial commit at collection.",
+  "details": "crypto-notes (github.com/anthropics/crypto-notes) is Anthropic's public repository of rough notes and working ideas related to cryptography research, dual-licensed under MIT or CC0 1.0, with third-party material such as published test vectors keeping its own license. The repo is split into a notes/ directory of research write-ups and a tools/ directory of accompanying code, and it is explicitly a share-for-discussion artifact rather than a maintained project: the README presents the notes as-is and without warranty, and states that pull requests and issues will not be accepted. At collection it was a single initial commit (created 3 Dec 2026), so expect unpolished, preliminary material — useful as a window into open cryptography questions and as a starting point for your own checking, not as vetted reference implementations.",
+  "resource_type": "repository",
+  "topics": [
+    "security",
+    "developer-tools"
+  ],
+  "use_cases": [
+    "learn-technique"
+  ],
+  "interfaces": [],
+  "technologies": [],
+  "license": null,
+  "open_source": true,
+  "display_period": "17–24 Dec 2026",
+  "legacy_categories": [
+    "dev-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "Alp"
+  },
+  "shared_on": "2026-12-23",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

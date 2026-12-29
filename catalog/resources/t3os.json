@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "t3os",
+  "title": "t3os",
+  "canonical_url": "https://github.com/pingdotgg/t3os",
+  "brief": "t3os is an open-source (MIT) headless Ubuntu 26.04 setup that turns a spare PC into a dedicated box for coding agents, preinstalled with Claude Code, Codex and T3 Code plus the permissions, browser and screenshot plumbing agents usually trip over. A coding agent on your own machine drives the install from a playbook — making the USB stick, erasing the spare PC and connecting everything over SSH (key-only) or Tailscale.",
+  "caveat": "Early alpha (0.0.5) that erases the target disk and gives agents full control with passwordless sudo and no disk encryption; x86-64 only, no VPS support, and the error-reduction figures are vendor-reported and unverified.",
+  "details": "t3os (github.com/pingdotgg/t3os, MIT) is an early-alpha, headless Ubuntu 26.04 Server setup that repurposes a spare x86-64 PC (8 GB RAM and 128 GB disk minimum) as a dedicated, always-on box for coding agents, with Claude Code, Codex and T3 Code preinstalled and the usual permission, browser and screenshot friction removed. Setup is agent-driven: you paste a prompt into a coding agent on your own Mac or Linux machine, it downloads the release, shows one short plan naming every drive it will erase, makes the USB stick and connects everything, with key-only SSH, an internet-facing firewall and optional Tailscale for remote access. Agents get full control including passwordless sudo, the disk is not encrypted, updates happen only with your approval, and there is no rollback or backup beyond what you push to Git; ARM, laptops and VPS hosts are unsupported or untested. The author reports running it on half a dozen machines with roughly 70% fewer machine-caused agent errors than on Macs — vendor-reported and unverified — and the repo documents known catches such as specific Wi-Fi cards crashing the PC and NVIDIA GPUs lacking drivers on the newest kernel.",
+  "resource_type": "repository",
+  "topics": [
+    "ai-agents",
+    "developer-tools",
+    "self-hosting"
+  ],
+  "use_cases": [
+    "manage-agents",
+    "provision-infrastructure"
+  ],
+  "interfaces": [
+    "cli"
+  ],
+  "technologies": [
+    "claude-code"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "24–31 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "thelaggingway"
+  },
+  "shared_on": "2026-12-26",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

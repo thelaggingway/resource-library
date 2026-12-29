@@ -1,6 +1,6 @@
 # Inference providers — curated from CheapInfra #providers
 
-146 curated providers, with briefs.
+150 curated providers, with briefs.
 
 ## Isoquant
 - URL: https://isoquant.ai/
@@ -421,6 +421,30 @@
 - Shared by: one_phantomic (23 Dec)
 - Categories: providers
 - Brief: Umans AI is a Europe-based inference provider serving frontier open coding models (DeepSeek V4.1 Flash 1214, Kimi K3.1 Pro and GLM 5.3 at collection) from its own in-house inference stack behind an OpenAI-compatible endpoint, so existing coding tools need only a base URL and key change. Pricing is pay-per-token in USD with a prepaid wallet — for example DeepSeek V4.1 Flash at $0.15 input / $0.60 output per 1M tokens — with zero data retention by default and EU-only inference on request.
+
+## Canopy Wave
+- URL: https://canopywave.com/
+- Shared by: scarywood75 (25 Dec)
+- Categories: providers
+- Brief: Canopy Wave is an AI infrastructure and inference provider (GPU cloud through to inference-as-a-service) whose developer-facing offer is a fixed-price monthly "Unlimited Token Plan" for agent workflows, vendor-reported at $15.99/month (50M high-speed tokens), $59.99 (200M) and $159.99 (500M). Beyond the high-speed allowance, API access continues at reduced request rates, so it suits recurring, cost-predictable agent workloads rather than bursty per-token use.
+
+## Tarka
+- URL: https://tarkahq.com/
+- Shared by: ROman (25 Dec)
+- Categories: providers
+- Brief: Tarka is an agent cloud combining OpenAI-compatible model inference with hosted agents, sandboxes, storage and databases under one account and bill; its Unlimited seat gives one person or verified agent host fixed-price DeepSeek V4.1 Flash access (vendor-reported ₹949/month in India, $10/month in the US) with 5 concurrent requests, rising to 20 when capacity allows. A `tarka addto` CLI wires the seat key into OpenCode, Pi or Oh My Pi.
+
+## RouterPlus
+- URL: https://routerplus.com/
+- Shared by: ROman (26 Dec)
+- Categories: providers
+- Brief: RouterPlus is an LLM gateway and inference marketplace — one API key and prepaid balance across closed and open-weight models from many providers over OpenAI- and Anthropic-compatible APIs, with routing scored on your own evals and production traffic rather than global benchmarks. It also sells fixed-price DeepSeek Pass plans (vendor-reported $5/$10/$50 a month for $125/$260/$1,500 of DeepSeek V4.1 Flash usage, no 5-hour or weekly limit) and bring-your-own-key routing where your provider bills you directly.
+
+## Beam
+- URL: https://beam.cloud/
+- Shared by: ROman (27 Dec)
+- Categories: providers
+- Brief: Beam is a cloud for agents and models that rents sandboxes, persistent Linux VMs and GPUs on demand, billed only while they run. Sandboxes start in about half a second (vendor-reported), VMs come with SSH, Docker and a desktop, and GPUs serve inference and batch jobs serverlessly or as whole machines, with a CLI and MCP server for agent-driven operation.
 
 ## Prism Inference
 - URL: https://prisminference.com/pricing

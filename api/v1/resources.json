@@ -11584,6 +11584,534 @@
   },
   {
     "schema_version": "1.0",
+    "id": "crypto-notes",
+    "title": "crypto-notes",
+    "canonical_url": "https://github.com/anthropics/crypto-notes",
+    "brief": "crypto-notes is Anthropic's open-source (dual-licensed MIT / CC0) public repository of rough notes and working ideas from its cryptography research, with a `notes/` collection and accompanying `tools/`. It is a read-and-learn reference rather than a maintained library — the ideas are shared as-is to advance discussion, and pull requests and issues are explicitly not accepted.",
+    "caveat": "The notes are unpolished working ideas presented without warranty, so treat any construction or claim as preliminary until independently checked; the repo is a single initial commit at collection.",
+    "details": "crypto-notes (github.com/anthropics/crypto-notes) is Anthropic's public repository of rough notes and working ideas related to cryptography research, dual-licensed under MIT or CC0 1.0, with third-party material such as published test vectors keeping its own license. The repo is split into a notes/ directory of research write-ups and a tools/ directory of accompanying code, and it is explicitly a share-for-discussion artifact rather than a maintained project: the README presents the notes as-is and without warranty, and states that pull requests and issues will not be accepted. At collection it was a single initial commit (created 3 Dec 2026), so expect unpolished, preliminary material — useful as a window into open cryptography questions and as a starting point for your own checking, not as vetted reference implementations.",
+    "resource_type": "repository",
+    "topics": [
+      "security",
+      "developer-tools"
+    ],
+    "use_cases": [
+      "learn-technique"
+    ],
+    "interfaces": [],
+    "technologies": [],
+    "license": null,
+    "open_source": true,
+    "display_period": "17–24 Dec 2026",
+    "legacy_categories": [
+      "dev-tool",
+      "github"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "Alp"
+    },
+    "shared_on": "2026-12-23",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "omadive",
+    "title": "Omadive",
+    "canonical_url": "https://github.com/ribeck18/omadive",
+    "brief": "Omadive is an open-source (Apache-2.0) voice-controlled computer-use agent built specifically for Omarchy Linux (Hyprland), a Skydive-style desktop agent that acts on spoken requests while you are still talking — launching apps, typing, clicking, dragging, scrolling, running shell commands and controlling Chromium. It reads your Hyprland keybindings and the `omarchy` commands catalog to fit the desktop, and runs on your own OpenAI or OpenRouter API key, with a bar widget, typed command bar and reply card.",
+    "caveat": "It starts listening as soon as it runs and can act without asking first, including submitting forms and sending messages, and background conversation can trigger it; with OpenAI, microphone audio is sent continuously while listening is on, and transcripts and screenshots leave the machine with either provider. Young project (created 18 Dec 2026) with no prebuilt package yet — you build it from source — and the speed claims are vendor-reported and unverified.",
+    "details": "Omadive (github.com/ribeck18/omadive) is an open-source (Apache-2.0) voice-controlled computer-use agent for Omarchy Linux on Hyprland 0.57+, written in Go and modelled on Skydive. You speak (or type) a request and it acts while you are still talking: launching apps, typing, clicking, dragging, scrolling, running shell commands and controlling Chromium, informed by your Hyprland keybindings and the omarchy commands catalog, with a bar widget, typed command bar, reply card and companion styles. It runs on your own API key — OpenAI (recommended; continuous transcription, checked clicks, close-up checks for irreversible controls) or OpenRouter (local Parakeet or Deepgram speech, full functionality still in progress). There is no prebuilt package yet: you clone the repo, build with make dist and install via makepkg, which sets up the user service, input permission rules and shell plugin. Read the privacy section before installing: it starts listening on launch and can act without asking, background conversation can trigger it, OpenAI mode streams microphone audio continuously while listening is on, and transcripts and screenshots leave the machine with either provider; spoken requests are also written to a local log. Super+Ctrl+Escape stops it. The launch post's speed claims are vendor-reported and unverified, and the project was created on 18 Dec 2026, so treat it as early software to supervise closely.",
+    "resource_type": "repository",
+    "topics": [
+      "ai-agents",
+      "productivity"
+    ],
+    "use_cases": [
+      "automate-workflows",
+      "manage-agents"
+    ],
+    "interfaces": [
+      "desktop",
+      "cli"
+    ],
+    "technologies": [
+      "go",
+      "openai-api"
+    ],
+    "license": null,
+    "open_source": true,
+    "display_period": "17–24 Dec 2026",
+    "legacy_categories": [
+      "ai-tool",
+      "github"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "thelaggingway"
+    },
+    "shared_on": "2026-12-24",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "kujo",
+    "title": "Kujo",
+    "canonical_url": "https://kujolang.ai/",
+    "brief": "Kujo is a programming language and developer toolchain for AI-native software, built around inspectable agent workflows — define scope and acceptance checks (Spec and Eval), replay recorded model responses offline from cassettes, and keep run evidence in a ledger. It installs as an npm runtime (`@kujolang/kujo-runtime`, Node.js 18+) with a `kujo check` / `kujo run` CLI, HTTP helpers, modules and async functions for scripts and small services.",
+    "caveat": "A new, little-known language — expect a small ecosystem and moving surface; the accountability and trust claims on the site are vendor-reported and unverified.",
+    "details": "Kujo (kujolang.ai) is a programming language and developer toolchain for AI-native software, installed as an npm runtime (@kujolang/kujo-runtime, Node.js 18 or newer on macOS, Linux or Windows) with kujo check and kujo run commands. The language covers the usual building blocks — functions, collections, async tasks, file and JSON handling, HTTP helpers and modules — and adds AI-runtime primitives aimed at accountability: deterministic hashing of AI requests with credentials excluded, offline replay of recorded model responses from cassette fixtures, Spec and Eval acceptance checks, and tooling named Scout, Scent and RunLedger for repository inspection, context preparation and run evidence, plus explicit runtime permissions, Workcell isolation and workflow approval rules. The site's examples run offline with pinned source, and its own pages are built with a Kujo static-site generator. It is a new language with a small ecosystem, so treat the trust and accountability framing as vendor-reported and unverified, and check the docs at docs.kujolang.ai before building anything load-bearing on it.",
+    "resource_type": "tool",
+    "topics": [
+      "developer-tools",
+      "ai-agents"
+    ],
+    "use_cases": [
+      "automate-workflows",
+      "manage-agents"
+    ],
+    "interfaces": [
+      "cli"
+    ],
+    "technologies": [
+      "node-js"
+    ],
+    "license": null,
+    "open_source": null,
+    "display_period": "24–31 Dec 2026",
+    "legacy_categories": [
+      "dev-tool",
+      "ai-tool"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "ROman"
+    },
+    "shared_on": "2026-12-25",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "canopy-wave",
+    "title": "Canopy Wave",
+    "canonical_url": "https://canopywave.com/",
+    "brief": "Canopy Wave is an AI infrastructure and inference provider (GPU cloud through to inference-as-a-service) whose developer-facing offer is a fixed-price monthly \"Unlimited Token Plan\" for agent workflows, vendor-reported at $15.99/month (50M high-speed tokens), $59.99 (200M) and $159.99 (500M). Beyond the high-speed allowance, API access continues at reduced request rates, so it suits recurring, cost-predictable agent workloads rather than bursty per-token use.",
+    "caveat": "\"Unlimited\" is qualified — high-speed tokens are capped per tier and rates drop after the allowance; the SOC 2 Type II and zero-data-retention claims are vendor-reported and unverified.",
+    "details": "Canopy Wave (canopywave.com) is an AI infrastructure company spanning modular data centers, GPU cloud (GPUaaS) and inference-as-a-service; the developer-facing offer shared here is its Unlimited Token Plan, a fixed-price monthly inference subscription for developers and small teams running multi-step agent workflows. Vendor-reported pricing is $15.99/month for 50M high-speed tokens, $59.99 for 200M and $159.99 for 500M, with custom enterprise plans; beyond the high-speed allowance API access continues at reduced request rates rather than stopping, which is the sense in which the plan is \"unlimited\". The company reports SOC 2 Type I and Type II audits and a zero-data-retention policy for inference, with data never used for training — all vendor-reported and unverified. Purchase happens through its cloud console; check which models are supported and what the reduced rates look like in practice before committing a workload.",
+    "resource_type": "provider",
+    "topics": [
+      "inference",
+      "cloud-infrastructure"
+    ],
+    "use_cases": [
+      "run-inference"
+    ],
+    "interfaces": [
+      "api",
+      "web"
+    ],
+    "technologies": [],
+    "license": null,
+    "open_source": null,
+    "display_period": "providers",
+    "legacy_categories": [
+      "providers"
+    ],
+    "source": {
+      "channel": "providers",
+      "sharer": "scarywood75"
+    },
+    "shared_on": "2026-12-25",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "tarka",
+    "title": "Tarka",
+    "canonical_url": "https://tarkahq.com/",
+    "brief": "Tarka is an agent cloud combining OpenAI-compatible model inference with hosted agents, sandboxes, storage and databases under one account and bill; its Unlimited seat gives one person or verified agent host fixed-price DeepSeek V4.1 Flash access (vendor-reported ₹949/month in India, $10/month in the US) with 5 concurrent requests, rising to 20 when capacity allows. A `tarka addto` CLI wires the seat key into OpenCode, Pi or Oh My Pi.",
+    "caveat": "The Unlimited seat covers a single model under a fair-use policy, extra concurrency is capacity-dependent with queueing, and pricing/renewal terms vary by billing country; figures are vendor-reported and unverified.",
+    "details": "Tarka (tarkahq.com) is an agent cloud that puts model inference, hosted agents, agent services (memory, connectors, search, browsing), utility APIs, functions and sandboxes, and storage/databases under one account, usage record and bill, with OpenAI-compatible inference endpoints. The shared Unlimited plan gives one person or verified agent host a fixed-price seat for DeepSeek V4.1 Flash with no monthly token cap: vendor-reported pricing is ₹949/month in India (card or UPI AutoPay), $10/month in the US, €9.50 in Germany and रु 1,499 in Nepal, each seat including 5 concurrent requests and up to 20 when spare capacity allows, with queueing beyond that. The tarka addto CLI creates a per-agent key and wires it into OpenCode, Pi or Oh My Pi, and pay-as-you-go keys keep their standard rates alongside a seat. Fair-use limits, per-request limits and region-specific renewal rules apply, and all figures are vendor-reported and unverified.",
+    "resource_type": "provider",
+    "topics": [
+      "inference",
+      "ai-agents",
+      "cloud-infrastructure"
+    ],
+    "use_cases": [
+      "run-inference",
+      "manage-agents"
+    ],
+    "interfaces": [
+      "api",
+      "cli",
+      "web"
+    ],
+    "technologies": [
+      "openai-api"
+    ],
+    "license": null,
+    "open_source": null,
+    "display_period": "providers",
+    "legacy_categories": [
+      "providers"
+    ],
+    "source": {
+      "channel": "providers",
+      "sharer": "ROman"
+    },
+    "shared_on": "2026-12-25",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "t3os",
+    "title": "t3os",
+    "canonical_url": "https://github.com/pingdotgg/t3os",
+    "brief": "t3os is an open-source (MIT) headless Ubuntu 26.04 setup that turns a spare PC into a dedicated box for coding agents, preinstalled with Claude Code, Codex and T3 Code plus the permissions, browser and screenshot plumbing agents usually trip over. A coding agent on your own machine drives the install from a playbook — making the USB stick, erasing the spare PC and connecting everything over SSH (key-only) or Tailscale.",
+    "caveat": "Early alpha (0.0.5) that erases the target disk and gives agents full control with passwordless sudo and no disk encryption; x86-64 only, no VPS support, and the error-reduction figures are vendor-reported and unverified.",
+    "details": "t3os (github.com/pingdotgg/t3os, MIT) is an early-alpha, headless Ubuntu 26.04 Server setup that repurposes a spare x86-64 PC (8 GB RAM and 128 GB disk minimum) as a dedicated, always-on box for coding agents, with Claude Code, Codex and T3 Code preinstalled and the usual permission, browser and screenshot friction removed. Setup is agent-driven: you paste a prompt into a coding agent on your own Mac or Linux machine, it downloads the release, shows one short plan naming every drive it will erase, makes the USB stick and connects everything, with key-only SSH, an internet-facing firewall and optional Tailscale for remote access. Agents get full control including passwordless sudo, the disk is not encrypted, updates happen only with your approval, and there is no rollback or backup beyond what you push to Git; ARM, laptops and VPS hosts are unsupported or untested. The author reports running it on half a dozen machines with roughly 70% fewer machine-caused agent errors than on Macs — vendor-reported and unverified — and the repo documents known catches such as specific Wi-Fi cards crashing the PC and NVIDIA GPUs lacking drivers on the newest kernel.",
+    "resource_type": "repository",
+    "topics": [
+      "ai-agents",
+      "developer-tools",
+      "self-hosting"
+    ],
+    "use_cases": [
+      "manage-agents",
+      "provision-infrastructure"
+    ],
+    "interfaces": [
+      "cli"
+    ],
+    "technologies": [
+      "claude-code"
+    ],
+    "license": null,
+    "open_source": true,
+    "display_period": "24–31 Dec 2026",
+    "legacy_categories": [
+      "ai-tool",
+      "github"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "thelaggingway"
+    },
+    "shared_on": "2026-12-26",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "garak",
+    "title": "garak",
+    "canonical_url": "https://github.com/NVIDIA/garak",
+    "brief": "garak is NVIDIA's open-source (Apache-2.0) LLM vulnerability scanner — a red-teaming CLI with 190+ probes covering hallucination, data leakage, prompt injection, misinformation, toxicity and jailbreaks, scored by pluggable detectors. It tests anything from a bare local model (Hugging Face, Ollama, gguf) to hosted APIs and full apps over REST/WebSocket, and installs from PyPI with `pip install garak`.",
+    "caveat": "Scans send adversarial prompts to the target, so run it only against systems you own or are authorized to test, and expect API costs when probing hosted models.",
+    "details": "garak (github.com/NVIDIA/garak, Apache-2.0) is NVIDIA's LLM vulnerability scanner, the Generative AI Red-teaming and Assessment Kit: a Python command-line tool, installed with pip install garak, that checks whether an LLM-backed system can be made to fail in unwanted ways. It ships more than 190 static, dynamic and adaptive probes covering hallucination, data leakage, prompt injection, misinformation, toxicity generation and jailbreaks, each paired with detectors that score the responses, plus buffs that transform prompts (encoding, paraphrasing, translation) and harnesses and evaluators that run and grade a scan; probes are tagged against the OWASP LLM Top 10, AVID and other taxonomies. Targets range from local Hugging Face, Ollama and gguf models to OpenAI-compatible, Anthropic, Azure, Bedrock, Cohere, Groq, Mistral, NVIDIA NIM and other APIs, frameworks such as LiteLLM and LangChain, and agents or apps exposed over REST or WebSocket. A default run tries every active probe, so scope it with --spec for routine testing, and only scan systems you are authorized to test.",
+    "resource_type": "repository",
+    "topics": [
+      "security",
+      "ai-agents",
+      "testing"
+    ],
+    "use_cases": [
+      "test-software"
+    ],
+    "interfaces": [
+      "cli"
+    ],
+    "technologies": [
+      "python",
+      "ollama"
+    ],
+    "license": null,
+    "open_source": true,
+    "display_period": "24–31 Dec 2026",
+    "legacy_categories": [
+      "ai-tool",
+      "github"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "asx"
+    },
+    "shared_on": "2026-12-26",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "pane",
+    "title": "Pane",
+    "canonical_url": "https://github.com/greenfield-inc/Pane",
+    "brief": "Pane is a free, open-source (AGPL-3.0) desktop app for running multiple CLI coding agents in parallel — Claude Code, Codex, Cursor, OpenCode or any terminal agent, each in its real terminal with its own branch and worktree managed invisibly. A lead-agent Session can spawn and coordinate the others across your Mac, Windows and Linux machines (SSH, Tailscale or self-hosted Remote Pane), with decisions surfaced to desktop, phone or browser and a `runpane` CLI plus MCP server for agent-operable control.",
+    "caveat": "Install is via curl/PowerShell script from runpane.com, agents can commit and push through the CLI/MCP surface, and the comparison and capability claims are vendor-reported and unverified.",
+    "details": "Pane (github.com/greenfield-inc/Pane, AGPL-3.0) is a free desktop app for macOS, Windows and Linux that manages multiple command-line coding agents — Claude Code, Codex, Cursor, OpenCode, Pi, Antigravity, Aider or any other CLI agent — each running in its real terminal with your existing logins. Every feature gets its own folder, branch and worktree, created invisibly, and a lead-agent Session can start other agents, hand off tasks between machines and bring you the decisions, while a built-in browser with shared sign-ins plus iOS and Android simulators let agents test what they build. Your computers share one sidebar over SSH, Tailscale or a self-hosted Remote Pane relay, with iPhone, Android and browser access for answering approvals away from your desk, and the runpane CLI plus an MCP server let agents themselves create sessions, ask questions and commit or push. API keys are requested through masked cards (with 1Password support) rather than pasted into chat; install is a curl or PowerShell script from runpane.com, and the project's comparisons against T3 Code, Rex, Capy, Paradev and Conductor are vendor-reported and unverified.",
+    "resource_type": "repository",
+    "topics": [
+      "ai-agents",
+      "developer-tools"
+    ],
+    "use_cases": [
+      "manage-agents",
+      "generate-code"
+    ],
+    "interfaces": [
+      "desktop",
+      "cli",
+      "mcp"
+    ],
+    "technologies": [
+      "electron",
+      "mcp-protocol",
+      "claude-code"
+    ],
+    "license": null,
+    "open_source": true,
+    "display_period": "24–31 Dec 2026",
+    "legacy_categories": [
+      "ai-tool",
+      "github"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "ROman"
+    },
+    "shared_on": "2026-12-26",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "bloodshot",
+    "title": "Bloodshot",
+    "canonical_url": "https://github.com/anomalyco/bloodshot",
+    "brief": "Bloodshot is an open-source (MIT) code-first film studio written in Blood that combines 3D modeling, path tracing, simulation, 2D motion graphics, compositing, editing and sound mixing in one codebase instead of five separate apps. Each film compiles to a single ~5 MB native binary with deterministic per-frame rendering, and its CLI is built for fast iteration and agents — frame checks in milliseconds, pixel inspection, and typed parameter tweaks without recompiling.",
+    "caveat": "Early 0.1.0 with no backward compatibility promised before 1.0 and a pinned Blood 0.0.23 target; install is via curl script, Homebrew or AUR, and the capability claims are vendor-reported and unverified.",
+    "details": "Bloodshot is an open-source (MIT) code-first film studio written in the Blood language, combining 3D modeling and procedural PBR textures, hardware-accelerated path tracing, fluid/fire/fracture simulation, 2D motion graphics and compositing, multi-track editing, and sound mixing on one beat grid in a single codebase. Each film compiles to a single roughly 5 MB native binary with no third-party runtime libraries, and every frame renders independently with deterministic output, so frames can be previewed, verified or split across machines in any order. It is built for fast iteration and agents: CPU frame checks in milliseconds, pixel inspection with --pick, API search with catalog, and typed parameter changes with --set without recompiling. Installs ship for macOS arm64 and Linux x86_64 via curl script, Homebrew or AUR; it is early 0.1.0, targets Blood 0.0.23, and promises no backward compatibility before 1.0, so capability claims should be treated as vendor-reported and unverified.",
+    "resource_type": "repository",
+    "topics": [
+      "developer-tools",
+      "design"
+    ],
+    "use_cases": [
+      "create-media"
+    ],
+    "interfaces": [
+      "cli"
+    ],
+    "technologies": [],
+    "license": null,
+    "open_source": true,
+    "display_period": "24–31 Dec 2026",
+    "legacy_categories": [
+      "dev-tool",
+      "github"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "simply_roo - kourier.sh"
+    },
+    "shared_on": "2026-12-26",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "pussylang",
+    "title": "PussyLang",
+    "canonical_url": "https://codeberg.org/MyuraASM/PussyLang",
+    "brief": "PussyLang is an open-source (MIT) small, dynamically typed scripting language with C-like syntax and optional gradual/machine typing, raw memory, inline assembly and extern C imports, plus a 56-module standard library written in the language itself. It runs on a Java bytecode VM or compiles through LLVM/clang to native Windows x64 and Linux x86-64 executables, with a package installer for Codeberg/GitHub/local repos.",
+    "caveat": "Very early and tiny (v0.4.0, 11 commits, 2 stars at collection); requires Java 21+ or the Windows installer, native builds need clang, and the README itself carries no install or usage instructions.",
+    "details": "PussyLang is an open-source (MIT) small, dynamically typed scripting language with C-like syntax, optional gradual and machine typing (u8-u64, i8-i64, f32/f64, pointers, structs), raw memory, inline assembly, atomics, extern C imports and DLL exports, plus a 56-module standard library written in PussyLang itself. The compiler, VM and LLVM back end are written in Java with a C runtime for native builds; programs run on the bytecode VM or compile via LLVM/clang to native Windows x64 or Linux x86-64 executables, including DLL/.so and freestanding options, and packages install from Codeberg, GitHub or local paths. The v0.4.0 release (24 Dec 2026) ships a jar and a Windows installer and requires Java 21+ (native builds need clang). It is very early — 11 commits and 2 stars at collection — and the README carries no install or usage instructions, so treat it as an experiment to read rather than a tool to depend on.",
+    "resource_type": "repository",
+    "topics": [
+      "developer-tools"
+    ],
+    "use_cases": [
+      "learn-technique"
+    ],
+    "interfaces": [
+      "cli"
+    ],
+    "technologies": [],
+    "license": null,
+    "open_source": true,
+    "display_period": "24–31 Dec 2026",
+    "legacy_categories": [
+      "dev-tool",
+      "github"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "ROman"
+    },
+    "shared_on": "2026-12-26",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "routerplus",
+    "title": "RouterPlus",
+    "canonical_url": "https://routerplus.com/",
+    "brief": "RouterPlus is an LLM gateway and inference marketplace — one API key and prepaid balance across closed and open-weight models from many providers over OpenAI- and Anthropic-compatible APIs, with routing scored on your own evals and production traffic rather than global benchmarks. It also sells fixed-price DeepSeek Pass plans (vendor-reported $5/$10/$50 a month for $125/$260/$1,500 of DeepSeek V4.1 Flash usage, no 5-hour or weekly limit) and bring-your-own-key routing where your provider bills you directly.",
+    "caveat": "Pass usage is metered at DeepSeek's peak list price at every hour (DeepSeek's own off-peak is half), with concurrency/RPM caps and only 20% of the month usable in the first 24 hours; all pricing, routing-quality and zero-data-retention claims are vendor-reported and unverified.",
+    "details": "RouterPlus is an LLM gateway and inference marketplace: one API key and one prepaid balance give access to closed and open-weight models from many inference providers over OpenAI-compatible and Anthropic-compatible APIs, with routing scored on your own evals and production traffic instead of global benchmarks, and marketplace calls billed from prepaid credits at each provider's listed price with the cost stated in every billed response. Bring-your-own-key routing connects your existing OpenAI, Anthropic, Azure or AWS Bedrock accounts, which bill you directly with no RouterPlus inference fee. Its DeepSeek Pass plans are vendor-reported at $5, $10 or $50 a month for $125, $260 or $1,500 of DeepSeek V4.1 Flash usage with no 5-hour or weekly limit, but usage is metered at DeepSeek's peak list price at every hour (DeepSeek's own off-peak is half), with 5-20 concurrent requests, 60-300 requests a minute, and only 20% of the month usable in the first 24 hours; overflow continues on prepaid credit at vendor-reported $0.04 input, $0.0008 cached input and $0.16 output per 1M tokens. Zero-data-retention and no-prompt-storage claims are vendor-reported and unverified.",
+    "resource_type": "provider",
+    "topics": [
+      "inference"
+    ],
+    "use_cases": [
+      "run-inference"
+    ],
+    "interfaces": [
+      "api",
+      "web"
+    ],
+    "technologies": [
+      "openai-api"
+    ],
+    "license": null,
+    "open_source": null,
+    "display_period": "providers",
+    "legacy_categories": [
+      "providers"
+    ],
+    "source": {
+      "channel": "providers",
+      "sharer": "ROman"
+    },
+    "shared_on": "2026-12-26",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "beam",
+    "title": "Beam",
+    "canonical_url": "https://beam.cloud/",
+    "brief": "Beam is a cloud for agents and models that rents sandboxes, persistent Linux VMs and GPUs on demand, billed only while they run. Sandboxes start in about half a second (vendor-reported), VMs come with SSH, Docker and a desktop, and GPUs serve inference and batch jobs serverlessly or as whole machines, with a CLI and MCP server for agent-driven operation.",
+    "caveat": "Pricing, start-time and performance figures are vendor-reported and unverified (Developer plan vendor-reported $20/month including $20 of usage; H100 vendor-reported $3.44/GPU-hour); spot machines may be interrupted, storage billing is planned but not yet charged, and machines run only in the US and EU.",
+    "details": "Beam (beam.cloud) is a cloud for agents and models that rents sandboxes, persistent Linux VMs and GPUs on demand, billed only while they run. Sandboxes — isolated machines for code an agent writes — start in about half a second (vendor-reported) and are billed by the millisecond from a vendor-reported $0.06/hour for 1 vCPU and 1 GiB; VMs are persistent Linux machines with SSH, Docker and a desktop, billed by the second from the same vendor-reported rate, and a paused VM keeps its memory with no compute charge. GPUs run serverless for inference and batch jobs or as whole machines on demand, with an H100 at a vendor-reported $3.44 per GPU-hour. The Developer plan is vendor-reported at $20/month including $20 of usage, with concurrency limits of 30 vCPUs and 5 GPUs at once (Team: 1,000 vCPUs and 50 GPUs); spot machines may be interrupted and must be restarted manually, storage is not billed yet, and machines run only in the United States and European Union. Install is via a curl script that sets up the CLI, signs in to a workspace and registers Beam's MCP server. All pricing, start-time and performance claims are vendor-reported and unverified.",
+    "resource_type": "provider",
+    "topics": [
+      "inference",
+      "cloud-infrastructure",
+      "ai-agents"
+    ],
+    "use_cases": [
+      "run-inference",
+      "provision-infrastructure",
+      "host-models"
+    ],
+    "interfaces": [
+      "api",
+      "cli",
+      "mcp",
+      "web"
+    ],
+    "technologies": [
+      "docker",
+      "mcp-protocol"
+    ],
+    "license": null,
+    "open_source": null,
+    "display_period": "providers",
+    "legacy_categories": [
+      "providers"
+    ],
+    "source": {
+      "channel": "providers",
+      "sharer": "ROman"
+    },
+    "shared_on": "2026-12-27",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "ftlc",
+    "title": "FTLC",
+    "canonical_url": "https://rysana.com/ftlc",
+    "brief": "FTLC (Faster Than Light Compiler) is an open-source (MIT, with a runtime exception) C23 and C++23 compiler from Rysana with its own runtime and library, compiling on all cores straight to machine code with no headers re-read, object files, assembler or linker. It targets x86-64, arm64 and WebAssembly on Linux, macOS and Windows, with GCC-spelled flags, JSON diagnostics with auto-fixes, native-speed in-compiler plugins, and a guide aimed at coding agents.",
+    "caveat": "Days old (first release 25 Dec 2026) and moving fast; x86-64 Linux is the best-supported target while arm64 Linux, Apple-silicon macOS and x86-64 Windows binaries are experimental, install is a curl-piped script, there are no prebuilt libraries or shared-library/OpenMP support, and the speed figures (vendor-reported 405× faster builds than GCC 16 at -O3, 1.21× faster programs, 1.74× smaller binaries) are vendor-reported and unverified.",
+    "details": "FTLC (Faster Than Light Compiler, rysana.com/ftlc; source at github.com/rysana-os/ftlc) is Rysana's open-source C23 and C++23 compiler, MIT-licensed with a runtime exception so programs you compile are yours. It ships as a zero-dependency static executable with its own runtime and library, optimizes by default, compiles on all cores directly to machine code, and skips the traditional pipeline — no headers read again and again, no object files, assembler or linker. Targets are x86-64 (best support on Linux), arm64, macOS, Windows and WebAssembly (WASI); flags use GCC spelling so CC=ftlc CXX=ftlc works, diagnostics come with auto-fixes, built-in lints and a JSON form for tools, and plugins written in C++ run inside the compiler at native speed, turning a schema or grammar into checked C++ before the optimizer sees it. Rysana's vendor-reported benchmarks claim a clean -O3 RocksDB build in 1.98 seconds against 19 minutes for GCC 16, geometric-mean figures of 405× faster to build, 1.21× faster to run and 1.74× smaller binaries than GCC 16 at -O3 — all vendor-reported and unverified. Install is a curl-piped script from ftlc.sh; x86-64 Linux binaries are the supported release while arm64 Linux, Apple-silicon macOS and x86-64 Windows are experimental, prebuilt libraries and shared libraries are not supported (compile library sources with the program), and the project is days old, first released 25 December 2026.",
+    "resource_type": "tool",
+    "topics": [
+      "developer-tools",
+      "ai-agents"
+    ],
+    "use_cases": [
+      "generate-code"
+    ],
+    "interfaces": [
+      "cli"
+    ],
+    "technologies": [],
+    "license": null,
+    "open_source": true,
+    "display_period": "24–31 Dec 2026",
+    "legacy_categories": [
+      "dev-tool",
+      "ai-tool"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "Febryan | フェブリアン"
+    },
+    "shared_on": "2026-12-28",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
     "id": "annnimate",
     "title": "Annnimate",
     "canonical_url": "https://annnimate.com",

@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "bloodshot",
+  "title": "Bloodshot",
+  "canonical_url": "https://github.com/anomalyco/bloodshot",
+  "brief": "Bloodshot is an open-source (MIT) code-first film studio written in Blood that combines 3D modeling, path tracing, simulation, 2D motion graphics, compositing, editing and sound mixing in one codebase instead of five separate apps. Each film compiles to a single ~5 MB native binary with deterministic per-frame rendering, and its CLI is built for fast iteration and agents — frame checks in milliseconds, pixel inspection, and typed parameter tweaks without recompiling.",
+  "caveat": "Early 0.1.0 with no backward compatibility promised before 1.0 and a pinned Blood 0.0.23 target; install is via curl script, Homebrew or AUR, and the capability claims are vendor-reported and unverified.",
+  "details": "Bloodshot is an open-source (MIT) code-first film studio written in the Blood language, combining 3D modeling and procedural PBR textures, hardware-accelerated path tracing, fluid/fire/fracture simulation, 2D motion graphics and compositing, multi-track editing, and sound mixing on one beat grid in a single codebase. Each film compiles to a single roughly 5 MB native binary with no third-party runtime libraries, and every frame renders independently with deterministic output, so frames can be previewed, verified or split across machines in any order. It is built for fast iteration and agents: CPU frame checks in milliseconds, pixel inspection with --pick, API search with catalog, and typed parameter changes with --set without recompiling. Installs ship for macOS arm64 and Linux x86_64 via curl script, Homebrew or AUR; it is early 0.1.0, targets Blood 0.0.23, and promises no backward compatibility before 1.0, so capability claims should be treated as vendor-reported and unverified.",
+  "resource_type": "repository",
+  "topics": [
+    "developer-tools",
+    "design"
+  ],
+  "use_cases": [
+    "create-media"
+  ],
+  "interfaces": [
+    "cli"
+  ],
+  "technologies": [],
+  "license": null,
+  "open_source": true,
+  "display_period": "24–31 Dec 2026",
+  "legacy_categories": [
+    "dev-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo - kourier.sh"
+  },
+  "shared_on": "2026-12-26",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

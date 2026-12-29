@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "ftlc",
+  "title": "FTLC",
+  "canonical_url": "https://rysana.com/ftlc",
+  "brief": "FTLC (Faster Than Light Compiler) is an open-source (MIT, with a runtime exception) C23 and C++23 compiler from Rysana with its own runtime and library, compiling on all cores straight to machine code with no headers re-read, object files, assembler or linker. It targets x86-64, arm64 and WebAssembly on Linux, macOS and Windows, with GCC-spelled flags, JSON diagnostics with auto-fixes, native-speed in-compiler plugins, and a guide aimed at coding agents.",
+  "caveat": "Days old (first release 25 Dec 2026) and moving fast; x86-64 Linux is the best-supported target while arm64 Linux, Apple-silicon macOS and x86-64 Windows binaries are experimental, install is a curl-piped script, there are no prebuilt libraries or shared-library/OpenMP support, and the speed figures (vendor-reported 405× faster builds than GCC 16 at -O3, 1.21× faster programs, 1.74× smaller binaries) are vendor-reported and unverified.",
+  "details": "FTLC (Faster Than Light Compiler, rysana.com/ftlc; source at github.com/rysana-os/ftlc) is Rysana's open-source C23 and C++23 compiler, MIT-licensed with a runtime exception so programs you compile are yours. It ships as a zero-dependency static executable with its own runtime and library, optimizes by default, compiles on all cores directly to machine code, and skips the traditional pipeline — no headers read again and again, no object files, assembler or linker. Targets are x86-64 (best support on Linux), arm64, macOS, Windows and WebAssembly (WASI); flags use GCC spelling so CC=ftlc CXX=ftlc works, diagnostics come with auto-fixes, built-in lints and a JSON form for tools, and plugins written in C++ run inside the compiler at native speed, turning a schema or grammar into checked C++ before the optimizer sees it. Rysana's vendor-reported benchmarks claim a clean -O3 RocksDB build in 1.98 seconds against 19 minutes for GCC 16, geometric-mean figures of 405× faster to build, 1.21× faster to run and 1.74× smaller binaries than GCC 16 at -O3 — all vendor-reported and unverified. Install is a curl-piped script from ftlc.sh; x86-64 Linux binaries are the supported release while arm64 Linux, Apple-silicon macOS and x86-64 Windows are experimental, prebuilt libraries and shared libraries are not supported (compile library sources with the program), and the project is days old, first released 25 December 2026.",
+  "resource_type": "tool",
+  "topics": [
+    "developer-tools",
+    "ai-agents"
+  ],
+  "use_cases": [
+    "generate-code"
+  ],
+  "interfaces": [
+    "cli"
+  ],
+  "technologies": [],
+  "license": null,
+  "open_source": true,
+  "display_period": "24–31 Dec 2026",
+  "legacy_categories": [
+    "dev-tool",
+    "ai-tool"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "Febryan | フェブリアン"
+  },
+  "shared_on": "2026-12-28",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

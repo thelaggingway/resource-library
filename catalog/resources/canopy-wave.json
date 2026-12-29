@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "canopy-wave",
+  "title": "Canopy Wave",
+  "canonical_url": "https://canopywave.com/",
+  "brief": "Canopy Wave is an AI infrastructure and inference provider (GPU cloud through to inference-as-a-service) whose developer-facing offer is a fixed-price monthly \"Unlimited Token Plan\" for agent workflows, vendor-reported at $15.99/month (50M high-speed tokens), $59.99 (200M) and $159.99 (500M). Beyond the high-speed allowance, API access continues at reduced request rates, so it suits recurring, cost-predictable agent workloads rather than bursty per-token use.",
+  "caveat": "\"Unlimited\" is qualified — high-speed tokens are capped per tier and rates drop after the allowance; the SOC 2 Type II and zero-data-retention claims are vendor-reported and unverified.",
+  "details": "Canopy Wave (canopywave.com) is an AI infrastructure company spanning modular data centers, GPU cloud (GPUaaS) and inference-as-a-service; the developer-facing offer shared here is its Unlimited Token Plan, a fixed-price monthly inference subscription for developers and small teams running multi-step agent workflows. Vendor-reported pricing is $15.99/month for 50M high-speed tokens, $59.99 for 200M and $159.99 for 500M, with custom enterprise plans; beyond the high-speed allowance API access continues at reduced request rates rather than stopping, which is the sense in which the plan is \"unlimited\". The company reports SOC 2 Type I and Type II audits and a zero-data-retention policy for inference, with data never used for training — all vendor-reported and unverified. Purchase happens through its cloud console; check which models are supported and what the reduced rates look like in practice before committing a workload.",
+  "resource_type": "provider",
+  "topics": [
+    "inference",
+    "cloud-infrastructure"
+  ],
+  "use_cases": [
+    "run-inference"
+  ],
+  "interfaces": [
+    "api",
+    "web"
+  ],
+  "technologies": [],
+  "license": null,
+  "open_source": null,
+  "display_period": "providers",
+  "legacy_categories": [
+    "providers"
+  ],
+  "source": {
+    "channel": "providers",
+    "sharer": "scarywood75"
+  },
+  "shared_on": "2026-12-25",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}
