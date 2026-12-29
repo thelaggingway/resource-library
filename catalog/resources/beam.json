@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "id": "beam",
+  "title": "Beam",
+  "canonical_url": "https://beam.cloud/",
+  "brief": "Beam is a cloud for agents and models that rents sandboxes, persistent Linux VMs and GPUs on demand, billed only while they run. Sandboxes start in about half a second (vendor-reported), VMs come with SSH, Docker and a desktop, and GPUs serve inference and batch jobs serverlessly or as whole machines, with a CLI and MCP server for agent-driven operation.",
+  "caveat": "Pricing, start-time and performance figures are vendor-reported and unverified (Developer plan vendor-reported $20/month including $20 of usage; H100 vendor-reported $3.44/GPU-hour); spot machines may be interrupted, storage billing is planned but not yet charged, and machines run only in the US and EU.",
+  "details": "Beam (beam.cloud) is a cloud for agents and models that rents sandboxes, persistent Linux VMs and GPUs on demand, billed only while they run. Sandboxes — isolated machines for code an agent writes — start in about half a second (vendor-reported) and are billed by the millisecond from a vendor-reported $0.06/hour for 1 vCPU and 1 GiB; VMs are persistent Linux machines with SSH, Docker and a desktop, billed by the second from the same vendor-reported rate, and a paused VM keeps its memory with no compute charge. GPUs run serverless for inference and batch jobs or as whole machines on demand, with an H100 at a vendor-reported $3.44 per GPU-hour. The Developer plan is vendor-reported at $20/month including $20 of usage, with concurrency limits of 30 vCPUs and 5 GPUs at once (Team: 1,000 vCPUs and 50 GPUs); spot machines may be interrupted and must be restarted manually, storage is not billed yet, and machines run only in the United States and European Union. Install is via a curl script that sets up the CLI, signs in to a workspace and registers Beam's MCP server. All pricing, start-time and performance claims are vendor-reported and unverified.",
+  "resource_type": "provider",
+  "topics": [
+    "inference",
+    "cloud-infrastructure",
+    "ai-agents"
+  ],
+  "use_cases": [
+    "run-inference",
+    "provision-infrastructure",
+    "host-models"
+  ],
+  "interfaces": [
+    "api",
+    "cli",
+    "mcp",
+    "web"
+  ],
+  "technologies": [
+    "docker",
+    "mcp-protocol"
+  ],
+  "license": null,
+  "open_source": null,
+  "display_period": "providers",
+  "legacy_categories": [
+    "providers"
+  ],
+  "source": {
+    "channel": "providers",
+    "sharer": "ROman"
+  },
+  "shared_on": "2026-12-27",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

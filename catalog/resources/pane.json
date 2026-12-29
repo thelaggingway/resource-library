@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "pane",
+  "title": "Pane",
+  "canonical_url": "https://github.com/greenfield-inc/Pane",
+  "brief": "Pane is a free, open-source (AGPL-3.0) desktop app for running multiple CLI coding agents in parallel — Claude Code, Codex, Cursor, OpenCode or any terminal agent, each in its real terminal with its own branch and worktree managed invisibly. A lead-agent Session can spawn and coordinate the others across your Mac, Windows and Linux machines (SSH, Tailscale or self-hosted Remote Pane), with decisions surfaced to desktop, phone or browser and a `runpane` CLI plus MCP server for agent-operable control.",
+  "caveat": "Install is via curl/PowerShell script from runpane.com, agents can commit and push through the CLI/MCP surface, and the comparison and capability claims are vendor-reported and unverified.",
+  "details": "Pane (github.com/greenfield-inc/Pane, AGPL-3.0) is a free desktop app for macOS, Windows and Linux that manages multiple command-line coding agents — Claude Code, Codex, Cursor, OpenCode, Pi, Antigravity, Aider or any other CLI agent — each running in its real terminal with your existing logins. Every feature gets its own folder, branch and worktree, created invisibly, and a lead-agent Session can start other agents, hand off tasks between machines and bring you the decisions, while a built-in browser with shared sign-ins plus iOS and Android simulators let agents test what they build. Your computers share one sidebar over SSH, Tailscale or a self-hosted Remote Pane relay, with iPhone, Android and browser access for answering approvals away from your desk, and the runpane CLI plus an MCP server let agents themselves create sessions, ask questions and commit or push. API keys are requested through masked cards (with 1Password support) rather than pasted into chat; install is a curl or PowerShell script from runpane.com, and the project's comparisons against T3 Code, Rex, Capy, Paradev and Conductor are vendor-reported and unverified.",
+  "resource_type": "repository",
+  "topics": [
+    "ai-agents",
+    "developer-tools"
+  ],
+  "use_cases": [
+    "manage-agents",
+    "generate-code"
+  ],
+  "interfaces": [
+    "desktop",
+    "cli",
+    "mcp"
+  ],
+  "technologies": [
+    "electron",
+    "mcp-protocol",
+    "claude-code"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "24–31 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "ROman"
+  },
+  "shared_on": "2026-12-26",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

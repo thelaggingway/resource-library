@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "tarka",
+  "title": "Tarka",
+  "canonical_url": "https://tarkahq.com/",
+  "brief": "Tarka is an agent cloud combining OpenAI-compatible model inference with hosted agents, sandboxes, storage and databases under one account and bill; its Unlimited seat gives one person or verified agent host fixed-price DeepSeek V4.1 Flash access (vendor-reported ₹949/month in India, $10/month in the US) with 5 concurrent requests, rising to 20 when capacity allows. A `tarka addto` CLI wires the seat key into OpenCode, Pi or Oh My Pi.",
+  "caveat": "The Unlimited seat covers a single model under a fair-use policy, extra concurrency is capacity-dependent with queueing, and pricing/renewal terms vary by billing country; figures are vendor-reported and unverified.",
+  "details": "Tarka (tarkahq.com) is an agent cloud that puts model inference, hosted agents, agent services (memory, connectors, search, browsing), utility APIs, functions and sandboxes, and storage/databases under one account, usage record and bill, with OpenAI-compatible inference endpoints. The shared Unlimited plan gives one person or verified agent host a fixed-price seat for DeepSeek V4.1 Flash with no monthly token cap: vendor-reported pricing is ₹949/month in India (card or UPI AutoPay), $10/month in the US, €9.50 in Germany and रु 1,499 in Nepal, each seat including 5 concurrent requests and up to 20 when spare capacity allows, with queueing beyond that. The tarka addto CLI creates a per-agent key and wires it into OpenCode, Pi or Oh My Pi, and pay-as-you-go keys keep their standard rates alongside a seat. Fair-use limits, per-request limits and region-specific renewal rules apply, and all figures are vendor-reported and unverified.",
+  "resource_type": "provider",
+  "topics": [
+    "inference",
+    "ai-agents",
+    "cloud-infrastructure"
+  ],
+  "use_cases": [
+    "run-inference",
+    "manage-agents"
+  ],
+  "interfaces": [
+    "api",
+    "cli",
+    "web"
+  ],
+  "technologies": [
+    "openai-api"
+  ],
+  "license": null,
+  "open_source": null,
+  "display_period": "providers",
+  "legacy_categories": [
+    "providers"
+  ],
+  "source": {
+    "channel": "providers",
+    "sharer": "ROman"
+  },
+  "shared_on": "2026-12-25",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

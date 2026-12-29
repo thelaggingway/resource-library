@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "id": "pussylang",
+  "title": "PussyLang",
+  "canonical_url": "https://codeberg.org/MyuraASM/PussyLang",
+  "brief": "PussyLang is an open-source (MIT) small, dynamically typed scripting language with C-like syntax and optional gradual/machine typing, raw memory, inline assembly and extern C imports, plus a 56-module standard library written in the language itself. It runs on a Java bytecode VM or compiles through LLVM/clang to native Windows x64 and Linux x86-64 executables, with a package installer for Codeberg/GitHub/local repos.",
+  "caveat": "Very early and tiny (v0.4.0, 11 commits, 2 stars at collection); requires Java 21+ or the Windows installer, native builds need clang, and the README itself carries no install or usage instructions.",
+  "details": "PussyLang is an open-source (MIT) small, dynamically typed scripting language with C-like syntax, optional gradual and machine typing (u8-u64, i8-i64, f32/f64, pointers, structs), raw memory, inline assembly, atomics, extern C imports and DLL exports, plus a 56-module standard library written in PussyLang itself. The compiler, VM and LLVM back end are written in Java with a C runtime for native builds; programs run on the bytecode VM or compile via LLVM/clang to native Windows x64 or Linux x86-64 executables, including DLL/.so and freestanding options, and packages install from Codeberg, GitHub or local paths. The v0.4.0 release (24 Dec 2026) ships a jar and a Windows installer and requires Java 21+ (native builds need clang). It is very early — 11 commits and 2 stars at collection — and the README carries no install or usage instructions, so treat it as an experiment to read rather than a tool to depend on.",
+  "resource_type": "repository",
+  "topics": [
+    "developer-tools"
+  ],
+  "use_cases": [
+    "learn-technique"
+  ],
+  "interfaces": [
+    "cli"
+  ],
+  "technologies": [],
+  "license": null,
+  "open_source": true,
+  "display_period": "24–31 Dec 2026",
+  "legacy_categories": [
+    "dev-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "ROman"
+  },
+  "shared_on": "2026-12-26",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

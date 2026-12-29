@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "garak",
+  "title": "garak",
+  "canonical_url": "https://github.com/NVIDIA/garak",
+  "brief": "garak is NVIDIA's open-source (Apache-2.0) LLM vulnerability scanner — a red-teaming CLI with 190+ probes covering hallucination, data leakage, prompt injection, misinformation, toxicity and jailbreaks, scored by pluggable detectors. It tests anything from a bare local model (Hugging Face, Ollama, gguf) to hosted APIs and full apps over REST/WebSocket, and installs from PyPI with `pip install garak`.",
+  "caveat": "Scans send adversarial prompts to the target, so run it only against systems you own or are authorized to test, and expect API costs when probing hosted models.",
+  "details": "garak (github.com/NVIDIA/garak, Apache-2.0) is NVIDIA's LLM vulnerability scanner, the Generative AI Red-teaming and Assessment Kit: a Python command-line tool, installed with pip install garak, that checks whether an LLM-backed system can be made to fail in unwanted ways. It ships more than 190 static, dynamic and adaptive probes covering hallucination, data leakage, prompt injection, misinformation, toxicity generation and jailbreaks, each paired with detectors that score the responses, plus buffs that transform prompts (encoding, paraphrasing, translation) and harnesses and evaluators that run and grade a scan; probes are tagged against the OWASP LLM Top 10, AVID and other taxonomies. Targets range from local Hugging Face, Ollama and gguf models to OpenAI-compatible, Anthropic, Azure, Bedrock, Cohere, Groq, Mistral, NVIDIA NIM and other APIs, frameworks such as LiteLLM and LangChain, and agents or apps exposed over REST or WebSocket. A default run tries every active probe, so scope it with --spec for routine testing, and only scan systems you are authorized to test.",
+  "resource_type": "repository",
+  "topics": [
+    "security",
+    "ai-agents",
+    "testing"
+  ],
+  "use_cases": [
+    "test-software"
+  ],
+  "interfaces": [
+    "cli"
+  ],
+  "technologies": [
+    "python",
+    "ollama"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "24–31 Dec 2026",
+  "legacy_categories": [
+    "ai-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "asx"
+  },
+  "shared_on": "2026-12-26",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

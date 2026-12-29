@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "kujo",
+  "title": "Kujo",
+  "canonical_url": "https://kujolang.ai/",
+  "brief": "Kujo is a programming language and developer toolchain for AI-native software, built around inspectable agent workflows — define scope and acceptance checks (Spec and Eval), replay recorded model responses offline from cassettes, and keep run evidence in a ledger. It installs as an npm runtime (`@kujolang/kujo-runtime`, Node.js 18+) with a `kujo check` / `kujo run` CLI, HTTP helpers, modules and async functions for scripts and small services.",
+  "caveat": "A new, little-known language — expect a small ecosystem and moving surface; the accountability and trust claims on the site are vendor-reported and unverified.",
+  "details": "Kujo (kujolang.ai) is a programming language and developer toolchain for AI-native software, installed as an npm runtime (@kujolang/kujo-runtime, Node.js 18 or newer on macOS, Linux or Windows) with kujo check and kujo run commands. The language covers the usual building blocks — functions, collections, async tasks, file and JSON handling, HTTP helpers and modules — and adds AI-runtime primitives aimed at accountability: deterministic hashing of AI requests with credentials excluded, offline replay of recorded model responses from cassette fixtures, Spec and Eval acceptance checks, and tooling named Scout, Scent and RunLedger for repository inspection, context preparation and run evidence, plus explicit runtime permissions, Workcell isolation and workflow approval rules. The site's examples run offline with pinned source, and its own pages are built with a Kujo static-site generator. It is a new language with a small ecosystem, so treat the trust and accountability framing as vendor-reported and unverified, and check the docs at docs.kujolang.ai before building anything load-bearing on it.",
+  "resource_type": "tool",
+  "topics": [
+    "developer-tools",
+    "ai-agents"
+  ],
+  "use_cases": [
+    "automate-workflows",
+    "manage-agents"
+  ],
+  "interfaces": [
+    "cli"
+  ],
+  "technologies": [
+    "node-js"
+  ],
+  "license": null,
+  "open_source": null,
+  "display_period": "24–31 Dec 2026",
+  "legacy_categories": [
+    "dev-tool",
+    "ai-tool"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "ROman"
+  },
+  "shared_on": "2026-12-25",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}
