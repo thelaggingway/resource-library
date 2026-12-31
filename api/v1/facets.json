@@ -1,6 +1,6 @@
 {
   "resource_type": {
-    "repository": 183,
+    "repository": 184,
     "provider": 150,
     "tool": 90,
     "article-guide": 51,
@@ -14,8 +14,8 @@
   },
   "topic": {
     "ai-agents": 250,
-    "inference": 212,
-    "developer-tools": 163,
+    "inference": 213,
+    "developer-tools": 164,
     "design": 57,
     "frontend": 56,
     "cloud-infrastructure": 39,
@@ -31,7 +31,7 @@
     "observability": 7
   },
   "use_case": {
-    "run-inference": 181,
+    "run-inference": 182,
     "manage-agents": 149,
     "learn-technique": 92,
     "generate-code": 57,
@@ -41,15 +41,15 @@
     "test-software": 30,
     "provision-infrastructure": 24,
     "discover-design-references": 21,
+    "host-models": 17,
     "deploy-applications": 16,
-    "host-models": 16,
     "monitor-systems": 11,
     "search-code": 11,
     "operate-databases": 7
   },
   "interface": {
     "web": 249,
-    "api": 185,
+    "api": 186,
     "cli": 127,
     "desktop": 59,
     "mcp": 36,
@@ -61,7 +61,7 @@
     "claude-code": 35,
     "typescript": 35,
     "openai-api": 32,
-    "python": 31,
+    "python": 32,
     "react": 26,
     "anthropic-api": 17,
     "javascript": 14,
@@ -83,11 +83,11 @@
     "zed": 0
   },
   "channel": {
-    "share-tech": 437,
+    "share-tech": 438,
     "providers": 150
   },
   "open_source": {
-    "true": 115,
+    "true": 116,
     "false": 24
   }
 }
