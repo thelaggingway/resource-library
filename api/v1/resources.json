@@ -12112,6 +12112,47 @@
   },
   {
     "schema_version": "1.0",
+    "id": "futuretensor",
+    "title": "FutureTensor",
+    "canonical_url": "https://github.com/lightseekorg/tokenspeed/tree/main/tokenspeed-futuretensor",
+    "brief": "FutureTensor is LightSeek Foundation's open-source (MIT) C++23 loader that streams existing safetensors checkpoints to GPUs, keeping the original files and `safe_open` interface while sharing each byte-range read across ranks over NCCL/RCCL. It reads via Linux io_uring from SSD/NFS, mmap from memory files, or a Mooncake Store preload reused across restarts, and ships as a Python package (`pip install futuretensor`) usable directly or through TokenSpeed's `--load-format futuretensor`.",
+    "caveat": "Linux-only and new (announced 29 Dec 2026); multi-GPU loads need NCCL/RCCL 2.29+ with host remote-memory access and symmetric windows, Mooncake RDMA needs RDMA-capable NICs, and the headline speedups (vendor-reported up to 25.49× on 32 GB300 GPUs, 14.22s vs 362.55s with a warm Mooncake Store, excluding the Store preload and service readiness) are vendor-reported and unverified.",
+    "details": "FutureTensor (github.com/lightseekorg/tokenspeed/tree/main/tokenspeed-futuretensor; launch write-up at lightseek.org/blog/lightseek-futuretensor.html) is LightSeek Foundation's open-source (MIT) C++23 loader for existing safetensors checkpoints, built so inference engines like its TokenSpeed restart without rereading terabytes of weights. It keeps the original files and safe_open interface: each rank declares the tensors it needs, FutureTensor maps them to byte ranges, balances reads across ranks, and forwards shared ranges peer-to-peer over NCCL or RCCL so each range is read from storage once. Backends are io_uring direct I/O from local SSD/NVMe or NFS, mmap for tmpfs/ramfs and page-cached files, and Mooncake Store, where a checkpoint preloaded into host memory is reused across restarts over RDMA (TCP also supported). Use it directly from Python (pip install futuretensor; the tokenspeed-futuretensor distribution installs the same module) or via TokenSpeed's --load-format futuretensor / mooncake; tensors stream in as they become ready, so iteration order can vary. Requirements: Python 3.11+, Linux only (kernel 5.6+ for io_uring, 6.5+ for page-cache detection), NCCL/RCCL 2.29+ with host remote-memory access and symmetric windows for multi-rank loads, NVIDIA CUDA or AMD ROCm/HIP GPUs. LightSeek's vendor-reported benchmarks on a GB300 NVL72 rack loading Kimi K3.1 Pro MXFP4 weights (1.56 TB, 96 files, shared VAST NFS) put 32-GPU loading at 362.55 seconds with Safetensors, 23.60 seconds with FutureTensor over io_uring, and 14.22 seconds from a warm Mooncake Store (vendor-reported 25.49× speedup, excluding the 154.5-second Store preload, CUDA graph capture and service readiness; vendor-reported break-even of 17 warm loads at 32 GPUs) — all vendor-reported and unverified.",
+    "resource_type": "repository",
+    "topics": [
+      "inference",
+      "developer-tools"
+    ],
+    "use_cases": [
+      "host-models",
+      "run-inference"
+    ],
+    "interfaces": [
+      "api"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "license": null,
+    "open_source": true,
+    "display_period": "24–31 Dec 2026",
+    "legacy_categories": [
+      "github",
+      "ai-tool"
+    ],
+    "source": {
+      "channel": "share-tech",
+      "sharer": "simply_roo - kourier.sh"
+    },
+    "shared_on": "2026-12-30",
+    "verification": {
+      "status": "unchecked",
+      "checked_at": null,
+      "final_url": null
+    }
+  },
+  {
+    "schema_version": "1.0",
     "id": "annnimate",
     "title": "Annnimate",
     "canonical_url": "https://annnimate.com",
