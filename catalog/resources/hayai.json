@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "hayai",
+  "title": "Hayai",
+  "canonical_url": "https://github.com/yvescomputer/hayai",
+  "brief": "Hayai is an open-source (MIT) desktop UI framework written from scratch in Rust by Yves Computer Company, shipped as the `hayai-ui` crate (`cargo add hayai-ui`) with GPU-accelerated retained-mode rendering, flexbox/grid/absolute layout, ~40 built-in components, text editing with syntax highlighting, virtualized tables, charts, command palette, Markdown rendering, docking and LSP integration. It can follow each platform's native look (Liquid Glass on macOS, Fluent/Mica on Windows) or keep a custom design, and a companion CLI scaffolds new apps with live reload and packaging.",
+  "caveat": "Very young (repo created 28 Dec 2026) — the interface still changes, some platforms have seen little testing, spell checking/hyphenation and phone support are missing, and the speed comparisons against GPUI/Electron are vendor-reported on one machine and unverified.",
+  "details": "Hayai (github.com/yvescomputer/hayai; crate hayai-ui on crates.io) is an open-source MIT desktop UI framework written from scratch in Rust by Yves Computer Company, added to an existing app with cargo add hayai-ui and imported as use hayai::*;. App code runs on its own thread and patches a retained element tree through signals while a render thread owns the window, input, scrolling and animation, with layers kept on the GPU; it ships flexbox/grid/absolute layout, virtualized lists and tables, ~40 components from buttons to date pickers, a code editor, Markdown rendering, docking, charts, command palette, full keyboard navigation and screen-reader support, plus native looks per platform or a fully custom design. A companion CLI (hayai new/dev/build) scaffolds apps with roughly 0.2-second live reload and per-system packaging, and requires Rust 1.93+ (plus pkg-config and libwayland on Linux). The project is days old (created 28 Dec 2026), its interface still changes, some platforms have had little testing, and its launch/scroll/memory comparisons against GPUI and Electron are vendor-reported on one fast PC and unverified.",
+  "resource_type": "library-framework",
+  "topics": [
+    "frontend",
+    "app-development",
+    "developer-tools"
+  ],
+  "use_cases": [
+    "build-interfaces"
+  ],
+  "interfaces": [
+    "desktop"
+  ],
+  "technologies": [
+    "rust"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "24–31 Dec 2026",
+  "legacy_categories": [
+    "dev-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo - kourier.sh"
+  },
+  "shared_on": "2026-12-31",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

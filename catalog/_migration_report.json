@@ -1,6 +1,6 @@
 {
-  "migrated": 588,
-  "source_rows": 588,
+  "migrated": 595,
+  "source_rows": 595,
   "order_preserved": true,
   "all_fields_equal": true,
   "rows": [
@@ -4963,6 +4963,118 @@
       "all_equal": true,
       "shared_on": "2026-12-30",
       "date_evidence": "posted '30 Dec' inside week label '24–31 Dec 2026'"
+    },
+    {
+      "id": "leandb",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-31",
+      "date_evidence": "posted '31 Dec' inside week label '24–31 Dec 2026'"
+    },
+    {
+      "id": "hayai",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-31",
+      "date_evidence": "posted '31 Dec' inside week label '24–31 Dec 2026'"
+    },
+    {
+      "id": "scrapingbee",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-31",
+      "date_evidence": "posted '31 Dec' inside week label '24–31 Dec 2026'"
+    },
+    {
+      "id": "pi-roam-plugins",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-31",
+      "date_evidence": "posted '31 Dec' inside week label '24–31 Dec 2026'"
+    },
+    {
+      "id": "gaara",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2027-01-01",
+      "date_evidence": "posted '1 Jan' inside week label '1–7 Jan 2027'"
+    },
+    {
+      "id": "devsky",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2027-01-01",
+      "date_evidence": "posted '1 Jan' inside week label '1–7 Jan 2027'"
+    },
+    {
+      "id": "gonka24",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2026-12-31",
+      "date_evidence": "posted '31 Dec' within documented #providers lifetime 2026-07-20..2026-09-25 (raw/providers_2026-07-20_to_2026-09-25.md)"
     },
     {
       "id": "annnimate",

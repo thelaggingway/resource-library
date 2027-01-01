@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "gaara",
+  "title": "Gaara",
+  "canonical_url": "https://gaara.sh/",
+  "brief": "Gaara rents full Linux sandbox computers for coding agents, opened in the browser or via its CLI, billed by the second while a sandbox runs and paused for free, with snapshots, storage, webhooks, network rules and OpenTelemetry export. It also runs GitHub Actions jobs (`runs-on: gaara-4v`, one fresh sandbox per job) and publishes detailed per-hour price comparisons against other sandbox and CI providers.",
+  "caveat": "The free tier (2 small sandboxes, 5 hours/day) still needs a card on file, GitHub Actions use needs a paid plan and private repos and cannot run Docker/services/container jobs, and the \"cheapest per dollar\" benchmark and comparison prices are vendor-reported (dated late Dec 2026) and unverified.",
+  "details": "Gaara (gaara.sh) rents full Linux sandbox computers for coding agents, started from the browser or its CLI (macOS/Linux with Node.js 22.7+), in Small (2 vCPU/4 GB), Medium (4 vCPU/8 GB) and Large (8 vCPU/16 GB) sizes billed by the second only while running, with free pausing, snapshots, persistent storage, webhooks, network rules, logs/traces and OpenTelemetry export. Vendor-reported plans run from a free tier (2 small sandboxes, 5 hours a day, card required but not charged) through Starter at $10/month and Pro at $50/month to Scale at $250/month, with hourly sandbox prices from a vendor-reported 0.9¢ for Small on plan balance; it also runs private-repo GitHub Actions jobs via runs-on: gaara-4v on paid plans, though Docker/services/container jobs do not run. Its sandbox and CI price-comparison tables and the claim of 101 full test runs per dollar versus 39 for the next best are vendor-reported (public prices dated 28–31 Dec 2026) and unverified.",
+  "resource_type": "service-platform",
+  "topics": [
+    "cloud-infrastructure",
+    "ai-agents",
+    "devops"
+  ],
+  "use_cases": [
+    "provision-infrastructure",
+    "manage-agents"
+  ],
+  "interfaces": [
+    "web",
+    "cli"
+  ],
+  "technologies": [
+    "github-actions"
+  ],
+  "license": null,
+  "open_source": null,
+  "display_period": "1–7 Jan 2027",
+  "legacy_categories": [
+    "dev-tool",
+    "web-app"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "ROman"
+  },
+  "shared_on": "2027-01-01",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

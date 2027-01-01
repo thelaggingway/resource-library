@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "scrapingbee",
+  "title": "ScrapingBee",
+  "canonical_url": "https://www.scrapingbee.com/",
+  "brief": "ScrapingBee is a managed web-scraping API that fetches pages through rotating proxy pools and headless Chrome, handling JavaScript rendering, CAPTCHAs and geolocation so extracted HTML, Markdown or structured JSON can feed AI/RAG and production pipelines. It also offers CSS/XPath and AI extraction, screenshots, JS interaction scenarios, dedicated Google/Amazon/YouTube-style scraper APIs, and CLI/MCP integrations for coding agents.",
+  "caveat": "Paid, credit-metered service (plans from $19/month, prices exclude VAT; a JavaScript-rendered request costs several credits, premium/stealth proxies many more, and credits expire monthly), and the scale figures on the homepage are vendor-reported and unverified.",
+  "details": "ScrapingBee (scrapingbee.com) is a managed web-scraping API: you send a URL and it returns the page fetched through rotating proxy pools and, by default, rendered in headless Chrome, with CAPTCHA handling, geolocation, JavaScript interaction scenarios (click, scroll, type), screenshots, and extraction to structured JSON or clean Markdown via CSS/XPath selectors or AI queries. Dedicated APIs cover Google search results, fast web search, ChatGPT/Gemini responses, and Amazon, Walmart and YouTube data, and CLI, MCP, n8n, Make and coding-agent integrations let agents scrape from the terminal. Pricing is credit-based — vendor-reported plans from $19/month for 100,000 credits to $599/month for 8,000,000 (enterprise tiers higher, prices exclude VAT, credits expire monthly), with a plain request costing 1 credit, JavaScript rendering 5, premium proxies 10–25 and stealth up to 75, so real per-page cost depends heavily on options; a 1,000-credit trial needs no card. The homepage's scale claims (a vendor-reported 2B successful requests a month and 200M rotating IPs in 188 countries) are vendor-reported and unverified.",
+  "resource_type": "service-platform",
+  "topics": [
+    "developer-tools",
+    "backend"
+  ],
+  "use_cases": [
+    "automate-workflows"
+  ],
+  "interfaces": [
+    "api",
+    "cli",
+    "mcp"
+  ],
+  "technologies": [],
+  "license": null,
+  "open_source": null,
+  "display_period": "24–31 Dec 2026",
+  "legacy_categories": [
+    "dev-tool",
+    "web-app"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "scarywood75"
+  },
+  "shared_on": "2026-12-31",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}
