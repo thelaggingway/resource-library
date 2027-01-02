@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "plumbwire",
+  "title": "Plumbwire",
+  "canonical_url": "https://github.com/LLM-4-People/plumbwire",
+  "brief": "Plumbwire is a self-hosted remote-operations stack in Go — an authenticated relay, native Windows and macOS endpoint agents, an operator CLI and a coding-agent skill — exposing a vendor-reported 103 typed native OS operations (diagnostics, files, registry, services, VMs, desktop UI automation) governed by RBAC scopes, device allowlists and an append-only audit log. It supports direct QUIC peer links, encrypted mesh tunnels, rollback checkpoints, fleet execution and scheduled automations, with machine-readable setup docs so a coding agent can deploy it.",
+  "caveat": "Brand new (repo created 1 Jan 2027, no stars at fetch time) and powerful by design — it grants remote control of Windows/macOS machines, so review the security model, scope operators least-privilege, and treat the capability and transport claims as vendor-reported and unverified.",
+  "details": "Plumbwire (github.com/LLM-4-People/plumbwire) is a self-hosted remote-operations stack written in Go, made of an authenticated relay (plumbwire-relay), native Windows and macOS endpoint agents, an operator CLI and a coding-agent skill, all as single static binaries with no external control plane. It exposes a vendor-reported 103 typed native OS operations (103 on Windows, 83 on macOS) across diagnostics, event logs, files, registry, services, Windows Update, desktop UI automation, Hyper-V VMs and more, governed by 22 RBAC scopes, device allowlists, workstation assignment, machine-bound operator identity, rollback checkpoints and an append-only audit journal. Transport is TLS WebSockets with direct QUIC peer links and encrypted mesh tunnels behind NAT, plus relay-hosted automations, persistent endpoint watches and fleet execution; setup is documented in machine-readable form (llms.txt and an agent setup playbook) so a coding agent can deploy the relay, CLI and first endpoint. The repo was created 1 Jan 2027 with no stars at fetch time, so treat all capability claims as vendor-reported and unverified and review the security model before granting it remote control of machines.",
+  "resource_type": "repository",
+  "topics": [
+    "ai-agents",
+    "security",
+    "developer-tools"
+  ],
+  "use_cases": [
+    "manage-agents",
+    "automate-workflows",
+    "monitor-systems"
+  ],
+  "interfaces": [
+    "cli"
+  ],
+  "technologies": [
+    "go",
+    "docker",
+    "claude-code"
+  ],
+  "license": null,
+  "open_source": null,
+  "display_period": "1–7 Jan 2027",
+  "legacy_categories": [
+    "ai-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "scarywood75"
+  },
+  "shared_on": "2027-01-02",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

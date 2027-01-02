@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "leandb",
+  "title": "LeanDB",
+  "canonical_url": "https://utndatasystems.github.io/blog/2026/leandb/",
+  "brief": "LeanDB is a research framework for formally verifying LLM-synthesized Rust query engines: Charon/Aeneas extract the pure Rust implementation into Lean, and a proof agent proves it equivalent to a hand-written relational-calculus specification of the SQL query, with no pre/post-conditions added to the engine code. The post walks through the pipeline on JOBlight/IMDb join queries and links the open-source codebase and preprint.",
+  "caveat": "Research-stage and narrow — the Lean specification covers a SELECT–FROM–WHERE fragment under set semantics without aggregates or NULLs, single-threaded implementations only, and the speedups and proof costs quoted are the authors' own reported results, unverified.",
+  "details": "LeanDB (utndatasystems.github.io/blog/2026/leandb/, from UTN Data Systems with the University of Bucharest; preprint arXiv:2612.44661) is a framework for proving that an LLM-synthesized, bespoke Rust query engine actually computes what its SQL query specifies, instead of trusting differential testing against DuckDB. Charon and Aeneas extract the pure Rust implementation into a monadic Lean program, a hand-written Lean formalization of relational calculus provides the declarative specification, and a coding agent writes the refinement proof, so the engine code itself needs no pre/post-conditions and the proof lives separately in Lean. In the authors' reported JOBlight evaluation on IMDb-schema join queries, synthesized engines ran a vendor-reported 1.9–2.9× faster than single-threaded in-memory DuckDB, with end-to-end proof generation taking a vendor-reported roughly 6–18 minutes and an estimated $1.4–2.7 in API costs per query — all vendor-reported and unverified. Current limits: a SELECT–FROM–WHERE fragment under set semantics, no aggregates or NULLs yet, and single-threaded implementations only because Aeneas does not support concurrency.",
+  "resource_type": "article-guide",
+  "topics": [
+    "databases",
+    "developer-tools"
+  ],
+  "use_cases": [
+    "learn-technique",
+    "operate-databases"
+  ],
+  "interfaces": [],
+  "technologies": [
+    "rust"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "24–31 Dec 2026",
+  "legacy_categories": [
+    "article"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo - kourier.sh"
+  },
+  "shared_on": "2026-12-31",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

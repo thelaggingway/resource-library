@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "id": "gonka24",
+  "title": "Gonka24",
+  "canonical_url": "https://gonka24.com/",
+  "brief": "Gonka24 sells OpenAI-compatible inference API access to open-weight models (Kimi K2.6, MiniMax M2.7, DeepSeek V4 Flash, GLM-5.3 Flash at listing time) through the Gonka decentralized inference network, with one API key, usage/billing visibility and per-1M-token pricing on the homepage. It starts with $1 in free credits after email and human verification, with no credit card required to start.",
+  "caveat": "Gonka24 describes itself as an independent broker for Gonka-powered inference, not the network operator, so availability depends on upstream capacity; the shared link carried a referral/pass code (stripped in normalization), and the headline per-token prices and savings comparisons are vendor-reported and unverified.",
+  "details": "Gonka24 (gonka24.com) is an OpenAI-compatible inference API that brokers access to open-weight models running on the Gonka decentralized inference network, which Gonka24 itself describes as an independent broker service rather than the network operator. You create one key, point an existing OpenAI SDK at https://api.gonka24.com/v1, and pay per 1M input/output tokens with usage, balance and model-activity tracking in the dashboard; listed models at fetch time were Kimi K2.6, MiniMax M2.7, DeepSeek V4 Flash 0731 and GLM-5.3 Flash, with vendor-reported prices such as $0.018/$0.072 per 1M tokens for MiniMax M2.7 and $0.07/$0.14 for DeepSeek V4 Flash, and $1 in free credits after email and human verification with no card required to start. Availability can change with upstream network capacity, and all prices and savings comparisons are vendor-reported and unverified.",
+  "resource_type": "provider",
+  "topics": [
+    "inference"
+  ],
+  "use_cases": [
+    "run-inference"
+  ],
+  "interfaces": [
+    "api",
+    "web"
+  ],
+  "technologies": [
+    "openai-api"
+  ],
+  "license": null,
+  "open_source": null,
+  "display_period": "providers",
+  "legacy_categories": [
+    "providers"
+  ],
+  "source": {
+    "channel": "providers",
+    "sharer": "thelaggingway"
+  },
+  "shared_on": "2026-12-31",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

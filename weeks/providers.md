@@ -1,6 +1,6 @@
 # Inference providers — curated from CheapInfra #providers
 
-150 curated providers, with briefs.
+151 curated providers, with briefs.
 
 ## Isoquant
 - URL: https://isoquant.ai/
@@ -445,6 +445,12 @@
 - Shared by: ROman (27 Dec)
 - Categories: providers
 - Brief: Beam is a cloud for agents and models that rents sandboxes, persistent Linux VMs and GPUs on demand, billed only while they run. Sandboxes start in about half a second (vendor-reported), VMs come with SSH, Docker and a desktop, and GPUs serve inference and batch jobs serverlessly or as whole machines, with a CLI and MCP server for agent-driven operation.
+
+## Gonka24
+- URL: https://gonka24.com/
+- Shared by: thelaggingway (31 Dec)
+- Categories: providers
+- Brief: Gonka24 sells OpenAI-compatible inference API access to open-weight models (Kimi K2.6, MiniMax M2.7, DeepSeek V4 Flash, GLM-5.3 Flash at listing time) through the Gonka decentralized inference network, with one API key, usage/billing visibility and per-1M-token pricing on the homepage. It starts with $1 in free credits after email and human verification, with no credit card required to start.
 
 ## Prism Inference
 - URL: https://prisminference.com/pricing

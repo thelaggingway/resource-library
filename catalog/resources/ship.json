@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "ship",
+  "title": "Ship",
+  "canonical_url": "https://ship-lang.dev/",
+  "brief": "Ship is a pragmatic programming language built around making database integration excellent from the start, with typed database declarations (SQLite in the book's examples), exhaustive variant matching, typed CLI parsing and HTML rendering shown in its book's worked examples. The site offers a downloadable toolchain (`ship`, `ship-serve`, `shipc`) and a book that walks through building CLI and web apps with tests.",
+  "caveat": "Explicitly an experimental nightly — the download page says syntax, stdlib and formats change without notice and it is not for production; the current build is Linux x86-64 only (glibc 2.39+, native builds need Clang and LLD).",
+  "details": "Ship (ship-lang.dev) is a pragmatic programming language built around making database integration excellent from the start, inspired in many ways by Ecto according to its launch coverage. Its book's worked examples show typed database declarations (a SQLite table declared in-language with generated keys and defaults), exhaustive matching over variant types, typed CLI command parsing where flags fill typed fields, validated writes that return typed errors instead of inserting bad rows, and HTML/Datastar fragment rendering, all covered by in-language tests. The downloadable toolchain ships three binaries — ship, ship-serve and shipc — with ship new/test/run for scaffolding, testing and running a starter app. It is explicitly an experimental nightly: the download page warns syntax, stdlib and formats change without notice and it is not for production, and the current build (published 20 Dec 2026) is Linux x86-64 only, needing glibc 2.39+ and Clang/LLD for native builds.",
+  "resource_type": "tool",
+  "topics": [
+    "developer-tools",
+    "databases",
+    "backend"
+  ],
+  "use_cases": [
+    "deploy-applications",
+    "operate-databases"
+  ],
+  "interfaces": [
+    "cli"
+  ],
+  "technologies": [
+    "sqlite"
+  ],
+  "license": null,
+  "open_source": null,
+  "display_period": "1–7 Jan 2027",
+  "legacy_categories": [
+    "dev-tool"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "ROman"
+  },
+  "shared_on": "2027-01-01",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}

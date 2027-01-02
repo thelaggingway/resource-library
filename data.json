@@ -4525,6 +4525,153 @@
     "details": "FutureTensor (github.com/lightseekorg/tokenspeed/tree/main/tokenspeed-futuretensor; launch write-up at lightseek.org/blog/lightseek-futuretensor.html) is LightSeek Foundation's open-source (MIT) C++23 loader for existing safetensors checkpoints, built so inference engines like its TokenSpeed restart without rereading terabytes of weights. It keeps the original files and safe_open interface: each rank declares the tensors it needs, FutureTensor maps them to byte ranges, balances reads across ranks, and forwards shared ranges peer-to-peer over NCCL or RCCL so each range is read from storage once. Backends are io_uring direct I/O from local SSD/NVMe or NFS, mmap for tmpfs/ramfs and page-cached files, and Mooncake Store, where a checkpoint preloaded into host memory is reused across restarts over RDMA (TCP also supported). Use it directly from Python (pip install futuretensor; the tokenspeed-futuretensor distribution installs the same module) or via TokenSpeed's --load-format futuretensor / mooncake; tensors stream in as they become ready, so iteration order can vary. Requirements: Python 3.11+, Linux only (kernel 5.6+ for io_uring, 6.5+ for page-cache detection), NCCL/RCCL 2.29+ with host remote-memory access and symmetric windows for multi-rank loads, NVIDIA CUDA or AMD ROCm/HIP GPUs. LightSeek's vendor-reported benchmarks on a GB300 NVL72 rack loading Kimi K3.1 Pro MXFP4 weights (1.56 TB, 96 files, shared VAST NFS) put 32-GPU loading at 362.55 seconds with Safetensors, 23.60 seconds with FutureTensor over io_uring, and 14.22 seconds from a warm Mooncake Store (vendor-reported 25.49× speedup, excluding the 154.5-second Store preload, CUDA graph capture and service readiness; vendor-reported break-even of 17 warm loads at 32 GPUs) — all vendor-reported and unverified."
   },
   {
+    "title": "LeanDB",
+    "week": "24–31 Dec 2026",
+    "url": "https://utndatasystems.github.io/blog/2026/leandb/",
+    "sharer": "simply_roo - kourier.sh",
+    "date": "31 Dec",
+    "categories": [
+      "article"
+    ],
+    "brief": "LeanDB is a research framework for formally verifying LLM-synthesized Rust query engines: Charon/Aeneas extract the pure Rust implementation into Lean, and a proof agent proves it equivalent to a hand-written relational-calculus specification of the SQL query, with no pre/post-conditions added to the engine code. The post walks through the pipeline on JOBlight/IMDb join queries and links the open-source codebase and preprint.",
+    "id": "leandb",
+    "warning": "Research-stage and narrow — the Lean specification covers a SELECT–FROM–WHERE fragment under set semantics without aggregates or NULLs, single-threaded implementations only, and the speedups and proof costs quoted are the authors' own reported results, unverified.",
+    "details": "LeanDB (utndatasystems.github.io/blog/2026/leandb/, from UTN Data Systems with the University of Bucharest; preprint arXiv:2612.44661) is a framework for proving that an LLM-synthesized, bespoke Rust query engine actually computes what its SQL query specifies, instead of trusting differential testing against DuckDB. Charon and Aeneas extract the pure Rust implementation into a monadic Lean program, a hand-written Lean formalization of relational calculus provides the declarative specification, and a coding agent writes the refinement proof, so the engine code itself needs no pre/post-conditions and the proof lives separately in Lean. In the authors' reported JOBlight evaluation on IMDb-schema join queries, synthesized engines ran a vendor-reported 1.9–2.9× faster than single-threaded in-memory DuckDB, with end-to-end proof generation taking a vendor-reported roughly 6–18 minutes and an estimated $1.4–2.7 in API costs per query — all vendor-reported and unverified. Current limits: a SELECT–FROM–WHERE fragment under set semantics, no aggregates or NULLs yet, and single-threaded implementations only because Aeneas does not support concurrency."
+  },
+  {
+    "title": "Hayai",
+    "week": "24–31 Dec 2026",
+    "url": "https://github.com/yvescomputer/hayai",
+    "sharer": "simply_roo - kourier.sh",
+    "date": "31 Dec",
+    "categories": [
+      "dev-tool",
+      "github"
+    ],
+    "brief": "Hayai is an open-source (MIT) desktop UI framework written from scratch in Rust by Yves Computer Company, shipped as the `hayai-ui` crate (`cargo add hayai-ui`) with GPU-accelerated retained-mode rendering, flexbox/grid/absolute layout, ~40 built-in components, text editing with syntax highlighting, virtualized tables, charts, command palette, Markdown rendering, docking and LSP integration. It can follow each platform's native look (Liquid Glass on macOS, Fluent/Mica on Windows) or keep a custom design, and a companion CLI scaffolds new apps with live reload and packaging.",
+    "id": "hayai",
+    "warning": "Very young (repo created 28 Dec 2026) — the interface still changes, some platforms have seen little testing, spell checking/hyphenation and phone support are missing, and the speed comparisons against GPUI/Electron are vendor-reported on one machine and unverified.",
+    "details": "Hayai (github.com/yvescomputer/hayai; crate hayai-ui on crates.io) is an open-source MIT desktop UI framework written from scratch in Rust by Yves Computer Company, added to an existing app with cargo add hayai-ui and imported as use hayai::*;. App code runs on its own thread and patches a retained element tree through signals while a render thread owns the window, input, scrolling and animation, with layers kept on the GPU; it ships flexbox/grid/absolute layout, virtualized lists and tables, ~40 components from buttons to date pickers, a code editor, Markdown rendering, docking, charts, command palette, full keyboard navigation and screen-reader support, plus native looks per platform or a fully custom design. A companion CLI (hayai new/dev/build) scaffolds apps with roughly 0.2-second live reload and per-system packaging, and requires Rust 1.93+ (plus pkg-config and libwayland on Linux). The project is days old (created 28 Dec 2026), its interface still changes, some platforms have had little testing, and its launch/scroll/memory comparisons against GPUI and Electron are vendor-reported on one fast PC and unverified."
+  },
+  {
+    "title": "ScrapingBee",
+    "week": "24–31 Dec 2026",
+    "url": "https://www.scrapingbee.com/",
+    "sharer": "scarywood75",
+    "date": "31 Dec",
+    "categories": [
+      "dev-tool",
+      "web-app"
+    ],
+    "brief": "ScrapingBee is a managed web-scraping API that fetches pages through rotating proxy pools and headless Chrome, handling JavaScript rendering, CAPTCHAs and geolocation so extracted HTML, Markdown or structured JSON can feed AI/RAG and production pipelines. It also offers CSS/XPath and AI extraction, screenshots, JS interaction scenarios, dedicated Google/Amazon/YouTube-style scraper APIs, and CLI/MCP integrations for coding agents.",
+    "id": "scrapingbee",
+    "warning": "Paid, credit-metered service (plans from $19/month, prices exclude VAT; a JavaScript-rendered request costs several credits, premium/stealth proxies many more, and credits expire monthly), and the scale figures on the homepage are vendor-reported and unverified.",
+    "details": "ScrapingBee (scrapingbee.com) is a managed web-scraping API: you send a URL and it returns the page fetched through rotating proxy pools and, by default, rendered in headless Chrome, with CAPTCHA handling, geolocation, JavaScript interaction scenarios (click, scroll, type), screenshots, and extraction to structured JSON or clean Markdown via CSS/XPath selectors or AI queries. Dedicated APIs cover Google search results, fast web search, ChatGPT/Gemini responses, and Amazon, Walmart and YouTube data, and CLI, MCP, n8n, Make and coding-agent integrations let agents scrape from the terminal. Pricing is credit-based — vendor-reported plans from $19/month for 100,000 credits to $599/month for 8,000,000 (enterprise tiers higher, prices exclude VAT, credits expire monthly), with a plain request costing 1 credit, JavaScript rendering 5, premium proxies 10–25 and stealth up to 75, so real per-page cost depends heavily on options; a 1,000-credit trial needs no card. The homepage's scale claims (a vendor-reported 2B successful requests a month and 200M rotating IPs in 188 countries) are vendor-reported and unverified."
+  },
+  {
+    "title": "pi-roam-plugins",
+    "week": "24–31 Dec 2026",
+    "url": "https://github.com/thelaggingway/pi-roam-plugins",
+    "sharer": "thelaggingway",
+    "date": "31 Dec",
+    "categories": [
+      "ai-tool",
+      "github"
+    ],
+    "brief": "pi-roam-plugins is a zero-fork plugin suite for Pi Roam 1.10.0 — 24 individually toggleable plugins installed from one Git repository, covering an alternative ADE shell (Ascend), thread triage, provider quota tracking, session stats/telemetry, checkpoints, guardrails, automations, ACP support for Antigravity and Mistral Vibe, and InstaBox fleet management and VM execution. Plugins can be picked per install from Settings or the CLI and hot-reload without restarting the host.",
+    "id": "pi-roam-plugins",
+    "warning": "Tied to Pi Roam 1.10.0's plugin layout and actively evolving; several plugins depend on the Ascend shell or on external accounts/CLIs (InstaBox, Amp, Capy), and the README discloses the author is an InstaBox Ambassador receiving compute credits.",
+    "details": "pi-roam-plugins (github.com/thelaggingway/pi-roam-plugins) is a zero-fork suite of 24 plugins for Pi Roam 1.10.0, installed from one Git repository (pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins) and toggled individually in Settings or from the CLI with live hot-reload. The default-on core covers the Ascend ADE shell with thread triage and session management, a provider-tabbed model picker, per-turn TTFT/tok/s stats and cost history, InstaBox fleet UI and ephemeral VM execution, ACP supervision of Antigravity and Mistral Vibe, git-object checkpoints with rewind, guardrails, scheduled automations, multi-repo projects, a Bifrost gateway manager, and an authenticated REST/MCP orchestration API; optional plugins add knowledge recall, multi-model council reviews, a spatial canvas, and live Amp and Capy thread views. It is tightly coupled to Pi Roam 1.10.0's plugin layout and several plugins need external accounts or CLIs, and the README discloses the author is an InstaBox Ambassador in a personal capacity receiving compute credits."
+  },
+  {
+    "title": "Gaara",
+    "week": "1–7 Jan 2027",
+    "url": "https://gaara.sh/",
+    "sharer": "ROman",
+    "date": "1 Jan",
+    "categories": [
+      "dev-tool",
+      "web-app"
+    ],
+    "brief": "Gaara rents full Linux sandbox computers for coding agents, opened in the browser or via its CLI, billed by the second while a sandbox runs and paused for free, with snapshots, storage, webhooks, network rules and OpenTelemetry export. It also runs GitHub Actions jobs (`runs-on: gaara-4v`, one fresh sandbox per job) and publishes detailed per-hour price comparisons against other sandbox and CI providers.",
+    "id": "gaara",
+    "warning": "The free tier (2 small sandboxes, 5 hours/day) still needs a card on file, GitHub Actions use needs a paid plan and private repos and cannot run Docker/services/container jobs, and the \"cheapest per dollar\" benchmark and comparison prices are vendor-reported (dated late Dec 2026) and unverified.",
+    "details": "Gaara (gaara.sh) rents full Linux sandbox computers for coding agents, started from the browser or its CLI (macOS/Linux with Node.js 22.7+), in Small (2 vCPU/4 GB), Medium (4 vCPU/8 GB) and Large (8 vCPU/16 GB) sizes billed by the second only while running, with free pausing, snapshots, persistent storage, webhooks, network rules, logs/traces and OpenTelemetry export. Vendor-reported plans run from a free tier (2 small sandboxes, 5 hours a day, card required but not charged) through Starter at $10/month and Pro at $50/month to Scale at $250/month, with hourly sandbox prices from a vendor-reported 0.9¢ for Small on plan balance; it also runs private-repo GitHub Actions jobs via runs-on: gaara-4v on paid plans, though Docker/services/container jobs do not run. Its sandbox and CI price-comparison tables and the claim of 101 full test runs per dollar versus 39 for the next best are vendor-reported (public prices dated 28–31 Dec 2026) and unverified."
+  },
+  {
+    "title": "Devsky",
+    "week": "1–7 Jan 2027",
+    "url": "https://devsky.cloud/",
+    "sharer": "ROman",
+    "date": "1 Jan",
+    "categories": [
+      "dev-tool",
+      "web-app"
+    ],
+    "brief": "Devsky is a Linux VPS cloud aimed at AI agents, CI runners and apps, managed through its CLI over SSH, with one free small VM (4 vCPU / 8 GB / 30 GB) per account and paid sizes from 8 vCPU / 16 GB up to 32 vCPU / 64 GB / 240 GB. The homepage pitches it as a cheap always-on box an agent can work in instead of the user's own machine.",
+    "id": "devsky",
+    "warning": "New and Paris-hosted, and the \"world's cheapest cloud\" claim and pricing (a second small VM at a vendor-reported $0.005/hour) are vendor-reported and unverified; review what its CLI installer does before running it on a machine you care about.",
+    "details": "Devsky (devsky.cloud) is a Linux VPS cloud pitched at AI agents, CI runners and apps, operated through its CLI over SSH so an agent can do its work inside a remote VM rather than on the user's machine. The homepage's structured data describes Paris-hosted VMs with one free small VM per account (4 vCPU / 8 GB / 30 GB), a second small VM at a vendor-reported $0.005/hour, and paid sizes from 8 vCPU / 16 GB up to 32 vCPU / 64 GB / 240 GB. It is a new, single-region service and the \"world's cheapest cloud\" positioning and prices are vendor-reported and unverified, so treat the free tier as a trial and review the CLI installer's behavior before running it locally."
+  },
+  {
+    "title": "Gonka24",
+    "week": "providers",
+    "url": "https://gonka24.com/",
+    "sharer": "thelaggingway",
+    "date": "31 Dec",
+    "categories": [
+      "providers"
+    ],
+    "brief": "Gonka24 sells OpenAI-compatible inference API access to open-weight models (Kimi K2.6, MiniMax M2.7, DeepSeek V4 Flash, GLM-5.3 Flash at listing time) through the Gonka decentralized inference network, with one API key, usage/billing visibility and per-1M-token pricing on the homepage. It starts with $1 in free credits after email and human verification, with no credit card required to start.",
+    "id": "gonka24",
+    "warning": "Gonka24 describes itself as an independent broker for Gonka-powered inference, not the network operator, so availability depends on upstream capacity; the shared link carried a referral/pass code (stripped in normalization), and the headline per-token prices and savings comparisons are vendor-reported and unverified.",
+    "details": "Gonka24 (gonka24.com) is an OpenAI-compatible inference API that brokers access to open-weight models running on the Gonka decentralized inference network, which Gonka24 itself describes as an independent broker service rather than the network operator. You create one key, point an existing OpenAI SDK at https://api.gonka24.com/v1, and pay per 1M input/output tokens with usage, balance and model-activity tracking in the dashboard; listed models at fetch time were Kimi K2.6, MiniMax M2.7, DeepSeek V4 Flash 0731 and GLM-5.3 Flash, with vendor-reported prices such as $0.018/$0.072 per 1M tokens for MiniMax M2.7 and $0.07/$0.14 for DeepSeek V4 Flash, and $1 in free credits after email and human verification with no card required to start. Availability can change with upstream network capacity, and all prices and savings comparisons are vendor-reported and unverified."
+  },
+  {
+    "title": "Ship",
+    "week": "1–7 Jan 2027",
+    "url": "https://ship-lang.dev/",
+    "sharer": "ROman",
+    "date": "1 Jan",
+    "categories": [
+      "dev-tool"
+    ],
+    "brief": "Ship is a pragmatic programming language built around making database integration excellent from the start, with typed database declarations (SQLite in the book's examples), exhaustive variant matching, typed CLI parsing and HTML rendering shown in its book's worked examples. The site offers a downloadable toolchain (`ship`, `ship-serve`, `shipc`) and a book that walks through building CLI and web apps with tests.",
+    "id": "ship",
+    "warning": "Explicitly an experimental nightly — the download page says syntax, stdlib and formats change without notice and it is not for production; the current build is Linux x86-64 only (glibc 2.39+, native builds need Clang and LLD).",
+    "details": "Ship (ship-lang.dev) is a pragmatic programming language built around making database integration excellent from the start, inspired in many ways by Ecto according to its launch coverage. Its book's worked examples show typed database declarations (a SQLite table declared in-language with generated keys and defaults), exhaustive matching over variant types, typed CLI command parsing where flags fill typed fields, validated writes that return typed errors instead of inserting bad rows, and HTML/Datastar fragment rendering, all covered by in-language tests. The downloadable toolchain ships three binaries — ship, ship-serve and shipc — with ship new/test/run for scaffolding, testing and running a starter app. It is explicitly an experimental nightly: the download page warns syntax, stdlib and formats change without notice and it is not for production, and the current build (published 20 Dec 2026) is Linux x86-64 only, needing glibc 2.39+ and Clang/LLD for native builds."
+  },
+  {
+    "title": "Hoody SDK",
+    "week": "1–7 Jan 2027",
+    "url": "https://github.com/HoodyNetwork/hoody-sdk",
+    "sharer": "simply_roo - kourier.sh",
+    "date": "2 Jan",
+    "categories": [
+      "ai-tool",
+      "github"
+    ],
+    "brief": "Hoody SDK is the open-source (Apache-2.0) SDK and CLI for Hoody, a platform that gives you and your AI agents managed Linux computers — each with a 20-service kit (terminal, files, browser, desktop, editor, SQLite, cron, tunnels and more) where every service and port gets its own HTTPS link. Bots coordinate agents across computers, snapshots allow restore/copy, and the same operations are available over the SDK, CLI, HTTP API or an agent skill.",
+    "id": "hoody-sdk",
+    "warning": "New computer links are open to anyone with the link until access is restricted in the Hub, so close them before adding anything private; the free server (3 computers sharing 2 cores/3 GB/20 GB, no card) depends on country eligibility and capacity, and plan prices and AI allowances are vendor-reported and can change.",
+    "details": "Hoody SDK (github.com/HoodyNetwork/hoody-sdk, Apache-2.0) is the SDK and hoody CLI for Hoody, a platform of managed Linux computers for you and your AI agents: Hoody runs the server (free, virtual or bare metal), each computer is a full Linux box with its own disk and desktop, and a 20-service Kit — terminal, display, files, code editor, browser, agent, exec endpoints, SQLite, daemons, cron, notes, notifications, tunnels and more — where every service and HTTP port gets an HTTPS link usable from any device or code. Bots coordinate agents across computers and can be reached from chat apps, snapshots allow restore or copy before an agent starts work, and the same operations are exposed via the TypeScript SDK (npm hoody-sdk), the CLI, the HTTP API and an installable agent skill. Vendor-reported pricing: a free server with 3 computers sharing 2 cores, 3 GB RAM and 20 GB storage with no card (country eligibility and capacity permitting), Plus at $10/month and Pro at $25/month, bare metal from $29.90/month, USD excluding VAT, with Hoody AI included with per-plan limits — all vendor-reported and unverified. New computer links are open to anyone with the link until access is restricted in the Hub."
+  },
+  {
+    "title": "Plumbwire",
+    "week": "1–7 Jan 2027",
+    "url": "https://github.com/LLM-4-People/plumbwire",
+    "sharer": "scarywood75",
+    "date": "2 Jan",
+    "categories": [
+      "ai-tool",
+      "github"
+    ],
+    "brief": "Plumbwire is a self-hosted remote-operations stack in Go — an authenticated relay, native Windows and macOS endpoint agents, an operator CLI and a coding-agent skill — exposing a vendor-reported 103 typed native OS operations (diagnostics, files, registry, services, VMs, desktop UI automation) governed by RBAC scopes, device allowlists and an append-only audit log. It supports direct QUIC peer links, encrypted mesh tunnels, rollback checkpoints, fleet execution and scheduled automations, with machine-readable setup docs so a coding agent can deploy it.",
+    "id": "plumbwire",
+    "warning": "Brand new (repo created 1 Jan 2027, no stars at fetch time) and powerful by design — it grants remote control of Windows/macOS machines, so review the security model, scope operators least-privilege, and treat the capability and transport claims as vendor-reported and unverified.",
+    "details": "Plumbwire (github.com/LLM-4-People/plumbwire) is a self-hosted remote-operations stack written in Go, made of an authenticated relay (plumbwire-relay), native Windows and macOS endpoint agents, an operator CLI and a coding-agent skill, all as single static binaries with no external control plane. It exposes a vendor-reported 103 typed native OS operations (103 on Windows, 83 on macOS) across diagnostics, event logs, files, registry, services, Windows Update, desktop UI automation, Hyper-V VMs and more, governed by 22 RBAC scopes, device allowlists, workstation assignment, machine-bound operator identity, rollback checkpoints and an append-only audit journal. Transport is TLS WebSockets with direct QUIC peer links and encrypted mesh tunnels behind NAT, plus relay-hosted automations, persistent endpoint watches and fleet execution; setup is documented in machine-readable form (llms.txt and an agent setup playbook) so a coding agent can deploy the relay, CLI and first endpoint. The repo was created 1 Jan 2027 with no stars at fetch time, so treat all capability claims as vendor-reported and unverified and review the security model before granting it remote control of machines."
+  },
+  {
     "title": "Annnimate",
     "week": "1–8 Oct 2026",
     "url": "https://annnimate.com",

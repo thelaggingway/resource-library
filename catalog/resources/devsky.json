@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "devsky",
+  "title": "Devsky",
+  "canonical_url": "https://devsky.cloud/",
+  "brief": "Devsky is a Linux VPS cloud aimed at AI agents, CI runners and apps, managed through its CLI over SSH, with one free small VM (4 vCPU / 8 GB / 30 GB) per account and paid sizes from 8 vCPU / 16 GB up to 32 vCPU / 64 GB / 240 GB. The homepage pitches it as a cheap always-on box an agent can work in instead of the user's own machine.",
+  "caveat": "New and Paris-hosted, and the \"world's cheapest cloud\" claim and pricing (a second small VM at a vendor-reported $0.005/hour) are vendor-reported and unverified; review what its CLI installer does before running it on a machine you care about.",
+  "details": "Devsky (devsky.cloud) is a Linux VPS cloud pitched at AI agents, CI runners and apps, operated through its CLI over SSH so an agent can do its work inside a remote VM rather than on the user's machine. The homepage's structured data describes Paris-hosted VMs with one free small VM per account (4 vCPU / 8 GB / 30 GB), a second small VM at a vendor-reported $0.005/hour, and paid sizes from 8 vCPU / 16 GB up to 32 vCPU / 64 GB / 240 GB. It is a new, single-region service and the \"world's cheapest cloud\" positioning and prices are vendor-reported and unverified, so treat the free tier as a trial and review the CLI installer's behavior before running it locally.",
+  "resource_type": "service-platform",
+  "topics": [
+    "cloud-infrastructure",
+    "ai-agents"
+  ],
+  "use_cases": [
+    "provision-infrastructure"
+  ],
+  "interfaces": [
+    "cli"
+  ],
+  "technologies": [],
+  "license": null,
+  "open_source": null,
+  "display_period": "1–7 Jan 2027",
+  "legacy_categories": [
+    "dev-tool",
+    "web-app"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "ROman"
+  },
+  "shared_on": "2027-01-01",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}
