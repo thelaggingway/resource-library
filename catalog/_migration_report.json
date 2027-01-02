@@ -1,6 +1,6 @@
 {
-  "migrated": 595,
-  "source_rows": 595,
+  "migrated": 598,
+  "source_rows": 598,
   "order_preserved": true,
   "all_fields_equal": true,
   "rows": [
@@ -5075,6 +5075,54 @@
       "all_equal": true,
       "shared_on": "2026-12-31",
       "date_evidence": "posted '31 Dec' within documented #providers lifetime 2026-07-20..2026-09-25 (raw/providers_2026-07-20_to_2026-09-25.md)"
+    },
+    {
+      "id": "ship",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2027-01-01",
+      "date_evidence": "posted '1 Jan' inside week label '1–7 Jan 2027'"
+    },
+    {
+      "id": "hoody-sdk",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2027-01-02",
+      "date_evidence": "posted '2 Jan' inside week label '1–7 Jan 2027'"
+    },
+    {
+      "id": "plumbwire",
+      "checks": {
+        "id": true,
+        "title": true,
+        "url": true,
+        "brief": true,
+        "warning->caveat": true,
+        "sharer": true,
+        "week->display_period": true,
+        "categories->legacy_categories": true
+      },
+      "all_equal": true,
+      "shared_on": "2027-01-02",
+      "date_evidence": "posted '2 Jan' inside week label '1–7 Jan 2027'"
     },
     {
       "id": "annnimate",

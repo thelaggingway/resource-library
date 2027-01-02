@@ -1,12 +1,12 @@
 {
  "baseline_commit": "scripts/regen.py",
  "generated_sha256": {
-  "CHANGELOG.md": "592ad2f45d8d26edaf7a27c922d10834ad3bcfdf845385db6e755e9347f8dfad",
-  "data.json": "fae4fec65d4f6837066ecb265eb291fd41ffbdd677b909e3c972352c22814aad",
-  "feed.xml": "8d36f31247d4581ff255fc6b419056c2cd1fa8f55a8def052e2a1a64e5a6aae5",
-  "index.html": "cf8b39162f3aba25d75d1ffc26ba8d1c26790584d419f52ba27e8b1004ab27a8",
-  "llms.txt": "13480e985710ae9e9a1b9cf235718bfd723888ae94f96ed59e76ddb169be31f4",
-  "og-image.png": "f588319b8d9e902fa50420a807efb6ce1d81cb8e97468dc11191e16d451f0fc5",
+  "CHANGELOG.md": "513e94356f54d4abb81fd7be497716a324b5cd02e74473459e74599328d210ab",
+  "data.json": "0cba973168886882482940b5d3150f32d2a00c7462a98b2d736b28555f55b9ee",
+  "feed.xml": "de7cf54c22cd9a31f6c61a21ff8dabbf076c9164065731f736afb1778ab137d6",
+  "index.html": "5a6cca5069db622e99853de7efb09e022862baf6d86c21694d9ded49c0e80328",
+  "llms.txt": "273ecede1275461ff78909a72f09091ab3b8a853724c7c24ad8e0b2a210d4692",
+  "og-image.png": "1dc8e298e2ff638e0f25ca263d8921879ef43b8a6e723c7a2cf54b745ccaa22b",
   "robots.txt": "b2834e28a8a876d4adf4d27806f0ac783dc0f6617aaf32dd42e9f5453a0ac56e",
   "sitemap.xml": "6779a0de3108faf85daf498268c0a1434fa214efd131473403f2e31eb3fac65f",
   "weeks/2026-06-04_to_2026-06-10.md": "f17652a5eb159df59ced4eeb8cc4e1704e99ee37c8202da73c2c78fa8635de15",
@@ -39,7 +39,7 @@
   "weeks/2026-12-10_to_2026-12-17.md": "130817899d18a1a7bc93161eb47197e35d21463a7a6103c79dc34e371acaa467",
   "weeks/2026-12-17_to_2026-12-24.md": "68a0f0535a9fa6a755b2668257a5caeac3a8a4b28879f485977a2e0c7085ce8f",
   "weeks/2026-12-24_to_2026-12-31.md": "7b3ee49a9e2138a299154eeae52f32d6b3189c8533f686b259e94dd999dd5311",
-  "weeks/2027-01-01_to_2027-01-07.md": "78877f6800756f5c274e3ba23f621500a9fb6fff0227a5d42c48914ed55f8aa2",
+  "weeks/2027-01-01_to_2027-01-07.md": "f127137460bed85c92e44d17468b354ba5c0542dc5e4b10979297ae158a1e765",
   "weeks/providers.md": "66428827e7187897a8d95dd2d4c2915c34abbd5614e51e949af07ac14560acb6"
  },
  "inventory": {
@@ -51,13 +51,13 @@
    "providers",
    "web-app"
   ],
-  "https_urls": 595,
-  "nonempty_warnings": 258,
+  "https_urls": 598,
+  "nonempty_warnings": 261,
   "providers": 151,
-  "share_tech": 444,
-  "total": 595,
-  "unique_ids": 595,
-  "unique_urls": 595
+  "share_tech": 447,
+  "total": 598,
+  "unique_ids": 598,
+  "unique_urls": 598
  },
  "ordered_ids": [
   "railway-changelog-0309-free-vms-without-an-account",
@@ -377,6 +377,9 @@
   "gaara",
   "devsky",
   "gonka24",
+  "ship",
+  "hoody-sdk",
+  "plumbwire",
   "annnimate",
   "hyperiux",
   "vanta-ui",

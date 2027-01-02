@@ -288,11 +288,11 @@
   "expect_top5": [
    "gemini-api-cli",
    "cliproxyapi",
-   "noca",
-   "teamai-cli"
+   "hoody-sdk",
+   "noca"
   ],
   "expect_none": false,
-  "note": "re-reviewed 2026-12-20 against 565-record catalog: NOCA's Go CLI is the product's primary interface and legitimately ties cliproxyapi/teamai-cli at #3, shifting alysis-code out of the top 5 (previously re-reviewed 2026-11-26, Gemini API CLI #1)"
+  "note": "re-reviewed 2027-01-02 against 598-record catalog: Hoody SDK's hoody CLI is a primary interface and legitimately ties cliproxyapi/noca/pane at #3, shifting teamai-cli out of the top 5 (previously re-reviewed 2026-12-20, NOCA tied at #3)"
  },
  {
   "query": "browser extension",

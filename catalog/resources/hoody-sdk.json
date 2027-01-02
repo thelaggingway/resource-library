@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "hoody-sdk",
+  "title": "Hoody SDK",
+  "canonical_url": "https://github.com/HoodyNetwork/hoody-sdk",
+  "brief": "Hoody SDK is the open-source (Apache-2.0) SDK and CLI for Hoody, a platform that gives you and your AI agents managed Linux computers — each with a 20-service kit (terminal, files, browser, desktop, editor, SQLite, cron, tunnels and more) where every service and port gets its own HTTPS link. Bots coordinate agents across computers, snapshots allow restore/copy, and the same operations are available over the SDK, CLI, HTTP API or an agent skill.",
+  "caveat": "New computer links are open to anyone with the link until access is restricted in the Hub, so close them before adding anything private; the free server (3 computers sharing 2 cores/3 GB/20 GB, no card) depends on country eligibility and capacity, and plan prices and AI allowances are vendor-reported and can change.",
+  "details": "Hoody SDK (github.com/HoodyNetwork/hoody-sdk, Apache-2.0) is the SDK and hoody CLI for Hoody, a platform of managed Linux computers for you and your AI agents: Hoody runs the server (free, virtual or bare metal), each computer is a full Linux box with its own disk and desktop, and a 20-service Kit — terminal, display, files, code editor, browser, agent, exec endpoints, SQLite, daemons, cron, notes, notifications, tunnels and more — where every service and HTTP port gets an HTTPS link usable from any device or code. Bots coordinate agents across computers and can be reached from chat apps, snapshots allow restore or copy before an agent starts work, and the same operations are exposed via the TypeScript SDK (npm hoody-sdk), the CLI, the HTTP API and an installable agent skill. Vendor-reported pricing: a free server with 3 computers sharing 2 cores, 3 GB RAM and 20 GB storage with no card (country eligibility and capacity permitting), Plus at $10/month and Pro at $25/month, bare metal from $29.90/month, USD excluding VAT, with Hoody AI included with per-plan limits — all vendor-reported and unverified. New computer links are open to anyone with the link until access is restricted in the Hub.",
+  "resource_type": "repository",
+  "topics": [
+    "ai-agents",
+    "cloud-infrastructure",
+    "developer-tools"
+  ],
+  "use_cases": [
+    "provision-infrastructure",
+    "manage-agents",
+    "deploy-applications"
+  ],
+  "interfaces": [
+    "api",
+    "cli",
+    "web"
+  ],
+  "technologies": [
+    "typescript",
+    "node-js",
+    "sqlite",
+    "docker"
+  ],
+  "license": null,
+  "open_source": true,
+  "display_period": "1–7 Jan 2027",
+  "legacy_categories": [
+    "ai-tool",
+    "github"
+  ],
+  "source": {
+    "channel": "share-tech",
+    "sharer": "simply_roo - kourier.sh"
+  },
+  "shared_on": "2027-01-02",
+  "verification": {
+    "status": "unchecked",
+    "checked_at": null,
+    "final_url": null
+  }
+}
